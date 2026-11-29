@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>November 28, 2026 10:27 PM EST</last_updated>
+	<last_updated>November 29, 2026 07:55 AM EST</last_updated>
 	<package>
 		<name>iOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -163,21 +163,14 @@ Fixed an issue where the guest users cannot authenticate.</releaseNotes>
 	</package>
 	<package>
 		<name>iOS Microsoft Lists</name>
-		<application_name>Microsoft SharePoint</application_name>
-		<bundleId>com.microsoft.sharepoint</bundleId>
-		<currentVersionReleaseDate>November 19, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/af/57/caaf571d-d3d0-f216-706e-ea12890761d8/SharePointAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg</icon_image>
-		<minimumOsVersion>18.6</minimumOsVersion>
-		<releaseNotes>• Updated the app’s interface and navigation to align with SharePoint Discover on the web.
-• Added Overview, Sites, People, News, Recent, and Favorites tabs.
-• Overview brings together relevant content, recent items, favorite items, site activity, and updates from coworkers.
-• Added in-app previews for Word, Excel, PowerPoint, PDFs, images, and videos.
-• Updated the search interface for finding content across SharePoint and within sites.
-• Updated the News view with unread and source filters.
-• Replaced Save for Later with Favorites for saving news and pages.
-• Added dark mode support.</releaseNotes>
-		<version>6.2.2</version>
-		<app_store_url>https://apps.apple.com/us/app/microsoft-sharepoint/id1091505266?uo=4</app_store_url>
+		<application_name>Microsoft To Do</application_name>
+		<bundleId>com.microsoft.to-do</bundleId>
+		<currentVersionReleaseDate>November 20, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/2c/f6/932cf64b-5c9e-e76d-472d-65d64979a8f3/To-Do-AppStore-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>17.6</minimumOsVersion>
+		<releaseNotes>We fixed some bugs to improve the app experience.</releaseNotes>
+		<version>2.183</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-to-do/id1212616790?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft Dynamics 365 Field Service</name>

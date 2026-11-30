@@ -1,4 +1,4 @@
-last_updated: November 29, 2026 04:07 PM EST
+last_updated: November 29, 2026 10:06 PM EST
 packages:
   - name: iOS Microsoft Word
     application_name: Microsoft Word
@@ -197,13 +197,13 @@ packages:
   - name: iOS Microsoft Edge AI Browser
     application_name: Microsoft Edge
     bundleId: com.microsoft.msedge
-    currentVersionReleaseDate: November 23, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/63/54/02635443-d947-5cd6-c964-bfeeb0b85e77/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg
+    currentVersionReleaseDate: November 30, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/12/a7/5112a7bd-50cc-3f80-631f-f97046a1e9ab/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg
     minimumOsVersion: '18.0'
     releaseNotes: "Welcome to Microsoft Edge! Check out what's new in this release.\n\
       \u2022 Bug fixes, stability and performance improvements.\nUpgrade to the latest\
       \ version and enjoy a smarter and more efficient Microsoft Edge!"
-    version: 158.4370.33
+    version: 158.4370.45
     app_store_url: https://apps.apple.com/us/app/microsoft-edge/id1288723196?uo=4
   - name: iOS Microsoft Seeing AI
     application_name: Seeing AI

@@ -1,20 +1,34 @@
 Releases:
-  last_scan_date: November 30, 2026 09:52 AM EST
-  total_builds: '151'
+  last_scan_date: December 01, 2026 12:28 AM EST
+  total_builds: '153'
   release:
+  - build: 26.233.1129.0001
+    version: 26.233.1129
+    release_date: N/A
+    deferred_release_date: N/A
+    cdn_published: November 30, 2026
+    first_seen: December 01, 2026
+    rings: MSIT Fast
+    universal_download: https://oneclient.sfx.ms/Mac/Installers/26.233.1129.0001/universal/OneDrive.pkg
+    universal_sha256: 5ee6c9f3d96d1ff16a7b942c9e24491d80222b365aa466324ef8bc49eeea3fbd
+    intel_download: https://oneclient.sfx.ms/Mac/Installers/26.233.1129.0001/OneDrive.pkg
+    intel_sha256: 84b8f3b9fd804f42e550c2e84c70900526c312dc4f077ea7645bae5d366b9ba1
+    download_available: 'true'
+    sources: manifest:StandaloneMsitFastManifest
   - build: 26.228.1122.0001
     version: 26.228.1122
     release_date: N/A
     deferred_release_date: N/A
     cdn_published: November 23, 2026
     first_seen: November 23, 2026
-    rings: MSIT Fast
+    rings: MSIT Fast, MSIT Slow
     universal_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0001/universal/OneDrive.pkg
     universal_sha256: 0052729045ccd6c328c25a3d4e48e5af7aefa3940b1ddc6994876341f8d4d1fb
     intel_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0001/OneDrive.pkg
     intel_sha256: 1d9fcaa759f54c432a8502ef6691fb2691872e60a0de2d6251650b2cf4144fb3
     download_available: 'true'
-    sources: manifest:StandaloneMsitFastManifest
+    sources: manifest:StandaloneMsitFastManifest, manifest:StandaloneMsitSlowManifest,
+      manifest:MacODSUMsitFast
   - build: 26.227.1119.0001
     version: 26.227.1119
     release_date: N/A
@@ -93,6 +107,19 @@ Releases:
     intel_sha256: 604aa3b7fd79381ce1191bf1a7675e0a464bc722679e0a6ddb44319e371d6e1d
     download_available: 'true'
     sources: manifest:StandaloneMsitFastManifest
+  - build: 26.218.1108.0005
+    version: 26.218.1108
+    release_date: N/A
+    deferred_release_date: N/A
+    cdn_published: November 30, 2026
+    first_seen: December 01, 2026
+    rings: Insiders, MSIT Slow
+    universal_download: https://oneclient.sfx.ms/Mac/Installers/26.218.1108.0005/universal/OneDrive.pkg
+    universal_sha256: de39d35a26d646ec763c2e9041946d51cbfbfb744c604479866c184c87213298
+    intel_download: https://oneclient.sfx.ms/Mac/Installers/26.218.1108.0005/OneDrive.pkg
+    intel_sha256: e4f5f425130596efe8b8acaf883bda3582ba7005fff4e99af6114934759ae2fb
+    download_available: 'true'
+    sources: manifest:StandaloneInsidersManifest, manifest:MacODSUMsitSlow
   - build: 26.218.1108.0004
     version: 26.218.1108
     release_date: N/A
@@ -199,7 +226,8 @@ Releases:
     intel_sha256: 0ae323c1a7dd1c501c5e6715912ff331f4cd0d4c905f43ad6226ac7b5c64dde4
     download_available: 'true'
     sources: manifest:StandaloneMsitSlowManifest, manifest:StandaloneInsidersManifest,
-      manifest:MacODSUMsitSlow, manifest:StandaloneProductManifest, manifest:MacODSUInsiders
+      manifest:MacODSUMsitSlow, manifest:StandaloneProductManifest, manifest:MacODSUInsiders,
+      manifest:MacODSUProduction
   - build: 26.213.1101.0004
     version: 26.213.1101
     release_date: N/A

@@ -1,5 +1,5 @@
 {
-    "last_updated": "November 30, 2026 09:52 AM EST",
+    "last_updated": "December 01, 2026 12:27 AM EST",
     "packages": [
         {
             "name": "iOS Microsoft Word",
@@ -170,11 +170,11 @@
             "name": "iOS Microsoft Viva Engage",
             "application_name": "Viva Engage",
             "bundleId": "wefwef",
-            "currentVersionReleaseDate": "November 20, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/46/ee/e346eeb2-1ade-bcc8-b665-4d71dee50a8f/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+            "currentVersionReleaseDate": "November 30, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/4e/e2/ff4ee2b8-322b-fa3c-fb06-cde28187d140/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
             "minimumOsVersion": "17.6",
             "releaseNotes": "This update includes stability enhancements and bug fixes to improve your overall experience.",
-            "version": "11.65.0",
+            "version": "11.67.0",
             "app_store_url": "https://apps.apple.com/us/app/viva-engage/id289559439?uo=4"
         },
         {
@@ -300,14 +300,14 @@
         },
         {
             "name": "iOS Microsoft Advertising",
-            "application_name": "Google Ads",
-            "bundleId": "com.google.AdWords",
-            "currentVersionReleaseDate": "November 12, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/40/88/e4408809-9a47-bec4-9087-0bd49d8dca94/logo_ads_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
-            "minimumOsVersion": "16.0",
-            "releaseNotes": "We regularly update the Google Ads mobile app to provide you with a better experience managing your account on the go.",
-            "version": "3.43.20092307",
-            "app_store_url": "https://apps.apple.com/us/app/google-ads/id1037457231?uo=4"
+            "application_name": "Advertisement Maker",
+            "bundleId": "com.nra.productmarketingmaker",
+            "currentVersionReleaseDate": "June 06, 2025",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/eb/01/efeb01f9-8fdb-fe23-2ed6-e72a1a036e59/AppIcon_1-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg",
+            "minimumOsVersion": "11.0",
+            "releaseNotes": "Create stunning advertisements for your business, product, or services using the advertisement maker. 1000+ advertisement templates. Quick & Easy to Use.\n\nNew Version Includes:\n\u2022 Bug fixes and performance improvements.\n\nPlease rate the advertisement maker app and give your feedback to help us improve and create much more unique apps for you. Happy Designing...",
+            "version": "1.36",
+            "app_store_url": "https://apps.apple.com/us/app/advertisement-maker/id1362417191?uo=4"
         },
         {
             "name": "iOS Microsoft Lens PDF Scanner",
@@ -379,11 +379,11 @@
             "name": "iOS Microsoft 365 Office",
             "application_name": "Microsoft Copilot",
             "bundleId": "com.microsoft.officemobile",
-            "currentVersionReleaseDate": "November 23, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/34/63/1f3463ab-8a76-1319-5d08-75fd1ffe8cfd/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+            "currentVersionReleaseDate": "November 30, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/62/52/996252e5-2d3c-5362-841f-32f2c0cd1253/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
             "minimumOsVersion": "26.0",
             "releaseNotes": "\u2022 General quality and performance enhancements.",
-            "version": "2.116.2",
+            "version": "2.117",
             "app_store_url": "https://apps.apple.com/us/app/microsoft-copilot/id541164041?uo=4"
         },
         {

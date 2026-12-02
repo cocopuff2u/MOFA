@@ -1,15 +1,15 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>December 01, 2026 08:06 PM EST</last_updated>
+	<last_updated>December 02, 2026 06:47 PM EST</last_updated>
 	<package>
 		<name>MacOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
 		<bundleId>com.microsoft.Word</bundleId>
-		<currentVersionReleaseDate>November 24, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/bf/81/56bf817e-fb60-7b8e-1e85-a2c656a32962/Word_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
+		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/94/bb/7694bb6c-d285-9a27-93bb-7a4285b0ac16/Word_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
 		<minimumOsVersion>15.0</minimumOsVersion>
 		<releaseNotes>• General quality and performance enhancements.</releaseNotes>
-		<version>16.115.2</version>
+		<version>16.115.3</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-word/id462054704?mt=12&amp;uo=4</app_store_url>
 	</package>
 	<package>
@@ -38,8 +38,8 @@
 		<name>MacOS Microsoft Outlook</name>
 		<application_name>Microsoft Outlook</application_name>
 		<bundleId>com.microsoft.Outlook</bundleId>
-		<currentVersionReleaseDate>November 24, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/87/3e/4d873e81-a56c-daa6-4ba2-81e6266a631d/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
+		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/e7/f9/58e7f901-1547-8843-2e99-6e622bd29dd9/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
 		<minimumOsVersion>15.0</minimumOsVersion>
 		<releaseNotes>Feature Updates:
 • General: OLM Import is now supported for Mail and Contacts
@@ -47,15 +47,15 @@
 • Mail: OFT templates for draft creation are now supported
 • Calendar: See and update your work location and working hours from list view and agenda view
 • Calendar: Print event descriptions in plain text when printing in list view</releaseNotes>
-		<version>16.115.2</version>
+		<version>16.115.3</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-outlook/id985367838?mt=12&amp;uo=4</app_store_url>
 	</package>
 	<package>
 		<name>MacOS Microsoft OneNote</name>
 		<application_name>Microsoft OneNote</application_name>
 		<bundleId>com.microsoft.onenote.mac</bundleId>
-		<currentVersionReleaseDate>November 24, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/dc/9a/48dc9ac0-f52f-e128-3873-39a0e396e0ff/OneNote_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
+		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/b4/a4/f2b4a47a-9252-98b2-5a6f-797164c8f48c/OneNote_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
 		<minimumOsVersion>15.0</minimumOsVersion>
 		<releaseNotes>This month’s update is bug fixes only.
 
@@ -63,7 +63,7 @@ Thanks for using OneNote! We listened to your feedback and updated the applicati
  
 Having trouble? Send feedback in the app by clicking on the smiley face in the top-right of the app.
 Have an idea? Add to our feature suggestion box at https://aka.ms/onenotefeedback</releaseNotes>
-		<version>16.115.2</version>
+		<version>16.115.3</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-onenote/id784801555?mt=12&amp;uo=4</app_store_url>
 	</package>
 	<package>
@@ -129,30 +129,30 @@ If you encounter any errors, you can contact us via Help &gt; Submit Feedback.</
 		<name>MacOS Microsoft CoPilot</name>
 		<application_name>Copilot: Track &amp; Budget Money</application_name>
 		<bundleId>com.copilot.production</bundleId>
-		<currentVersionReleaseDate>November 23, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/bc/fd/44bcfd8f-5def-3a55-9cca-4ebc1fa17768/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg</icon_image>
+		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/75/99/1a7599d8-d1be-9e31-8167-e801c784d1cc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg</icon_image>
 		<minimumOsVersion>17.0</minimumOsVersion>
 		<releaseNotes>In this release:
 
 New
-• Ask the Money Assistant from wherever you are (iOS 26+). A suggested question now appears next to the assistant button on recurrings, credit cards, transactions, investment accounts, categories and more, like “Why the increase?” on a recurring that went up.
-• A new What’s New section in Settings, starting with the Money Assistant (iOS 26+). A dot on the Settings gear tells you when there’s something new.
-• Swipe to delete a conversation from your recent Money Assistant chats (iOS 26+).
-• Easier than ever to get to Copilot on your Mac or the web from your iPhone app. Find the links in Settings, then email them to yourself or copy them.
+• Meet Copilot for Households: manage your money together with a partner, family member, or housemate. Add up to two people to your subscription at no extra cost, each with their own login. Tag accounts and transactions to a member or the household, then filter by owner to see each person's spending.
+• View past months in Categories. Tap the month at the top of the list to pick any month, or swipe the ring card to move a month at a time.
+• Reverify a connection anytime. The connection sheet now offers Reverify even when a connection is healthy, a quick way to troubleshoot if something isn't syncing before contacting support.
 
 Improved
-• Consistent button styling throughout the app
-• Easier-to-read Settings
-• Smaller sheets scroll as one piece, with a subtle line under the header
-• On iPad, transaction details now follow the same order as the web app
-• A refined Money Assistant look in light and dark mode, with Genmoji and stickers in replies
+• Consistent row heights and spacing throughout the app
+• A refined tab header, with a softer gradient in dark mode and smoother transitions between tabs
+• The month picker now opens halfway and expands as you scroll, with your selected month highlighted
 
 Fixed
-• Tapping your briefing notification opens your briefing
-• Splitting a transaction saves reliably
-• Investments and Accounts cards no longer flicker behind sheets
+• In Investments, share quantities are rounded correctly, so 5 shares shows as 5
+• Transaction dates stay correct when you travel to a different time zone
+• Transactions from a connection you deleted are cleared right away
+• A clear error message if a tag doesn't save
+• Reordering your tabs in Settings applies right away
+• In Money Assistant, bar charts stay readable when category names are long (iOS 26+)
 • Other bug fixes and performance improvements</releaseNotes>
-		<version>8.8.0</version>
+		<version>9.0.0</version>
 		<app_store_url>https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651?uo=4</app_store_url>
 	</package>
 	<package>

@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>December 01, 2026 08:07 PM EST</last_updated>
+	<last_updated>December 02, 2026 06:47 PM EST</last_updated>
 	<package>
 		<name>iOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -302,11 +302,11 @@ Please reach out to us for any questions, concerns, or feature requests.</releas
 		<name>iOS Microsoft Teams</name>
 		<application_name>Microsoft Teams</application_name>
 		<bundleId>com.microsoft.skype.teams</bundleId>
-		<currentVersionReleaseDate>November 23, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/e6/1f/cce61f57-3041-4984-41fa-e43c7a96b585/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg</icon_image>
+		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/d0/ed/ebd0ed22-43d7-a281-005f-5b762c1cdb82/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg</icon_image>
 		<minimumOsVersion>17.0</minimumOsVersion>
 		<releaseNotes>Bug fixes and performance improvements</releaseNotes>
-		<version>8.21.1</version>
+		<version>8.21.2</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-teams/id1113153706?uo=4</app_store_url>
 	</package>
 	<package>
@@ -342,11 +342,11 @@ Please reach out to us for any questions, concerns, or feature requests.</releas
 		<name>iOS Microsoft Power Apps</name>
 		<application_name>Power Apps</application_name>
 		<bundleId>com.microsoft.msapps</bundleId>
-		<currentVersionReleaseDate>November 16, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/39/81/4a398109-fe7c-86f4-fb5c-1e8ae0bc7f02/PowerApps_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg</icon_image>
-		<minimumOsVersion>17.0</minimumOsVersion>
+		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/c1/1d/bac11dac-eddd-e2c8-0c15-26193b1afa71/PowerApps_AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>17.6</minimumOsVersion>
 		<releaseNotes>• Bug fixes and performance improvements</releaseNotes>
-		<version>3.26112.10</version>
+		<version>3.26114.9</version>
 		<app_store_url>https://apps.apple.com/us/app/power-apps/id1047318566?uo=4</app_store_url>
 	</package>
 	<package>
@@ -362,19 +362,14 @@ Please reach out to us for any questions, concerns, or feature requests.</releas
 	</package>
 	<package>
 		<name>iOS Microsoft Advertising</name>
-		<application_name>Advertisement Maker</application_name>
-		<bundleId>com.nra.productmarketingmaker</bundleId>
-		<currentVersionReleaseDate>June 06, 2025</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/eb/01/efeb01f9-8fdb-fe23-2ed6-e72a1a036e59/AppIcon_1-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg</icon_image>
-		<minimumOsVersion>11.0</minimumOsVersion>
-		<releaseNotes>Create stunning advertisements for your business, product, or services using the advertisement maker. 1000+ advertisement templates. Quick &amp; Easy to Use.
-
-New Version Includes:
-• Bug fixes and performance improvements.
-
-Please rate the advertisement maker app and give your feedback to help us improve and create much more unique apps for you. Happy Designing...</releaseNotes>
-		<version>1.36</version>
-		<app_store_url>https://apps.apple.com/us/app/advertisement-maker/id1362417191?uo=4</app_store_url>
+		<application_name>Google Ads</application_name>
+		<bundleId>com.google.AdWords</bundleId>
+		<currentVersionReleaseDate>November 12, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/40/88/e4408809-9a47-bec4-9087-0bd49d8dca94/logo_ads_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>16.0</minimumOsVersion>
+		<releaseNotes>We regularly update the Google Ads mobile app to provide you with a better experience managing your account on the go.</releaseNotes>
+		<version>3.43.20092307</version>
+		<app_store_url>https://apps.apple.com/us/app/google-ads/id1037457231?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft Lens PDF Scanner</name>
@@ -413,11 +408,11 @@ Please rate the advertisement maker app and give your feedback to help us improv
 		<name>iOS Microsoft 365 Admin</name>
 		<application_name>Microsoft 365 Admin</application_name>
 		<bundleId>com.microsoft.o365shdmobileapp</bundleId>
-		<currentVersionReleaseDate>September 09, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/fc/a6/7efca6a8-70d1-6b39-7443-2010382da196/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg</icon_image>
+		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/d3/55/90d355cb-0068-9758-afdd-29c4641203fc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg</icon_image>
 		<minimumOsVersion>16.0</minimumOsVersion>
 		<releaseNotes>Bug fixes for a more reliable experience.</releaseNotes>
-		<version>6.1.0</version>
+		<version>6.1.2</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-365-admin/id761397963?uo=4</app_store_url>
 	</package>
 	<package>
@@ -446,14 +441,14 @@ Please reach out to us for any questions, concerns, or feature requests.</releas
 	</package>
 	<package>
 		<name>iOS Microsoft 365 Office</name>
-		<application_name>Microsoft Copilot</application_name>
-		<bundleId>com.microsoft.officemobile</bundleId>
+		<application_name>Microsoft Word</application_name>
+		<bundleId>com.microsoft.Office.Word</bundleId>
 		<currentVersionReleaseDate>November 30, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/62/52/996252e5-2d3c-5362-841f-32f2c0cd1253/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg</icon_image>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/7e/39/617e3916-8659-36f8-4318-d3715824c853/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg</icon_image>
 		<minimumOsVersion>26.0</minimumOsVersion>
 		<releaseNotes>• General quality and performance enhancements.</releaseNotes>
-		<version>2.117</version>
-		<app_store_url>https://apps.apple.com/us/app/microsoft-copilot/id541164041?uo=4</app_store_url>
+		<version>2.116.2</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-word/id586447913?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft Skype for Business</name>

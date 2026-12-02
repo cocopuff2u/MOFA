@@ -1,5 +1,11 @@
-last_scan_date: December 01, 2026 08:06 PM EST
+last_scan_date: December 02, 2026 06:47 PM EST
 updates:
+- date_text: December 01, 2026
+  security_updates:
+    N/A:
+    - cve_name: N/A
+      url: null
+  version: Version 16.115.3 (Build 26112915)
 - date_text: November 24, 2026
   security_updates:
     N/A:

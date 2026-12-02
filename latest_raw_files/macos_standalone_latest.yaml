@@ -1,4 +1,4 @@
-last_updated: December 01, 2026 12:27 AM EST
+last_updated: December 01, 2026 08:03 PM EST
 packages:
 - name: Microsoft Office Suite
   application_id: Data sourced from Outlook (CurrentThrottle)
@@ -32,72 +32,72 @@ packages:
   application_id: MSWD2019
   application_name: Microsoft Word.app
   CFBundleVersion: com.microsoft.word
-  short_version: 16.115.2 (26112215)
-  full_version: 16.115.26112215
-  last_updated: November 22, 2026
+  short_version: 16.115.3 (26112915)
+  full_version: 16.115.26112915
+  last_updated: November 29, 2026
   min_os: '15.0'
-  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Word_16.115.26112215_Updater.pkg
-  app_update_sha1: 94633b9d1ec3e63dbe51822c9a6f539a22371bd0
-  app_update_sha256: 6189b4b9dbf51420107e3ec0a814a4c721ea142127132e0560eff9f4592ed600
+  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Word_16.115.26112915_Updater.pkg
+  app_update_sha1: 1a95f029e41decd6428befd60a7034ead5db8483
+  app_update_sha256: 71282c0cc3156fc0959e13de401141c0208f3483b0b26bc0b2e2e99eddf58c51
   full_update_download: https://go.microsoft.com/fwlink/?linkid=525134
-  full_update_sha1: 5e8cfff3e3acf7a99e6d18f592b5de712660b8d3
-  full_update_sha256: 4a1b814985452ef28fa652d30f09be4d315ea9ecc5355dc8cfe239a2720cc443
+  full_update_sha1: c791b7ff0d51f9cf58a43d18ee691dbc9d2770e3
+  full_update_sha256: f2dc3db649e32e9bc21117165a756215773ed912b79adfd0b246473ae0a37e46
 - name: Excel
   application_id: XCEL2019
   application_name: Microsoft Excel.app
   CFBundleVersion: com.microsoft.excel
-  short_version: 16.115.2 (26112215)
-  full_version: 16.115.26112215
-  last_updated: November 22, 2026
+  short_version: 16.115.3 (26112915)
+  full_version: 16.115.26112915
+  last_updated: November 29, 2026
   min_os: '15.0'
-  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Excel_16.115.26112215_Updater.pkg
-  app_update_sha1: 2f7930d97bca7c69423985c1c2fc4afa3a4e6ab9
-  app_update_sha256: 6cb43aa217bb6ad9e77aca036a44a4fbc34c538c49ced995a40a06ec58c6361a
+  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Excel_16.115.26112915_Updater.pkg
+  app_update_sha1: 107e214158dcfca7f1f2147617b6c2b4aeb2c889
+  app_update_sha256: e2b9a8f5a8fc9fb5439a62056440b60945cf1c484df1e9acf1f116a3c1f6493b
   full_update_download: https://go.microsoft.com/fwlink/?linkid=525135
-  full_update_sha1: 69f8faabcac52756466f7902c71cb727de0464c4
-  full_update_sha256: 892c2a5f6676118bba6d4b9f3af22c1aa0b6667c556071ba7e4bbad85edee1e3
+  full_update_sha1: 6c296e8801fb4bc4cecd55383a5fafdf74e8f8ac
+  full_update_sha256: ac76af6e6872c2c0260e3af461c41ec34706b6a3f65789437beb6ebcf2dbbd4a
 - name: PowerPoint
   application_id: PPT32019
   application_name: Microsoft PowerPoint.app
   CFBundleVersion: com.microsoft.powerpoint
-  short_version: 16.115.2 (26112215)
-  full_version: 16.115.26112215
-  last_updated: November 22, 2026
+  short_version: 16.115.3 (26112915)
+  full_version: 16.115.26112915
+  last_updated: November 29, 2026
   min_os: '15.0'
-  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_PowerPoint_16.115.26112215_Updater.pkg
-  app_update_sha1: 175eae87f4b66803b8df86a3ccdf6602c979e571
-  app_update_sha256: a932971b68b75cd5b1950bb1b41784ce8d90e6e892639e135e1316d322225273
+  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_PowerPoint_16.115.26112915_Updater.pkg
+  app_update_sha1: 97ef64095bc387b822e4233c5a680240d84a1e3a
+  app_update_sha256: c2bcbe8a811c1ad4da4c9c9512bf2fcee87105d3139e8ab6a651b26bb57b615d
   full_update_download: https://go.microsoft.com/fwlink/?linkid=525136
-  full_update_sha1: 3a7c933fdf2c07b3e2f45d43197d4e595188b241
-  full_update_sha256: 6e6f7069b5e8050f396ecabcc9904517c2b385084cb840d01977c329253c557d
+  full_update_sha1: 868546ab35e1cd80cd9597fbf49057a6d75b76f3
+  full_update_sha256: 2a2fd7390ce68d3c03b767f4371da97dccdc9060cfc36e0342e669f1bdd76e2b
 - name: Outlook
   application_id: OPIM2019
   application_name: Microsoft Outlook.app
   CFBundleVersion: com.microsoft.outlook
-  short_version: 16.115.2 (26112215)
-  full_version: 16.115.26112215
-  last_updated: November 22, 2026
+  short_version: 16.115.3 (26112915)
+  full_version: 16.115.26112915
+  last_updated: November 29, 2026
   min_os: '15.0'
-  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Outlook_16.115.26112215_Updater.pkg
-  app_update_sha1: b60820d9ddb9ad4901d3e941bd54f4886058e178
-  app_update_sha256: 351b8f02e1acd05beb04cb7c9aac47fbcb8a5270aaeac62e8e0f70646b1e8613
+  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Outlook_16.115.26112915_Updater.pkg
+  app_update_sha1: 7e69a891bb834b445703683e754c34134bee2050
+  app_update_sha256: dfd4cec7b02e856566aac1989d3f503f0c85dc89e08e121a21b31dda5922ae60
   full_update_download: https://go.microsoft.com/fwlink/?linkid=2228621
-  full_update_sha1: b60820d9ddb9ad4901d3e941bd54f4886058e178
-  full_update_sha256: 351b8f02e1acd05beb04cb7c9aac47fbcb8a5270aaeac62e8e0f70646b1e8613
+  full_update_sha1: 7e69a891bb834b445703683e754c34134bee2050
+  full_update_sha256: dfd4cec7b02e856566aac1989d3f503f0c85dc89e08e121a21b31dda5922ae60
 - name: OneNote
   application_id: ONMC2019
   application_name: Microsoft OneNote.app
   CFBundleVersion: com.microsoft.onenote.mac
-  short_version: 16.115.2 (26112215)
-  full_version: 16.115.26112215
-  last_updated: November 22, 2026
+  short_version: 16.115.3 (26112915)
+  full_version: 16.115.26112915
+  last_updated: November 29, 2026
   min_os: '15.0'
-  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_OneNote_16.115.26112215_Updater.pkg
-  app_update_sha1: 7c7543993c20950fd7050d66ab592fb710dca67b
-  app_update_sha256: c4f9a6188d6a107b7068ddfce28a3e9946881c7f25a35c30e28e6869ba510a41
+  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_OneNote_16.115.26112915_Updater.pkg
+  app_update_sha1: 789fe70badb56c1c4ee89db1682f68aa78686848
+  app_update_sha256: e7003d0939e64f6a90e3963e61fa845cfb68d73b66e1621f616eef21c59b4667
   full_update_download: https://go.microsoft.com/fwlink/?linkid=820886
-  full_update_sha1: 7c7543993c20950fd7050d66ab592fb710dca67b
-  full_update_sha256: c4f9a6188d6a107b7068ddfce28a3e9946881c7f25a35c30e28e6869ba510a41
+  full_update_sha1: 789fe70badb56c1c4ee89db1682f68aa78686848
+  full_update_sha256: e7003d0939e64f6a90e3963e61fa845cfb68d73b66e1621f616eef21c59b4667
 - name: Skype
   application_id: MSFB16
   application_name: Skype for Business.app
@@ -130,16 +130,16 @@ packages:
   application_id: IMCP01
   application_name: Company Portal.app
   CFBundleVersion: com.microsoft.CompanyPortalMac
-  short_version: 5.2610.0
-  full_version: 53.2609011.000
-  last_updated: September 30, 2026
+  short_version: 5.2611.22
+  full_version: 53.2611001.000
+  last_updated: November 20, 2026
   min_os: '11.0'
-  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/CompanyPortal_5.2610.0-Upgrade.pkg
-  app_update_sha1: dd4a0748ba5c581fc4820f796610d946771dacef
-  app_update_sha256: 9c1d00eb77e807448181ae23c08413f2a8bcad55943c69efad732d80a809046e
+  app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/CompanyPortal_5.2611.22-Upgrade.pkg
+  app_update_sha1: a6a2aa19887bb867f923c848dbd3808408d6b37b
+  app_update_sha256: ab72edc5139a838d1729461ff765d56e555d72bf88a6822484233b8c9b8c43bd
   full_update_download: https://go.microsoft.com/fwlink/?linkid=853070
-  full_update_sha1: f49fc5958ac52c9993bbe89e4882bf83579cc7b0
-  full_update_sha256: 6e64ca365fce10bb5927bebf71ec0d13a223bb50b8e95d2550a3be0352ab2b55
+  full_update_sha1: abf095ef57314487a26631b4f53c251d5870f044
+  full_update_sha256: 12e3630fcf660a2377ebaaf43c1dfbc10b49ae4ed91e08ad292cd8cd93ad9b54
 - name: Defender For Endpoint
   application_id: WDAV00
   application_name: Microsoft Defender.app

@@ -1,4 +1,4 @@
-last_updated: December 01, 2026 08:11 PM EST
+last_updated: December 02, 2026 06:53 PM EST
 packages:
 - name: PowerShell
   application_id: N/A
@@ -88,14 +88,14 @@ packages:
   application_id: N/A
   application_name: Azure Developer CLI (azd)
   CFBundleVersion: N/A
-  short_version: 1.40.0
-  full_version: 1.40.0
-  last_updated: November 25, 2026
+  short_version: 1.40.1
+  full_version: 1.40.1
+  last_updated: December 02, 2026
   min_os: N/A
-  update_download: https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.0/azd-darwin-arm64.zip
-  latest_download: https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.0/azd-darwin-arm64.zip
-  sha1: ef405ea9327961939e7ee9748e26e318cd40b95e
-  sha256: b4bf02981d3e28e875e1e9247721cb570cd92f2cf585975fc017d5cafa7baa86
+  update_download: https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.1/azd-darwin-arm64.zip
+  latest_download: https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.1/azd-darwin-arm64.zip
+  sha1: ef38f94513435c864dff5833256bc62573b884fa
+  sha256: d285431359ed9bac23835921e7d82a0b6391e0ea82dbeccd2ede285b4f14f21e
 - name: AzCopy
   application_id: N/A
   application_name: AzCopy

@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <Releases>
-    <last_scan_date>December 01, 2026 12:27 AM EST</last_scan_date>
+    <last_scan_date>December 01, 2026 08:06 PM EST</last_scan_date>
     <platform id="mac" name="New Teams for Mac" cloud="Public">
         <release>
             <date>November 24, 2026</date>
@@ -588,6 +588,108 @@
         </release>
     </platform>
     <platform id="ios" name="Teams for iOS" cloud="Public">
+        <release>
+            <date>November 23, 2026</date>
+            <version>8.21.1 (100772026212702)</version>
+            <slimcore_version>2026.40.01.15</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>November 21, 2026</date>
+            <version>8.21.0 (100772026212501)</version>
+            <slimcore_version>2026.40.01.15</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>November 18, 2026</date>
+            <version>8.20.1 (100772026203301)</version>
+            <slimcore_version>2026.33.01.16</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>November 07, 2026</date>
+            <version>8.20.0 (100772026202402)</version>
+            <slimcore_version>2026.33.01.15</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>November 05, 2026</date>
+            <version>8.19.3 (100772026193601)</version>
+            <slimcore_version>2026.33.01.15</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>October 30, 2026</date>
+            <version>8.19.2 (100772026193101)</version>
+            <slimcore_version>2026.33.01.15</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>October 23, 2026</date>
+            <version>8.19.1 (100772026192401)</version>
+            <slimcore_version>2026.33.01.15</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>October 22, 2026</date>
+            <version>8.19.0 (100772026192302)</version>
+            <slimcore_version>2026.33.01.10</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>October 17, 2026</date>
+            <version>8.18.2 (100772026183301)</version>
+            <slimcore_version>2026.33.01.10</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>October 15, 2026</date>
+            <version>8.18.1 (100772026183101)</version>
+            <slimcore_version>2026.33.01.10</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>October 09, 2026</date>
+            <version>8.18.0 (100772026182505)</version>
+            <slimcore_version>2026.33.01.10</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>September 30, 2026</date>
+            <version>8.17.1 (100772026173601)</version>
+            <slimcore_version>2026.29.01.14</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>September 23, 2026</date>
+            <version>8.17.0 (100772026172901)</version>
+            <slimcore_version>2026.29.01.14</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>September 17, 2026</date>
+            <version>8.16.3 (100772026163601)</version>
+            <slimcore_version>2026.29.01.14</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>September 12, 2026</date>
+            <version>8.16.2 (100772026163102)</version>
+            <slimcore_version>2026.29.01.14</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>September 09, 2026</date>
+            <version>8.16.1 (100772026162903)</version>
+            <slimcore_version>2026.29.01.14</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
+        <release>
+            <date>September 03, 2026</date>
+            <version>8.16.0 (100772026162301)</version>
+            <slimcore_version>2026.29.01.13</slimcore_version>
+            <rolling_out>false</rolling_out>
+        </release>
         <release>
             <date>August 24, 2026</date>
             <version>8.15.0 (100772026152401)</version>

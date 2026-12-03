@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 02, 2026 06:53 PM EST",
+    "last_updated": "December 03, 2026 06:34 PM EST",
     "packages": [
         {
             "name": "PowerShell",
@@ -104,14 +104,14 @@
             "application_id": "N/A",
             "application_name": "Azure Developer CLI (azd)",
             "CFBundleVersion": "N/A",
-            "short_version": "1.40.1",
-            "full_version": "1.40.1",
-            "last_updated": "December 02, 2026",
+            "short_version": "1.3.0",
+            "full_version": "1.3.0",
+            "last_updated": "December 03, 2026",
             "min_os": "N/A",
-            "update_download": "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.1/azd-darwin-arm64.zip",
-            "latest_download": "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.1/azd-darwin-arm64.zip",
-            "sha1": "ef38f94513435c864dff5833256bc62573b884fa",
-            "sha256": "d285431359ed9bac23835921e7d82a0b6391e0ea82dbeccd2ede285b4f14f21e"
+            "update_download": "https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-agents_1.3.0/azure-ai-agents-darwin-arm64.zip",
+            "latest_download": "https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-agents_1.3.0/azure-ai-agents-darwin-arm64.zip",
+            "sha1": "a612f62b68ea8077d09a2fea05a7e0372eb7e69d",
+            "sha256": "b3351e59c7ab29d643c60def95d1b92d2d503a2c24a9f3dd1911f4b920e82c88"
         },
         {
             "name": "AzCopy",

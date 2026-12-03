@@ -1,5 +1,5 @@
 latest:
-  last_updated: December 02, 2026 06:48 PM EST
+  last_updated: December 03, 2026 06:32 PM EST
   release_notes:
     source: https://support.microsoft.com/en-us/office/onedrive-release-notes-845dcf18-f921-435e-bf28-4e24b95e5fc0
     production:
@@ -185,22 +185,22 @@ latest:
       Release notes: 26.204.1019.0009 ( universal ) Target Date: Jan 18, 2027 (candidate,
       not yet rolling out)'
   - name: Insider Ring
-    short_version: 26.228.1122
+    short_version: 26.218.1108
     application_id: ONDR18
     application_name: OneDrive.app
     CFBundleVersion: com.microsoft.onedrive
-    full_update_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0002/universal/OneDrive.pkg
+    full_update_download: https://oneclient.sfx.ms/Mac/Installers/26.218.1108.0006/universal/OneDrive.pkg
     full_update_sha1: N/A
-    full_update_sha256: 19c19344d91f589a599fbf7b4002e9e9fdb1594725c5ebdd50fa8d69d5af9e3e
-    last_updated: December 02, 2026 06:48 PM EST
-    build: 26.228.1122.0002
+    full_update_sha256: ccc1ff5bcab3ce7a1d47d9e783f6766648a73cf4a15000bed28213745f91c363
+    last_updated: December 03, 2026 06:32 PM EST
+    build: 26.218.1108.0006
     rollout_percent: '100'
     min_applicable: 17.003.6389.0225
     max_applicable: 26.999.9999.9999
-    intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0002/OneDrive.pkg
-    intel_update_sha256: 339f423aca0309fd8abe0d9cd0ebae809c66a2908b64c158e5a648bbcc670492
-    universal_zip_download: https://oneclient.sfx.ms/Mac/Apps/26.228.1122.0002/universal/OneDrive.zip
-    universal_zip_sha1: 08ef2e8b4a266b519ecff0904c6b805f5ad43eeb
+    intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.218.1108.0006/OneDrive.pkg
+    intel_update_sha256: 853af2ba5d28e3fac022834fcdba1fefc49110f2828c686d8f56fd14f0daa41b
+    universal_zip_download: https://oneclient.sfx.ms/Mac/Apps/26.218.1108.0006/universal/OneDrive.zip
+    universal_zip_sha1: c4e39e21bbecc9511ca6d71bda25a761068278cf
     release_date: N/A
     release_ring: N/A
     first_seen: December 02, 2026
@@ -217,23 +217,23 @@ latest:
     application_id: ONDR18
     application_name: OneDrive.app
     CFBundleVersion: com.microsoft.onedrive
-    full_update_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0001/universal/OneDrive.pkg
+    full_update_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0002/universal/OneDrive.pkg
     full_update_sha1: N/A
-    full_update_sha256: 0052729045ccd6c328c25a3d4e48e5af7aefa3940b1ddc6994876341f8d4d1fb
-    last_updated: December 02, 2026 06:48 PM EST
-    build: 26.228.1122.0001
+    full_update_sha256: 19c19344d91f589a599fbf7b4002e9e9fdb1594725c5ebdd50fa8d69d5af9e3e
+    last_updated: December 03, 2026 06:32 PM EST
+    build: 26.228.1122.0002
     rollout_percent: '100'
     min_applicable: 17.003.6389.0225
     max_applicable: 26.999.9999.9999
-    intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0001/OneDrive.pkg
-    intel_update_sha256: 1d9fcaa759f54c432a8502ef6691fb2691872e60a0de2d6251650b2cf4144fb3
-    universal_zip_download: https://oneclient.sfx.ms/Mac/Apps/26.228.1122.0001/universal/OneDrive.zip
-    universal_zip_sha1: ffeb7a3c7001eb132cfcfff6c0725a27c98c6203
+    intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0002/OneDrive.pkg
+    intel_update_sha256: 339f423aca0309fd8abe0d9cd0ebae809c66a2908b64c158e5a648bbcc670492
+    universal_zip_download: https://oneclient.sfx.ms/Mac/Apps/26.228.1122.0002/universal/OneDrive.zip
+    universal_zip_sha1: 08ef2e8b4a266b519ecff0904c6b805f5ad43eeb
     release_date: N/A
     release_ring: N/A
-    first_seen: November 23, 2026
+    first_seen: December 03, 2026
     min_macos: N/A
-    cdn_published: November 23, 2026
+    cdn_published: December 2, 2026
     fwlink: N/A
     updater: OneDrive.app in-app updater
     source: https://g.live.com/0USSDMC_W5T/StandaloneMsitSlowManifest
@@ -241,27 +241,27 @@ latest:
     sha256_verified: N/A
     note: N/A
   - name: MSIT Fast Ring (Preview)
-    short_version: 26.235.1201
+    short_version: 26.236.1202
     application_id: ONDR18
     application_name: OneDrive.app
     CFBundleVersion: com.microsoft.onedrive
-    full_update_download: https://oneclient.sfx.ms/Mac/Installers/26.235.1201.0001/universal/OneDrive.pkg
+    full_update_download: https://oneclient.sfx.ms/Mac/Installers/26.236.1202.0001/universal/OneDrive.pkg
     full_update_sha1: N/A
-    full_update_sha256: aeaa0f1a4b623b01a0edb3fdd577cc2200ad8dbb875b73fb43c73b73400274a7
-    last_updated: December 02, 2026 06:48 PM EST
-    build: 26.235.1201.0001
+    full_update_sha256: 2b6b257f8081d589fd21cb0d2e9c4696defe31abe7e5cbe5d47a3f29a0d21d3f
+    last_updated: December 03, 2026 06:32 PM EST
+    build: 26.236.1202.0001
     rollout_percent: '100'
     min_applicable: 17.003.6389.0225
     max_applicable: 26.999.9999.9999
-    intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.235.1201.0001/OneDrive.pkg
-    intel_update_sha256: 7e88ea999d8b507ec3acc42a66ca2f58c572c92893d00df496ee6bf7e2878b28
-    universal_zip_download: https://oneclient.sfx.ms/Mac/Apps/26.235.1201.0001/universal/OneDrive.zip
-    universal_zip_sha1: 0a0fa0f14f2b4fd84ddce2edea3b5bb1e668a0f4
+    intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.236.1202.0001/OneDrive.pkg
+    intel_update_sha256: 0c86267e525c53dbe145df838ece41fd9790389e0459793377db8dae98c4f756
+    universal_zip_download: https://oneclient.sfx.ms/Mac/Apps/26.236.1202.0001/universal/OneDrive.zip
+    universal_zip_sha1: f4641bc1592648f6cfaaf10ac027e832f4408901
     release_date: N/A
     release_ring: N/A
-    first_seen: December 02, 2026
+    first_seen: December 03, 2026
     min_macos: N/A
-    cdn_published: December 2, 2026
+    cdn_published: December 3, 2026
     fwlink: N/A
     updater: OneDrive.app in-app updater
     source: https://g.live.com/0USSDMC_W5T/StandaloneMsitFastManifest

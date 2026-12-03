@@ -1,24 +1,24 @@
 EdgeInsiderVersions:
-  last_updated: December 02, 2026 06:53 PM EST
+  last_updated: December 03, 2026 06:34 PM EST
   Version:
   - Name: current
-    Version: 158.0.4370.45
+    Version: 158.0.4370.61
     Application_ID: EDGE01
     Application_Name: Microsoft Edge.app
     CFBundleVersion: com.microsoft.edgemac
-    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/29fb8188-da01-426d-ae95-74e0cd91b45e/MicrosoftEdge-158.0.4370.45.pkg
-    Full_Update_Sha1: bce0bb967631542c7069d3feba97ef89c0294fc6
-    Full_Update_Sha256: b042770ef89cc6b6bd85c967d64100b331deb7cdd6ef0d7c3f8c6eef10306231
-    Last_Update: November 25, 2026 04:13 PM EST
+    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/055d4b52-0a26-424a-bd8c-e1a26c5072bf/MicrosoftEdge-158.0.4370.61.pkg
+    Full_Update_Sha1: cc2539e9d02f7f9f3e8e6c23d3572f13bc62cddd
+    Full_Update_Sha256: 16ef2d9eb4ed259a618309d7051282a7c8d2c984377c69e8058daf5b7dd9a1f8
+    Last_Update: December 03, 2026 04:29 PM EST
   - Name: canary
-    Version: 160.0.4440.0
+    Version: 160.0.4442.0
     Application_ID: EDGE01
     Application_Name: Microsoft Edge.app
     CFBundleVersion: com.microsoft.edgemac
-    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/17587d89-caa5-4d95-9a2f-15ee041b60a1/MicrosoftEdgeCanary-160.0.4440.0.pkg
-    Full_Update_Sha1: 3e467107ad6850826386bece0baa9474c9be6dac
-    Full_Update_Sha256: cd2a9a9582dfc1169852813059fc07389625349a71caa4dd0b42bf225a697718
-    Last_Update: December 02, 2026 04:58 PM EST
+    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/78bcf0ad-3c8d-4fbb-bbc6-4160631fd280/MicrosoftEdgeCanary-160.0.4442.0.pkg
+    Full_Update_Sha1: 72a270f43c3aa0709482b25313f39a37f8ded3d7
+    Full_Update_Sha256: 1383bb4b3be15b68a97864a451c60e7a896017b157e226313886c1ee0fa786b5
+    Last_Update: December 03, 2026 05:01 PM EST
   - Name: dev
     Version: 160.0.4435.0
     Application_ID: EDGE01

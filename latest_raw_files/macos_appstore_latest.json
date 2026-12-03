@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 02, 2026 06:47 PM EST",
+    "last_updated": "December 03, 2026 06:31 PM EST",
     "packages": [
         {
             "name": "MacOS Microsoft Word",
@@ -27,11 +27,11 @@
             "name": "MacOS Microsoft PowerPoint",
             "application_name": "Microsoft PowerPoint",
             "bundleId": "com.microsoft.Powerpoint",
-            "currentVersionReleaseDate": "November 24, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/c4/4c/bac44c17-6db1-7041-222a-b8d6f590e607/Powerpoint_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png",
+            "currentVersionReleaseDate": "December 02, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/2a/db/962adb4b-4749-ccc5-5a0a-6c725421d378/Powerpoint_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png",
             "minimumOsVersion": "15.0",
             "releaseNotes": "\u2022 General quality and performance enhancements.",
-            "version": "16.115.2",
+            "version": "16.115.3",
             "app_store_url": "https://apps.apple.com/us/app/microsoft-powerpoint/id462062816?mt=12&uo=4"
         },
         {
@@ -69,14 +69,14 @@
         },
         {
             "name": "MacOS RMS Sharing",
-            "application_name": "Share-A-Cart",
-            "bundleId": "com.shareacart.Share-A-Cart-for-Everything",
-            "currentVersionReleaseDate": "November 27, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/6c/d9/406cd913-2add-ab84-bc5f-c13e3e0bdae3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-            "minimumOsVersion": "15.1",
-            "releaseNotes": "Updated extension.",
-            "version": "4.5.2",
-            "app_store_url": "https://apps.apple.com/us/app/share-a-cart/id1537641390?uo=4"
+            "application_name": "Xiaomi Interconnectivity",
+            "bundleId": "com.xiaomi.hyperConnect",
+            "currentVersionReleaseDate": "December 01, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/7f/42/197f4228-d51a-d1c8-ace8-ab39a8d43468/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+            "minimumOsVersion": "14.0",
+            "releaseNotes": "We've improved the user experience and  fixed some known issues in this version.",
+            "version": "3.3.0",
+            "app_store_url": "https://apps.apple.com/us/app/xiaomi-interconnectivity/id6673908449?uo=4"
         },
         {
             "name": "MacOS Microsoft Windows App",

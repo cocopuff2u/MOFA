@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <EdgeInsiderVersions>
-  <last_updated>December 04, 2026 07:48 AM EST</last_updated>
+  <last_updated>December 04, 2026 04:21 PM EST</last_updated>
   <Version>
     <Name>current</Name>
     <Version>158.0.4370.61</Version>
@@ -36,13 +36,13 @@
   </Version>
   <Version>
     <Name>beta</Name>
-    <Version>159.0.4402.36</Version>
+    <Version>159.0.4402.43</Version>
     <Application_ID>EDGE01</Application_ID>
     <Application_Name>Microsoft Edge.app</Application_Name>
     <CFBundleVersion>com.microsoft.edgemac</CFBundleVersion>
-    <Full_Update_Download>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/0823a87d-2f91-4bde-a30e-b63b0e2dee31/MicrosoftEdgeBeta-159.0.4402.36.pkg</Full_Update_Download>
-    <Full_Update_Sha1>9209c3b342349f31721bd2bdbe13f9373bfab048</Full_Update_Sha1>
-    <Full_Update_Sha256>0752dea0f6491276342ad691e954fc4d024261132889b9a697a4fac86e5077c4</Full_Update_Sha256>
-    <Last_Update>December 01, 2026 03:15 PM EST</Last_Update>
+    <Full_Update_Download>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ac99e15d-4d6a-4dd3-bcae-bacf3d42374b/MicrosoftEdgeBeta-159.0.4402.43.pkg</Full_Update_Download>
+    <Full_Update_Sha1>c2680a9aadb52f38acc2460d9544fe1fc0a6aad8</Full_Update_Sha1>
+    <Full_Update_Sha256>a3c43425afa1b194ae9853a37c1613e654208e66a72fd98bde50648bdc416d8c</Full_Update_Sha256>
+    <Last_Update>December 04, 2026 12:58 PM EST</Last_Update>
   </Version>
 </EdgeInsiderVersions>

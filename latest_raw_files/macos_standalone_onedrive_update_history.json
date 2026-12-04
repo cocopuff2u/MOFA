@@ -1,7 +1,7 @@
 {
   "Releases": {
-    "last_scan_date": "December 03, 2026 06:32 PM EST",
-    "total_builds": "159",
+    "last_scan_date": "December 04, 2026 07:48 AM EST",
+    "total_builds": "160",
     "release": [
       {
         "build": "26.236.1202.0001",
@@ -62,6 +62,21 @@
         "intel_sha256": "84b8f3b9fd804f42e550c2e84c70900526c312dc4f077ea7645bae5d366b9ba1",
         "download_available": "true",
         "sources": "manifest:StandaloneMsitFastManifest"
+      },
+      {
+        "build": "26.228.1122.0003",
+        "version": "26.228.1122",
+        "release_date": "N/A",
+        "deferred_release_date": "N/A",
+        "cdn_published": "December 3, 2026",
+        "first_seen": "December 04, 2026",
+        "rings": "MSIT Slow",
+        "universal_download": "https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/universal/OneDrive.pkg",
+        "universal_sha256": "34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461",
+        "intel_download": "https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/OneDrive.pkg",
+        "intel_sha256": "3455241a08fd5e95363a5e717bb8a3b3cebd1863ce644554730da3465dc9235b",
+        "download_available": "true",
+        "sources": "manifest:StandaloneMsitSlowManifest"
       },
       {
         "build": "26.228.1122.0002",

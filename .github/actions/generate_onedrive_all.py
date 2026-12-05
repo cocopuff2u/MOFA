@@ -482,7 +482,8 @@ def fwlink_if_serves(url, build):
 
 def pick_production(candidates, mac_table):
     """The manifest whose released build matches the release notes' Production version,
-    else the newest released build."""
+    else the first candidate (the standalone updater manifest, which tracks the release
+    notes; the in-app manifest rolls builds out early)."""
     candidates = [c for c in candidates if c[2]]
     if not candidates:
         return None
@@ -492,13 +493,13 @@ def pick_production(candidates, mac_table):
         if target and e["build"] == target:
             return m, u, e
     if target:
-        msg = f"OneDrive: no Production manifest has the release-notes build {target}; using the newest"
+        msg = f"OneDrive: no Production manifest has the release-notes build {target}; using {released[0][0]}"
         logging.warning(msg)
         print(f"::warning title=OneDrive Production mismatch::{msg}")
     else:
         print("::warning title=OneDrive release notes::Could not read the Production version from the "
-              "release notes; Production Ring fell back to the newest manifest build")
-    return max(released, key=lambda c: version_key(c[2]["build"]))
+              f"release notes; Production Ring fell back to {released[0][0]}")
+    return released[0]
 
 
 def production_packages(cfg, sa_entries, mac_table, dates, builds_seen):
@@ -507,8 +508,8 @@ def production_packages(cfg, sa_entries, mac_table, dates, builds_seen):
     for e in in_app:
         builds_seen[e["build"]] = e
     candidates = [
-        (cfg["in_app"], "OneDrive.app in-app updater", in_app),
         (cfg["standalone"], "OneDriveStandaloneUpdater (legacy LaunchAgent)", sa_entries),
+        (cfg["in_app"], "OneDrive.app in-app updater", in_app),
     ]
     picked = pick_production(candidates, mac_table)
     if not picked:
@@ -517,7 +518,7 @@ def production_packages(cfg, sa_entries, mac_table, dates, builds_seen):
     manifest, updater, current = picked
     target = notes_build(mac_table.get("Production", {}).get("released"))
     why = ("matches the release notes' Production version" if current["build"] == target
-           else "newest fully rolled-out Production build (release notes did not match any manifest)")
+           else "release notes did not match any manifest, so this is the standalone updater's build")
     pkg = package_from_entry("Production Ring", current, updater,
                              fwlink_if_serves(cfg["fwlink"], current["build"]), dates,
                              note=f"From {manifest}; {why}")

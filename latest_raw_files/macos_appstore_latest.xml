@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>December 04, 2026 10:19 PM EST</last_updated>
+	<last_updated>December 05, 2026 07:53 AM EST</last_updated>
 	<package>
 		<name>MacOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -79,14 +79,14 @@ Have an idea? Add to our feature suggestion box at https://aka.ms/onenotefeedbac
 	</package>
 	<package>
 		<name>MacOS RMS Sharing</name>
-		<application_name>Xiaomi Interconnectivity</application_name>
-		<bundleId>com.xiaomi.hyperConnect</bundleId>
-		<currentVersionReleaseDate>December 01, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/7f/42/197f4228-d51a-d1c8-ace8-ab39a8d43468/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg</icon_image>
-		<minimumOsVersion>14.0</minimumOsVersion>
-		<releaseNotes>We've improved the user experience and  fixed some known issues in this version.</releaseNotes>
-		<version>3.3.0</version>
-		<app_store_url>https://apps.apple.com/us/app/xiaomi-interconnectivity/id6673908449?uo=4</app_store_url>
+		<application_name>Share-A-Cart</application_name>
+		<bundleId>com.shareacart.Share-A-Cart-for-Everything</bundleId>
+		<currentVersionReleaseDate>November 27, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/6c/d9/406cd913-2add-ab84-bc5f-c13e3e0bdae3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>15.1</minimumOsVersion>
+		<releaseNotes>Updated extension.</releaseNotes>
+		<version>4.5.2</version>
+		<app_store_url>https://apps.apple.com/us/app/share-a-cart/id1537641390?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>MacOS Microsoft Windows App</name>
@@ -129,30 +129,24 @@ If you encounter any errors, you can contact us via Help &gt; Submit Feedback.</
 		<name>MacOS Microsoft CoPilot</name>
 		<application_name>Copilot: Track &amp; Budget Money</application_name>
 		<bundleId>com.copilot.production</bundleId>
-		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/75/99/1a7599d8-d1be-9e31-8167-e801c784d1cc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg</icon_image>
+		<currentVersionReleaseDate>December 04, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/ad/80/cead80e6-919c-3c03-541b-b2cbf2efebd7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg</icon_image>
 		<minimumOsVersion>17.0</minimumOsVersion>
 		<releaseNotes>In this release:
 
-New
-• Meet Copilot for Households: manage your money together with a partner, family member, or housemate. Add up to two people to your subscription at no extra cost, each with their own login. Tag accounts and transactions to a member or the household, then filter by owner to see each person's spending.
-• View past months in Categories. Tap the month at the top of the list to pick any month, or swipe the ring card to move a month at a time.
-• Reverify a connection anytime. The connection sheet now offers Reverify even when a connection is healthy, a quick way to troubleshoot if something isn't syncing before contacting support.
-
 Improved
-• Consistent row heights and spacing throughout the app
-• A refined tab header, with a softer gradient in dark mode and smoother transitions between tabs
-• The month picker now opens halfway and expands as you scroll, with your selected month highlighted
+• Refined Accounts and Investments cards, with numbers that hold their place when you switch views and a lighter look in dark mode
+• In Households, filter Transactions by more than one member at a time
+• Inviting someone who already has a pending household invite now offers to resend it
+• Clearer wording on Household flows, like when you invite someone or change the owner
 
 Fixed
-• In Investments, share quantities are rounded correctly, so 5 shares shows as 5
-• Transaction dates stay correct when you travel to a different time zone
-• Transactions from a connection you deleted are cleared right away
-• A clear error message if a tag doesn't save
-• Reordering your tabs in Settings applies right away
-• In Money Assistant, bar charts stay readable when category names are long (iOS 26+)
+• Accepting a household invite opens the join screen even if you already set up your account
+• On smaller iPhones, the new transaction form stays clear of the keyboard
+• Tapping a Money Assistant notification opens the chat at the new reply (iOS 26+)
+• Money Assistant keeps loading your reply if the connection drops, instead of showing an error (iOS 26+)
 • Other bug fixes and performance improvements</releaseNotes>
-		<version>9.0.0</version>
+		<version>9.0.1</version>
 		<app_store_url>https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651?uo=4</app_store_url>
 	</package>
 	<package>

@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 06, 2026 08:43 PM EST",
+    "last_updated": "December 07, 2026 05:56 AM EST",
     "packages": [
         {
             "name": "Word",
@@ -90,14 +90,14 @@
             "application_id": "TEAMS21",
             "application_name": "Microsoft Teams.app",
             "CFBundleVersion": "com.microsoft.teams2",
-            "short_version": "26334.2002.5446.5863",
-            "full_version": "26334.2002.5446.5863",
-            "last_updated": "December 02, 2026",
+            "short_version": "26337.1501.5461.5284",
+            "full_version": "26337.1501.5461.5284",
+            "last_updated": "December 04, 2026",
             "min_os": "14.0",
-            "update_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26334.2002.5446.5863/MicrosoftTeams_arm64_26276.505.5234.9924_to_26334.2002.5446.5863_BinaryDelta.pkg",
-            "latest_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26334.2002.5446.5863/MicrosoftTeams_arm64_26276.505.5234.9924_to_26334.2002.5446.5863_BinaryDelta.pkg",
-            "sha1": "77e9292c217e89f6ed10c57e18bcbdcf06ea78df",
-            "sha256": "fbde4d970c3a569e67c161cf3cbf6870f49f992b11d44eff98c3a174cd231d97"
+            "update_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26337.1501.5461.5284/MicrosoftTeams_arm64_26276.505.5234.9924_to_26337.1501.5461.5284_BinaryDelta.pkg",
+            "latest_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26337.1501.5461.5284/MicrosoftTeams_arm64_26276.505.5234.9924_to_26337.1501.5461.5284_BinaryDelta.pkg",
+            "sha1": "52e0128e1a94cdda47b408bf8843b1621d327da3",
+            "sha256": "62cfec366f59c07b900cc8873ceb9c34ba54b6ff16b7e1ec07fedd5b18f6c647"
         },
         {
             "name": "Intune",
@@ -176,9 +176,9 @@
             "CFBundleVersion": "com.microsoft.VSCodeInsiders",
             "short_version": "1.150.0-",
             "full_version": "1.150.0-insider",
-            "last_updated": "December 04, 2026",
+            "last_updated": "December 07, 2026",
             "min_os": "N/A",
-            "update_download": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/0c612946931942497360d5b93f469aad99dcc113/VSCode-darwin-universal.zip",
+            "update_download": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/VSCode-darwin-universal.zip",
             "latest_download": "https://code.visualstudio.com/sha/download?build=insider&os=darwin-universal",
             "sha1": "N/A",
             "sha256": "N/A"

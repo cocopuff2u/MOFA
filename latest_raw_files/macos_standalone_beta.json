@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 07, 2026 07:23 PM EST",
+    "last_updated": "December 08, 2026 06:37 AM EST",
     "packages": [
         {
             "name": "Word",
@@ -176,9 +176,9 @@
             "CFBundleVersion": "com.microsoft.VSCodeInsiders",
             "short_version": "1.150.0-",
             "full_version": "1.150.0-insider",
-            "last_updated": "December 07, 2026",
+            "last_updated": "December 08, 2026",
             "min_os": "N/A",
-            "update_download": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/VSCode-darwin-universal.zip",
+            "update_download": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-universal.zip",
             "latest_download": "https://code.visualstudio.com/sha/download?build=insider&os=darwin-universal",
             "sha1": "N/A",
             "sha256": "N/A"

@@ -1,6 +1,6 @@
 {
     "EdgeInsiderVersions": {
-        "last_updated": "December 07, 2026 05:57 AM EST",
+        "last_updated": "December 07, 2026 07:25 PM EST",
         "Version": [
             {
                 "Name": "current",
@@ -15,14 +15,14 @@
             },
             {
                 "Name": "canary",
-                "Version": "160.0.4442.0",
+                "Version": "161.0.4451.0",
                 "Application_ID": "EDGE01",
                 "Application_Name": "Microsoft Edge.app",
                 "CFBundleVersion": "com.microsoft.edgemac",
-                "Full_Update_Download": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/78bcf0ad-3c8d-4fbb-bbc6-4160631fd280/MicrosoftEdgeCanary-160.0.4442.0.pkg",
-                "Full_Update_Sha1": "72a270f43c3aa0709482b25313f39a37f8ded3d7",
-                "Full_Update_Sha256": "1383bb4b3be15b68a97864a451c60e7a896017b157e226313886c1ee0fa786b5",
-                "Last_Update": "December 03, 2026 05:01 PM EST"
+                "Full_Update_Download": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/f688dedb-de3e-42bc-a62c-bb0ee3efca7a/MicrosoftEdgeCanary-161.0.4451.0.pkg",
+                "Full_Update_Sha1": "a142090a0f9a2da142bccf715e22d7fc87ce2168",
+                "Full_Update_Sha256": "2f1d2430296ae675543e8f3d03d8ef58245feced9fd2a79ca22b165317bf2977",
+                "Last_Update": "December 07, 2026 05:07 PM EST"
             },
             {
                 "Name": "dev",
@@ -37,14 +37,14 @@
             },
             {
                 "Name": "beta",
-                "Version": "159.0.4402.43",
+                "Version": "159.0.4402.48",
                 "Application_ID": "EDGE01",
                 "Application_Name": "Microsoft Edge.app",
                 "CFBundleVersion": "com.microsoft.edgemac",
-                "Full_Update_Download": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ac99e15d-4d6a-4dd3-bcae-bacf3d42374b/MicrosoftEdgeBeta-159.0.4402.43.pkg",
-                "Full_Update_Sha1": "c2680a9aadb52f38acc2460d9544fe1fc0a6aad8",
-                "Full_Update_Sha256": "a3c43425afa1b194ae9853a37c1613e654208e66a72fd98bde50648bdc416d8c",
-                "Last_Update": "December 04, 2026 12:58 PM EST"
+                "Full_Update_Download": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/57593901-522f-4df7-b6a2-51a7d0cba96f/MicrosoftEdgeBeta-159.0.4402.48.pkg",
+                "Full_Update_Sha1": "fb0a967be602fad10fa501e35712b0faf64e7e73",
+                "Full_Update_Sha256": "ce12fc687cfa12013337c1759b0e51522837987d0a8cb4c3f7413b98ea76bb51",
+                "Last_Update": "December 07, 2026 04:45 PM EST"
             }
         ]
     }

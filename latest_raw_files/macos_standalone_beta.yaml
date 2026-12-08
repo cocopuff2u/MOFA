@@ -1,4 +1,4 @@
-last_updated: December 08, 2026 06:37 AM EST
+last_updated: December 08, 2026 06:01 PM EST
 packages:
 - name: Word
   application_id: MSWD2019
@@ -152,7 +152,7 @@ packages:
   full_version: 1.150.0-insider
   last_updated: December 08, 2026
   min_os: N/A
-  update_download: https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-universal.zip
+  update_download: https://vscode.download.prss.microsoft.com/dbazure/download/insider/455c7d918d75bf2f9671ebbe9ca413a47e120d04/VSCode-darwin-universal.zip
   latest_download: https://code.visualstudio.com/sha/download?build=insider&os=darwin-universal
   sha1: N/A
   sha256: N/A
@@ -172,14 +172,14 @@ packages:
   application_id: MSau04
   application_name: Microsoft AutoUpdate.app
   CFBundleVersion: com.microsoft.autoupdate
-  short_version: 4.86 (26110224)
-  full_version: 4.86.26110224
-  last_updated: November 02, 2026
+  short_version: 4.87 (26120144)
+  full_version: 4.87.26120144
+  last_updated: December 01, 2026
   min_os: '12.0'
-  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/Microsoft_AutoUpdate_4.86.26110224_Updater.pkg
-  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/Microsoft_AutoUpdate_4.86.26110224_Updater.pkg
-  sha1: a79a8b16d137ca161614a26c557fce4441e64d0e
-  sha256: 9f0b5b7b697a187175aa86efb6aa83071d91d39a8d4bc8bd1ff9509cd6bc21a7
+  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/Microsoft_AutoUpdate_4.87.26120144_Updater.pkg
+  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/Microsoft_AutoUpdate_4.87.26120144_Updater.pkg
+  sha1: 665a168192ca7f12090123cae6bd7b7e7ca6f60d
+  sha256: 78bf9d22d1930d5dbc130b900e4b92a77108ab0c30cd024d38ce6860388bf80d
 - name: Windows App Beta
   application_id: N/A
   application_name: Windows App Beta.app

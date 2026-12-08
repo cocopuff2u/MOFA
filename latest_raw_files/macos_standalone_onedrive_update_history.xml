@@ -1,7 +1,22 @@
 <?xml version="1.0" ?>
 <Releases>
-    <last_scan_date>December 08, 2026 06:37 AM EST</last_scan_date>
-    <total_builds>163</total_builds>
+    <last_scan_date>December 08, 2026 06:01 PM EST</last_scan_date>
+    <total_builds>164</total_builds>
+    <release>
+        <build>26.239.1207.0001</build>
+        <version>26.239.1207</version>
+        <release_date>N/A</release_date>
+        <deferred_release_date>N/A</deferred_release_date>
+        <cdn_published>December 8, 2026</cdn_published>
+        <first_seen>December 08, 2026</first_seen>
+        <rings>MSIT Fast</rings>
+        <universal_download>https://oneclient.sfx.ms/Mac/Installers/26.239.1207.0001/universal/OneDrive.pkg</universal_download>
+        <universal_sha256>b6ad7caa74679a5ddd29f248f5ba999b195e207bed68c6c89de92425ffdc68fa</universal_sha256>
+        <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.239.1207.0001/OneDrive.pkg</intel_download>
+        <intel_sha256>fc118c1b17cf439ae9ad812a41f4f442ad52946e45786526cb1e157ee0f0fcd2</intel_sha256>
+        <download_available>true</download_available>
+        <sources>manifest:StandaloneMsitFastManifest</sources>
+    </release>
     <release>
         <build>26.238.1206.0001</build>
         <version>26.238.1206</version>
@@ -245,7 +260,7 @@
     <release>
         <build>26.218.1108.0006</build>
         <version>26.218.1108</version>
-        <release_date>N/A</release_date>
+        <release_date>December 4, 2026</release_date>
         <deferred_release_date>N/A</deferred_release_date>
         <cdn_published>December 2, 2026</cdn_published>
         <first_seen>December 02, 2026</first_seen>
@@ -255,7 +270,7 @@
         <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.218.1108.0006/OneDrive.pkg</intel_download>
         <intel_sha256>853af2ba5d28e3fac022834fcdba1fefc49110f2828c686d8f56fd14f0daa41b</intel_sha256>
         <download_available>true</download_available>
-        <sources>manifest:StandaloneInsidersManifest, manifest:StandaloneProductManifest, manifest:MacODSUInsiders</sources>
+        <sources>manifest:StandaloneInsidersManifest, manifest:StandaloneProductManifest, manifest:MacODSUInsiders, release_notes</sources>
     </release>
     <release>
         <build>26.218.1108.0005</build>

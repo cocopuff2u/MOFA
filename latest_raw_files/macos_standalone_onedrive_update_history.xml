@@ -1,7 +1,22 @@
 <?xml version="1.0" ?>
 <Releases>
-    <last_scan_date>December 07, 2026 05:56 AM EST</last_scan_date>
-    <total_builds>161</total_builds>
+    <last_scan_date>December 07, 2026 07:18 PM EST</last_scan_date>
+    <total_builds>163</total_builds>
+    <release>
+        <build>26.238.1206.0001</build>
+        <version>26.238.1206</version>
+        <release_date>N/A</release_date>
+        <deferred_release_date>N/A</deferred_release_date>
+        <cdn_published>December 7, 2026</cdn_published>
+        <first_seen>December 07, 2026</first_seen>
+        <rings>MSIT Fast</rings>
+        <universal_download>https://oneclient.sfx.ms/Mac/Installers/26.238.1206.0001/universal/OneDrive.pkg</universal_download>
+        <universal_sha256>3f91e7bfab40bc62e2ac5dd113f9b6431ee2b3edb0c756ef76a9f3ea88efdb29</universal_sha256>
+        <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.238.1206.0001/OneDrive.pkg</intel_download>
+        <intel_sha256>2a70be73f63e833966454ee13af22beb23dedc5003906095a84afd7f12de8dd3</intel_sha256>
+        <download_available>true</download_available>
+        <sources>manifest:StandaloneMsitFastManifest</sources>
+    </release>
     <release>
         <build>26.237.1203.0001</build>
         <version>26.237.1203</version>
@@ -63,6 +78,21 @@
         <sources>manifest:StandaloneMsitFastManifest</sources>
     </release>
     <release>
+        <build>26.233.1129.0003</build>
+        <version>26.233.1129</version>
+        <release_date>N/A</release_date>
+        <deferred_release_date>N/A</deferred_release_date>
+        <cdn_published>December 7, 2026</cdn_published>
+        <first_seen>December 07, 2026</first_seen>
+        <rings>MSIT Slow, MSIT Fast</rings>
+        <universal_download>https://oneclient.sfx.ms/Mac/Installers/26.233.1129.0003/universal/OneDrive.pkg</universal_download>
+        <universal_sha256>db19d2c607889a1e817f681c7fc364a959c5c6bf2ae347c489f1d28b69d47b2a</universal_sha256>
+        <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.233.1129.0003/OneDrive.pkg</intel_download>
+        <intel_sha256>d621e577f8ef06495567f4287b7d72cf6b8af92a9f22af00a06b738421e89467</intel_sha256>
+        <download_available>true</download_available>
+        <sources>manifest:StandaloneMsitSlowManifest, manifest:MacODSUMsitFast</sources>
+    </release>
+    <release>
         <build>26.233.1129.0001</build>
         <version>26.233.1129</version>
         <release_date>N/A</release_date>
@@ -84,13 +114,13 @@
         <deferred_release_date>N/A</deferred_release_date>
         <cdn_published>December 3, 2026</cdn_published>
         <first_seen>December 04, 2026</first_seen>
-        <rings>MSIT Slow</rings>
+        <rings>MSIT Slow, Insiders</rings>
         <universal_download>https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/universal/OneDrive.pkg</universal_download>
         <universal_sha256>34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461</universal_sha256>
         <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/OneDrive.pkg</intel_download>
         <intel_sha256>3455241a08fd5e95363a5e717bb8a3b3cebd1863ce644554730da3465dc9235b</intel_sha256>
         <download_available>true</download_available>
-        <sources>manifest:StandaloneMsitSlowManifest</sources>
+        <sources>manifest:StandaloneMsitSlowManifest, manifest:StandaloneInsidersManifest, manifest:MacODSUMsitSlow</sources>
     </release>
     <release>
         <build>26.228.1122.0002</build>
@@ -330,7 +360,7 @@
         <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.213.1101.0009/OneDrive.pkg</intel_download>
         <intel_sha256>98235e2efa8b0ac005e0985e09ac8e49fbcca6280425015d69cb65f9d7b75373</intel_sha256>
         <download_available>true</download_available>
-        <sources>manifest:StandaloneProductManifest, release_notes</sources>
+        <sources>manifest:StandaloneProductManifest, release_notes, manifest:MacODSUProduction</sources>
     </release>
     <release>
         <build>26.213.1101.0008</build>

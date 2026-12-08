@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 08, 2026 06:35 AM EST",
+    "last_updated": "December 08, 2026 06:00 PM EST",
     "packages": [
         {
             "name": "Microsoft Office Suite",
@@ -214,32 +214,32 @@
             "application_id": "MSRD10",
             "application_name": "Windows App.app",
             "CFBundleVersion": "com.microsoft.rdc.macos",
-            "short_version": "11.4.5",
-            "full_version": "3151",
-            "last_updated": "November 07, 2026",
+            "short_version": "11.4.6",
+            "full_version": "3163",
+            "last_updated": "December 03, 2026",
             "min_os": "15.0",
-            "app_only_update_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Windows_App_11.4.5_updater.pkg",
-            "app_update_sha1": "6883d96c920f22c1c59be7cc73407f8cecfb6b58",
-            "app_update_sha256": "5d3ae5fb93f61a561384f1339dae147c17a8e6d31f6871660f180c9b39e41e2a",
+            "app_only_update_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Windows_App_11.4.6_updater.pkg",
+            "app_update_sha1": "63a32c04149a3012121c29978cd2056df845607f",
+            "app_update_sha256": "991d3739379b585aae09542523ebc1f3b1f274e5645d14ddc6cf8d50e964dc6d",
             "full_update_download": "https://go.microsoft.com/fwlink/?linkid=868963",
-            "full_update_sha1": "9d3edf60cc9033e79f1749196b3fe463e5d9fb58",
-            "full_update_sha256": "70041210ec1c40cbcc1913010fb9a7de7e2b0c8d9f336777775789ae65bc9cab"
+            "full_update_sha1": "fa72ebd57bbc3bc5514c5059bbba3001b9b259f8",
+            "full_update_sha256": "bc7ed3e01cc207c095fdaac8adf328d4d92f47c43ba980a9d5850ddab44688ba"
         },
         {
             "name": "Visual",
             "application_id": "N/A",
             "application_name": "Visual Studio Code.app",
             "CFBundleVersion": "com.microsoft.VSCode",
-            "short_version": "1.149.0",
-            "full_version": "1.149.0",
-            "last_updated": "December 01, 2026",
+            "short_version": "1.149.1",
+            "full_version": "1.149.1",
+            "last_updated": "December 04, 2026",
             "min_os": "N/A",
-            "app_only_update_download": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/VSCode-darwin-universal.zip",
-            "app_update_sha1": "8297943bd2c8a5fddd8a41bb13b827d2d0dfb160",
-            "app_update_sha256": "12e1b30318ae23a96d6c04e37171b639b61fb19c3782f1450e56ed15aee924c8",
+            "app_only_update_download": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/VSCode-darwin-universal.zip",
+            "app_update_sha1": "3fc5182313fb0b7ba8d386a128777c99aa3f7e34",
+            "app_update_sha256": "80838d431f9f4052f786718c6100704cf4088257635c8eed81913ef85c3d9455",
             "full_update_download": "https://code.visualstudio.com/sha/download?build=stable&os=darwin-universal-dmg",
-            "full_update_sha1": "5c0e2a9367dc4a3682bb8fa3cee6f94fbcd96896",
-            "full_update_sha256": "482c52352ca375b90ca241e41e2717f3969337701f471a3f124a270d1435ab8e"
+            "full_update_sha1": "7b5beaf22fd9b53178e0fb2698bc1de9dcad77d9",
+            "full_update_sha256": "f2206cd77b78b0c294bb086caee584eca3e7c023c2562f1d6626bf1524709238"
         },
         {
             "name": "Copilot",

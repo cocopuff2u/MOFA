@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-    <last_updated>December 09, 2026 02:30 AM EST</last_updated>
+    <last_updated>December 09, 2026 06:00 PM EST</last_updated>
     <package>
         <name>Microsoft Office Suite</name>
         <application_id>Data sourced from Outlook (CurrentThrottle)</application_id>
@@ -230,16 +230,16 @@
         <application_id>N/A</application_id>
         <application_name>Visual Studio Code.app</application_name>
         <CFBundleVersion>com.microsoft.VSCode</CFBundleVersion>
-        <short_version>1.149.1</short_version>
-        <full_version>1.149.1</full_version>
-        <last_updated>December 04, 2026</last_updated>
+        <short_version>1.150.0</short_version>
+        <full_version>1.150.0</full_version>
+        <last_updated>December 09, 2026</last_updated>
         <min_os>N/A</min_os>
-        <app_only_update_download>https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/VSCode-darwin-universal.zip</app_only_update_download>
-        <app_update_sha1>3fc5182313fb0b7ba8d386a128777c99aa3f7e34</app_update_sha1>
-        <app_update_sha256>80838d431f9f4052f786718c6100704cf4088257635c8eed81913ef85c3d9455</app_update_sha256>
+        <app_only_update_download>https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/VSCode-darwin-universal.zip</app_only_update_download>
+        <app_update_sha1>8e43ae8ccadacc3ccd5fb7120311956359f18a50</app_update_sha1>
+        <app_update_sha256>cce9f841141c6870cd4056dbc815efcbae706e0dde2c5ec799e369194f43a834</app_update_sha256>
         <full_update_download>https://code.visualstudio.com/sha/download?build=stable&amp;os=darwin-universal-dmg</full_update_download>
-        <full_update_sha1>7b5beaf22fd9b53178e0fb2698bc1de9dcad77d9</full_update_sha1>
-        <full_update_sha256>f2206cd77b78b0c294bb086caee584eca3e7c023c2562f1d6626bf1524709238</full_update_sha256>
+        <full_update_sha1>9825482269bc367535cfaa473c958ae1f7e81e58</full_update_sha1>
+        <full_update_sha256>fa0001c35e7fb2dd1882322db3896f6cc6ce0cd9543a5151b111036efafbf3b0</full_update_sha256>
     </package>
     <package>
         <name>Copilot</name>

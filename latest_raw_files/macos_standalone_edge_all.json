@@ -1,6 +1,6 @@
 {
     "EdgeInsiderVersions": {
-        "last_updated": "December 09, 2026 02:32 AM EST",
+        "last_updated": "December 09, 2026 06:03 PM EST",
         "Version": [
             {
                 "Name": "current",
@@ -26,14 +26,14 @@
             },
             {
                 "Name": "dev",
-                "Version": "160.0.4435.0",
+                "Version": "161.0.4451.0",
                 "Application_ID": "EDGE01",
                 "Application_Name": "Microsoft Edge.app",
                 "CFBundleVersion": "com.microsoft.edgemac",
-                "Full_Update_Download": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c9611fae-2d87-4e36-9483-789d4c07b6b2/MicrosoftEdgeDev-160.0.4435.0.pkg",
-                "Full_Update_Sha1": "3a2ff89deca7e4b57a6978086116060d6ac8885b",
-                "Full_Update_Sha256": "ec7f6b444ebd41e45d532087a013dec33640670ec099cd3b44e3b2ae2d3ecb4a",
-                "Last_Update": "December 01, 2026 02:56 PM EST"
+                "Full_Update_Download": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/3988fda8-3fc0-4fc4-91b8-6f51b07a603c/MicrosoftEdgeDev-161.0.4451.0.pkg",
+                "Full_Update_Sha1": "c1c1e8c2c71b6ef1c8707711a33ecdeaa6c3fdb5",
+                "Full_Update_Sha256": "d732b039a8aa5253b25eed6888539387779409e13e9a0a3268d0bd85f0380eb8",
+                "Last_Update": "December 09, 2026 01:28 PM EST"
             },
             {
                 "Name": "beta",

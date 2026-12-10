@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-    <last_updated>December 09, 2026 06:02 PM EST</last_updated>
+    <last_updated>December 10, 2026 06:09 AM EST</last_updated>
     <package>
         <name>Word</name>
         <application_id>MSWD2019</application_id>
@@ -90,14 +90,14 @@
         <application_id>TEAMS21</application_id>
         <application_name>Microsoft Teams.app</application_name>
         <CFBundleVersion>com.microsoft.teams2</CFBundleVersion>
-        <short_version>26337.1501.5461.5284</short_version>
-        <full_version>26337.1501.5461.5284</full_version>
-        <last_updated>December 04, 2026</last_updated>
+        <short_version>26337.1503.5485.8602</short_version>
+        <full_version>26337.1503.5485.8602</full_version>
+        <last_updated>December 09, 2026</last_updated>
         <min_os>14.0</min_os>
-        <update_download>https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26337.1501.5461.5284/MicrosoftTeams_arm64_26276.505.5234.9924_to_26337.1501.5461.5284_BinaryDelta.pkg</update_download>
-        <latest_download>https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26337.1501.5461.5284/MicrosoftTeams_arm64_26276.505.5234.9924_to_26337.1501.5461.5284_BinaryDelta.pkg</latest_download>
-        <sha1>52e0128e1a94cdda47b408bf8843b1621d327da3</sha1>
-        <sha256>62cfec366f59c07b900cc8873ceb9c34ba54b6ff16b7e1ec07fedd5b18f6c647</sha256>
+        <update_download>https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26337.1503.5485.8602/MicrosoftTeams_arm64_26289.204.5281.6363_to_26337.1503.5485.8602_BinaryDelta.pkg</update_download>
+        <latest_download>https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26337.1503.5485.8602/MicrosoftTeams_arm64_26289.204.5281.6363_to_26337.1503.5485.8602_BinaryDelta.pkg</latest_download>
+        <sha1>74b4bd7957cbaac339973fb7419cd23a20af19de</sha1>
+        <sha256>0065e762413c313f109bde7a28d6a6ea25442a2fbe15fd9985625ccef6e4b9af</sha256>
     </package>
     <package>
         <name>Intune</name>
@@ -176,9 +176,9 @@
         <CFBundleVersion>com.microsoft.VSCodeInsiders</CFBundleVersion>
         <short_version>1.151.0-</short_version>
         <full_version>1.151.0-insider</full_version>
-        <last_updated>December 09, 2026</last_updated>
+        <last_updated>December 10, 2026</last_updated>
         <min_os>N/A</min_os>
-        <update_download>https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/VSCode-darwin-universal.zip</update_download>
+        <update_download>https://vscode.download.prss.microsoft.com/dbazure/download/insider/8210c003220377e2407ebfb7c1f0850f692cc8d0/VSCode-darwin-universal.zip</update_download>
         <latest_download>https://code.visualstudio.com/sha/download?build=insider&amp;os=darwin-universal</latest_download>
         <sha1>N/A</sha1>
         <sha256>N/A</sha256>

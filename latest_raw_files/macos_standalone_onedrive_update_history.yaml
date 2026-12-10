@@ -1,5 +1,5 @@
 Releases:
-  last_scan_date: December 09, 2026 06:02 PM EST
+  last_scan_date: December 10, 2026 06:09 AM EST
   total_builds: '164'
   release:
   - build: 26.239.1207.0001
@@ -53,7 +53,7 @@ Releases:
     intel_download: https://oneclient.sfx.ms/Mac/Installers/26.236.1202.0001/OneDrive.pkg
     intel_sha256: 0c86267e525c53dbe145df838ece41fd9790389e0459793377db8dae98c4f756
     download_available: 'true'
-    sources: manifest:StandaloneMsitFastManifest
+    sources: manifest:StandaloneMsitFastManifest, manifest:MacODSUMsitFast
   - build: 26.235.1201.0001
     version: 26.235.1201
     release_date: N/A

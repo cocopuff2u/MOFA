@@ -1,4 +1,4 @@
-last_updated: December 11, 2026 12:12 AM EST
+last_updated: December 11, 2026 05:48 PM EST
 packages:
 - name: Word
   application_id: MSWD2019
@@ -150,9 +150,9 @@ packages:
   CFBundleVersion: com.microsoft.VSCodeInsiders
   short_version: 1.151.0-
   full_version: 1.151.0-insider
-  last_updated: December 10, 2026
+  last_updated: December 11, 2026
   min_os: N/A
-  update_download: https://vscode.download.prss.microsoft.com/dbazure/download/insider/8210c003220377e2407ebfb7c1f0850f692cc8d0/VSCode-darwin-universal.zip
+  update_download: https://vscode.download.prss.microsoft.com/dbazure/download/insider/20d998eddb6e754209acfd380463fa0567ac93c2/VSCode-darwin-universal.zip
   latest_download: https://code.visualstudio.com/sha/download?build=insider&os=darwin-universal
   sha1: N/A
   sha256: N/A

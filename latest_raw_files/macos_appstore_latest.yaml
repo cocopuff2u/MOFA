@@ -1,4 +1,4 @@
-last_updated: December 10, 2026 06:08 AM EST
+last_updated: December 11, 2026 12:11 AM EST
 packages:
   - name: MacOS Microsoft Word
     application_name: Microsoft Word
@@ -66,15 +66,14 @@ packages:
     version: 26.213.1101
     app_store_url: https://apps.apple.com/us/app/onedrive/id823766827?mt=12&uo=4
   - name: MacOS RMS Sharing
-    application_name: Xiaomi Interconnectivity
-    bundleId: com.xiaomi.hyperConnect
-    currentVersionReleaseDate: December 09, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/c0/34/ecc034c3-8a22-1f78-e278-27ce3e0cba3b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
-    minimumOsVersion: '14.0'
-    releaseNotes: We've improved the user experience and  fixed some known issues
-      in this version.
-    version: 3.3.1
-    app_store_url: https://apps.apple.com/us/app/xiaomi-interconnectivity/id6673908449?uo=4
+    application_name: Share-A-Cart
+    bundleId: com.shareacart.Share-A-Cart-for-Everything
+    currentVersionReleaseDate: December 08, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/7b/1f/fb7b1f7b-20c8-e771-725f-e6484b9dad12/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+    minimumOsVersion: '15.1'
+    releaseNotes: Updated extension.
+    version: 4.6.0
+    app_store_url: https://apps.apple.com/us/app/share-a-cart/id1537641390?uo=4
   - name: MacOS Microsoft Windows App
     application_name: Windows App
     bundleId: com.microsoft.rdc.macos
@@ -112,22 +111,12 @@ packages:
   - name: MacOS Microsoft CoPilot
     application_name: 'Copilot: Track & Budget Money'
     bundleId: com.copilot.production
-    currentVersionReleaseDate: December 04, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/ad/80/cead80e6-919c-3c03-541b-b2cbf2efebd7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+    currentVersionReleaseDate: December 10, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/f5/e7/89f5e73a-f95f-2e88-66ce-9070e35eaa8f/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
     minimumOsVersion: '17.0'
-    releaseNotes: "In this release:\n\nImproved\n\u2022 Refined Accounts and Investments\
-      \ cards, with numbers that hold their place when you switch views and a lighter\
-      \ look in dark mode\n\u2022 In Households, filter Transactions by more than\
-      \ one member at a time\n\u2022 Inviting someone who already has a pending household\
-      \ invite now offers to resend it\n\u2022 Clearer wording on Household flows,\
-      \ like when you invite someone or change the owner\n\nFixed\n\u2022 Accepting\
-      \ a household invite opens the join screen even if you already set up your account\n\
-      \u2022 On smaller iPhones, the new transaction form stays clear of the keyboard\n\
-      \u2022 Tapping a Money Assistant notification opens the chat at the new reply\
-      \ (iOS 26+)\n\u2022 Money Assistant keeps loading your reply if the connection\
-      \ drops, instead of showing an error (iOS 26+)\n\u2022 Other bug fixes and performance\
+    releaseNotes: "In this release:\n\nFixed\n\u2022 Other bug fixes and performance\
       \ improvements"
-    version: 9.0.1
+    version: 9.0.2
     app_store_url: https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651?uo=4
   - name: MacOS Microsoft Azure VPN Client
     application_name: Azure VPN Client

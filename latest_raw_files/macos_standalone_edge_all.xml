@@ -1,27 +1,27 @@
 <?xml version="1.0" ?>
 <EdgeInsiderVersions>
-  <last_updated>December 10, 2026 06:10 AM EST</last_updated>
+  <last_updated>December 11, 2026 12:14 AM EST</last_updated>
   <Version>
     <Name>current</Name>
-    <Version>158.0.4370.61</Version>
+    <Version>159.0.4402.55</Version>
     <Application_ID>EDGE01</Application_ID>
     <Application_Name>Microsoft Edge.app</Application_Name>
     <CFBundleVersion>com.microsoft.edgemac</CFBundleVersion>
-    <Full_Update_Download>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/055d4b52-0a26-424a-bd8c-e1a26c5072bf/MicrosoftEdge-158.0.4370.61.pkg</Full_Update_Download>
-    <Full_Update_Sha1>cc2539e9d02f7f9f3e8e6c23d3572f13bc62cddd</Full_Update_Sha1>
-    <Full_Update_Sha256>16ef2d9eb4ed259a618309d7051282a7c8d2c984377c69e8058daf5b7dd9a1f8</Full_Update_Sha256>
-    <Last_Update>December 03, 2026 04:29 PM EST</Last_Update>
+    <Full_Update_Download>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/511a859a-8e58-4a29-a57e-a2a80dc94ae1/MicrosoftEdge-159.0.4402.55.pkg</Full_Update_Download>
+    <Full_Update_Sha1>2e966df3e2381cc5fca7c64b1eeb3375f39e2651</Full_Update_Sha1>
+    <Full_Update_Sha256>69eacea288d49d56826a486b33dfeaed2619f194481440e1b44f4e2de59ac667</Full_Update_Sha256>
+    <Last_Update>December 10, 2026 05:00 PM EST</Last_Update>
   </Version>
   <Version>
     <Name>canary</Name>
-    <Version>161.0.4454.0</Version>
+    <Version>161.0.4456.0</Version>
     <Application_ID>EDGE01</Application_ID>
     <Application_Name>Microsoft Edge.app</Application_Name>
     <CFBundleVersion>com.microsoft.edgemac</CFBundleVersion>
-    <Full_Update_Download>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c3964dd9-4f47-4c31-b439-c36153696100/MicrosoftEdgeCanary-161.0.4454.0.pkg</Full_Update_Download>
-    <Full_Update_Sha1>080fb44fd7746db00878ae7e80c722e89069ab2b</Full_Update_Sha1>
-    <Full_Update_Sha256>c9e02aeea2e3609f6828d0bea954d845a135095f5d12148b96fadf89dab7ea32</Full_Update_Sha256>
-    <Last_Update>December 09, 2026 07:51 PM EST</Last_Update>
+    <Full_Update_Download>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/3a911310-0211-4f21-99cf-d96a472ef832/MicrosoftEdgeCanary-161.0.4456.0.pkg</Full_Update_Download>
+    <Full_Update_Sha1>d2eb1ec4c7d21a335c68e197f3547a48e3bd71a0</Full_Update_Sha1>
+    <Full_Update_Sha256>c15fa54ec7105ef890c1ebaf516d2b25cc455f70093e4186a4cdd2d0403f8a6d</Full_Update_Sha256>
+    <Last_Update>December 10, 2026 07:45 AM EST</Last_Update>
   </Version>
   <Version>
     <Name>dev</Name>

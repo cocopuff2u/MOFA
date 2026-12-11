@@ -1,8 +1,23 @@
 {
   "Releases": {
-    "last_scan_date": "December 11, 2026 12:12 AM EST",
-    "total_builds": "164",
+    "last_scan_date": "December 11, 2026 05:48 PM EST",
+    "total_builds": "165",
     "release": [
+      {
+        "build": "26.242.1210.0001",
+        "version": "26.242.1210",
+        "release_date": "N/A",
+        "deferred_release_date": "N/A",
+        "cdn_published": "December 11, 2026",
+        "first_seen": "December 11, 2026",
+        "rings": "MSIT Fast",
+        "universal_download": "https://oneclient.sfx.ms/Mac/Installers/26.242.1210.0001/universal/OneDrive.pkg",
+        "universal_sha256": "7acdb1df0c6f56d7be9355c02a3135c6bb6d3aeeff6af7ddf462e4bdd755d23a",
+        "intel_download": "https://oneclient.sfx.ms/Mac/Installers/26.242.1210.0001/OneDrive.pkg",
+        "intel_sha256": "2da9f95541943a6cedcc1c145b1594ffca3f993769396f7934e2072667b0a31d",
+        "download_available": "true",
+        "sources": "manifest:StandaloneMsitFastManifest"
+      },
       {
         "build": "26.239.1207.0001",
         "version": "26.239.1207",
@@ -46,7 +61,7 @@
         "intel_download": "https://oneclient.sfx.ms/Mac/Installers/26.237.1203.0001/OneDrive.pkg",
         "intel_sha256": "db76251bbbe9f5a46adc107a67f534b13ef7667ba3d21cfacd19cb7a884d6372",
         "download_available": "true",
-        "sources": "manifest:StandaloneMsitFastManifest"
+        "sources": "manifest:StandaloneMsitFastManifest, manifest:MacODSUMsitFast"
       },
       {
         "build": "26.236.1202.0001",
@@ -130,13 +145,13 @@
         "deferred_release_date": "N/A",
         "cdn_published": "December 3, 2026",
         "first_seen": "December 04, 2026",
-        "rings": "MSIT Slow, Insiders",
+        "rings": "MSIT Slow, Insiders, Production",
         "universal_download": "https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/universal/OneDrive.pkg",
         "universal_sha256": "34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461",
         "intel_download": "https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/OneDrive.pkg",
         "intel_sha256": "3455241a08fd5e95363a5e717bb8a3b3cebd1863ce644554730da3465dc9235b",
         "download_available": "true",
-        "sources": "manifest:StandaloneMsitSlowManifest, manifest:StandaloneInsidersManifest, manifest:MacODSUMsitSlow"
+        "sources": "manifest:StandaloneMsitSlowManifest, manifest:StandaloneInsidersManifest, manifest:MacODSUMsitSlow, manifest:StandaloneProductManifest, manifest:MacODSUInsiders"
       },
       {
         "build": "26.228.1122.0002",

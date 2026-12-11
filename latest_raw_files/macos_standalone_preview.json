@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 10, 2026 06:09 AM EST",
+    "last_updated": "December 11, 2026 12:12 AM EST",
     "packages": [
         {
             "name": "Word",
@@ -90,14 +90,14 @@
             "application_id": "TEAMS21",
             "application_name": "Microsoft Teams.app",
             "CFBundleVersion": "com.microsoft.teams2",
-            "short_version": "26334.2002.5446.5863",
-            "full_version": "26334.2002.5446.5863",
-            "last_updated": "December 02, 2026",
+            "short_version": "26334.2006.5488.1498",
+            "full_version": "26334.2006.5488.1498",
+            "last_updated": "December 10, 2026",
             "min_os": "14.0",
-            "update_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26334.2002.5446.5863/MicrosoftTeams_arm64_26276.505.5234.9924_to_26334.2002.5446.5863_BinaryDelta.pkg",
-            "latest_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26334.2002.5446.5863/MicrosoftTeams_arm64_26276.505.5234.9924_to_26334.2002.5446.5863_BinaryDelta.pkg",
-            "sha1": "77e9292c217e89f6ed10c57e18bcbdcf06ea78df",
-            "sha256": "fbde4d970c3a569e67c161cf3cbf6870f49f992b11d44eff98c3a174cd231d97"
+            "update_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26334.2006.5488.1498/MicrosoftTeams_arm64_26276.505.5234.9924_to_26334.2006.5488.1498_BinaryDelta.pkg",
+            "latest_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26334.2006.5488.1498/MicrosoftTeams_arm64_26276.505.5234.9924_to_26334.2006.5488.1498_BinaryDelta.pkg",
+            "sha1": "c052fb306ecf467d2cfe99cf6cb9d561e6a2f16e",
+            "sha256": "e380b04024694166ec2632794d6295592856d6655efcf7adca5de9c67a1efd55"
         },
         {
             "name": "Intune",
@@ -202,14 +202,14 @@
             "application_id": "MSau04",
             "application_name": "Microsoft AutoUpdate.app",
             "CFBundleVersion": "com.microsoft.autoupdate",
-            "short_version": "4.86 (26110224)",
-            "full_version": "4.86.26110224",
-            "last_updated": "November 02, 2026",
+            "short_version": "4.87 (26120144)",
+            "full_version": "4.87.26120144",
+            "last_updated": "December 01, 2026",
             "min_os": "12.0",
-            "update_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_AutoUpdate_4.86.26110224_Updater.pkg",
-            "latest_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_AutoUpdate_4.86.26110224_Updater.pkg",
-            "sha1": "a79a8b16d137ca161614a26c557fce4441e64d0e",
-            "sha256": "9f0b5b7b697a187175aa86efb6aa83071d91d39a8d4bc8bd1ff9509cd6bc21a7"
+            "update_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_AutoUpdate_4.87.26120144_Updater.pkg",
+            "latest_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_AutoUpdate_4.87.26120144_Updater.pkg",
+            "sha1": "665a168192ca7f12090123cae6bd7b7e7ca6f60d",
+            "sha256": "78bf9d22d1930d5dbc130b900e4b92a77108ab0c30cd024d38ce6860388bf80d"
         }
     ]
 }

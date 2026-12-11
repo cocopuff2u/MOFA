@@ -1,9 +1,17 @@
 {
-    "last_scan_date": "December 11, 2026 12:11 AM EST",
+    "last_scan_date": "December 11, 2026 05:47 PM EST",
     "mac": {
         "name": "New Teams for Mac",
         "cloud": "Public",
         "releases": [
+            {
+                "date": "December 10, 2026",
+                "version": "26334.2006.5488.1498",
+                "slimcore_version": "2026.47.0-1.11-ha4765",
+                "rolling_out": "true",
+                "installer_download": "https://statics.teams.cdn.office.net/production-osx/26334.2006.5488.1498/MicrosoftTeams.pkg",
+                "archive": "false"
+            },
             {
                 "date": "November 24, 2026",
                 "version": "26304.1206.5384.1209",
@@ -1797,10 +1805,10 @@
         "cloud": "Government",
         "releases": [
             {
-                "date": "December 03, 2026",
+                "date": "December 09, 2026",
                 "version": "26304.1206.5384.1209",
                 "slimcore_version": "2026.42.0-1.9-h908c0",
-                "rolling_out": "true",
+                "rolling_out": "false",
                 "installer_download": "https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg",
                 "archive": "false"
             },
@@ -2307,10 +2315,10 @@
         "cloud": "Government",
         "releases": [
             {
-                "date": "December 03, 2026",
+                "date": "December 09, 2026",
                 "version": "26304.1206.5384.1209",
                 "slimcore_version": "2026.42.0-1.9-h908c0",
-                "rolling_out": "true",
+                "rolling_out": "false",
                 "installer_download": "https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg",
                 "archive": "false"
             },
@@ -2865,10 +2873,10 @@
         "cloud": "Government",
         "releases": [
             {
-                "date": "December 03, 2026",
+                "date": "December 09, 2026",
                 "version": "26304.1206.5384.1209",
                 "slimcore_version": "2026.42.0-1.9-h908c0",
-                "rolling_out": "true",
+                "rolling_out": "false",
                 "installer_download": "https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg",
                 "archive": "false"
             },

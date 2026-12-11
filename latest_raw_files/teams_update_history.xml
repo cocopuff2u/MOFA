@@ -1,7 +1,15 @@
 <?xml version="1.0" ?>
 <Releases>
-    <last_scan_date>December 11, 2026 12:11 AM EST</last_scan_date>
+    <last_scan_date>December 11, 2026 05:47 PM EST</last_scan_date>
     <platform id="mac" name="New Teams for Mac" cloud="Public">
+        <release>
+            <date>December 10, 2026</date>
+            <version>26334.2006.5488.1498</version>
+            <slimcore_version>2026.47.0-1.11-ha4765</slimcore_version>
+            <rolling_out>true</rolling_out>
+            <installer_download>https://statics.teams.cdn.office.net/production-osx/26334.2006.5488.1498/MicrosoftTeams.pkg</installer_download>
+            <archive>false</archive>
+        </release>
         <release>
             <date>November 24, 2026</date>
             <version>26304.1206.5384.1209</version>
@@ -1783,10 +1791,10 @@
     </platform>
     <platform id="mac_gcc" name="New Teams for Mac (GCC)" cloud="Government">
         <release>
-            <date>December 03, 2026</date>
+            <date>December 09, 2026</date>
             <version>26304.1206.5384.1209</version>
             <slimcore_version>2026.42.0-1.9-h908c0</slimcore_version>
-            <rolling_out>true</rolling_out>
+            <rolling_out>false</rolling_out>
             <installer_download>https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg</installer_download>
             <archive>false</archive>
         </release>
@@ -2289,10 +2297,10 @@
     </platform>
     <platform id="mac_gcch" name="New Teams for Mac (GCCH)" cloud="Government">
         <release>
-            <date>December 03, 2026</date>
+            <date>December 09, 2026</date>
             <version>26304.1206.5384.1209</version>
             <slimcore_version>2026.42.0-1.9-h908c0</slimcore_version>
-            <rolling_out>true</rolling_out>
+            <rolling_out>false</rolling_out>
             <installer_download>https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg</installer_download>
             <archive>false</archive>
         </release>
@@ -2843,10 +2851,10 @@
     </platform>
     <platform id="mac_dod" name="New Teams for Mac (DoD)" cloud="Government">
         <release>
-            <date>December 03, 2026</date>
+            <date>December 09, 2026</date>
             <version>26304.1206.5384.1209</version>
             <slimcore_version>2026.42.0-1.9-h908c0</slimcore_version>
-            <rolling_out>true</rolling_out>
+            <rolling_out>false</rolling_out>
             <installer_download>https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg</installer_download>
             <archive>false</archive>
         </release>

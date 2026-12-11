@@ -1,4 +1,4 @@
-last_updated: December 10, 2026 06:08 AM EST
+last_updated: December 11, 2026 12:11 AM EST
 packages:
 - name: Microsoft Office Suite
   application_id: Data sourced from Outlook (CurrentThrottle)
@@ -116,16 +116,16 @@ packages:
   application_id: TEAMS21
   application_name: Microsoft Teams.app
   CFBundleVersion: com.microsoft.teams2
-  short_version: 26304.1206.5384.1209
-  full_version: 26304.1206.5384.1209
-  last_updated: November 17, 2026
+  short_version: 26334.2006.5488.1498
+  full_version: 26334.2006.5488.1498
+  last_updated: December 10, 2026
   min_os: '14.0'
-  app_only_update_download: https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26304.1206.5384.1209/MicrosoftTeams_arm64_26276.505.5234.9924_to_26304.1206.5384.1209_BinaryDelta.pkg
-  app_update_sha1: 31d76f83baebd422f6c45e046993e54998c875ce
-  app_update_sha256: 0376b5146c95a3aded22774d6073e2ed3369ab88636b1b1eb56f0273a4d498a1
+  app_only_update_download: https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26334.2006.5488.1498/MicrosoftTeams_arm64_26276.505.5234.9924_to_26334.2006.5488.1498_BinaryDelta.pkg
+  app_update_sha1: c052fb306ecf467d2cfe99cf6cb9d561e6a2f16e
+  app_update_sha256: e380b04024694166ec2632794d6295592856d6655efcf7adca5de9c67a1efd55
   full_update_download: https://go.microsoft.com/fwlink/?linkid=2249065
-  full_update_sha1: 66402620d12b503cdbf30e75d69f79faa0e564be
-  full_update_sha256: 393e25369198068c2715f3f32ad200de712a74d9184934c39ce1d5c42b39cc2c
+  full_update_sha1: 9213b325fd09144d36d524959058118bf77f542b
+  full_update_sha256: 523c173942f1375df8c28fe9721711313cb56456257a180253a80bf27748be83
 - name: Intune
   application_id: IMCP01
   application_name: Company Portal.app

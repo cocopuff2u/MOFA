@@ -1,5 +1,5 @@
 latest:
-  last_updated: December 16, 2026 08:56 AM EST
+  last_updated: December 16, 2026 05:04 PM EST
   release_notes:
     source: https://support.microsoft.com/en-us/office/onedrive-release-notes-845dcf18-f921-435e-bf28-4e24b95e5fc0
     production:
@@ -49,7 +49,7 @@ latest:
     full_update_sha256: 34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461
     last_updated: December 15, 2026 01:03 AM EST
     build: 26.228.1122.0003
-    rollout_percent: '25'
+    rollout_percent: '50'
     min_applicable: 17.003.6389.0225
     max_applicable: 26.999.9999.9999
     intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/OneDrive.pkg
@@ -66,7 +66,7 @@ latest:
     source: https://g.live.com/0USSDMC_W5T/StandaloneProductManifest
     sha256_source: microsoft_manifest
     sha256_verified: N/A
-    note: Staged rollout at 25% of devices (from StandaloneProductManifest)
+    note: Staged rollout at 50% of devices (from StandaloneProductManifest)
   - name: Production Ring (Official Download Link)
     short_version: 26.213.1101
     application_id: ONDR18
@@ -213,34 +213,6 @@ latest:
     sha256_verified: N/A
     note: N/A
   - name: MSIT Slow Ring (Preview)
-    short_version: 26.233.1129
-    application_id: ONDR18
-    application_name: OneDrive.app
-    CFBundleVersion: com.microsoft.onedrive
-    full_update_download: https://oneclient.sfx.ms/Mac/Installers/26.233.1129.0003/universal/OneDrive.pkg
-    full_update_sha1: N/A
-    full_update_sha256: db19d2c607889a1e817f681c7fc364a959c5c6bf2ae347c489f1d28b69d47b2a
-    last_updated: December 09, 2026 06:01 PM EST
-    build: 26.233.1129.0003
-    rollout_percent: '100'
-    min_applicable: 17.003.6389.0225
-    max_applicable: 26.999.9999.9999
-    intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.233.1129.0003/OneDrive.pkg
-    intel_update_sha256: d621e577f8ef06495567f4287b7d72cf6b8af92a9f22af00a06b738421e89467
-    universal_zip_download: https://oneclient.sfx.ms/Mac/Apps/26.233.1129.0003/universal/OneDrive.zip
-    universal_zip_sha1: aa4cfca6227557588d31873be3a4d837838d8b6f
-    release_date: N/A
-    release_ring: N/A
-    first_seen: December 07, 2026
-    min_macos: N/A
-    cdn_published: December 7, 2026
-    fwlink: N/A
-    updater: OneDrive.app in-app updater
-    source: https://g.live.com/0USSDMC_W5T/StandaloneMsitSlowManifest
-    sha256_source: microsoft_manifest
-    sha256_verified: N/A
-    note: N/A
-  - name: Upcoming MSIT Slow Ring (Preview)
     short_version: 26.238.1206
     application_id: ONDR18
     application_name: OneDrive.app
@@ -248,9 +220,9 @@ latest:
     full_update_download: https://oneclient.sfx.ms/Mac/Installers/26.238.1206.0001/universal/OneDrive.pkg
     full_update_sha1: N/A
     full_update_sha256: 3f91e7bfab40bc62e2ac5dd113f9b6431ee2b3edb0c756ef76a9f3ea88efdb29
-    last_updated: December 15, 2026 01:03 AM EST
+    last_updated: December 16, 2026 05:04 PM EST
     build: 26.238.1206.0001
-    rollout_percent: '10'
+    rollout_percent: '100'
     min_applicable: 17.003.6389.0225
     max_applicable: 26.999.9999.9999
     intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.238.1206.0001/OneDrive.pkg
@@ -267,7 +239,7 @@ latest:
     source: https://g.live.com/0USSDMC_W5T/StandaloneMsitSlowManifest
     sha256_source: microsoft_manifest
     sha256_verified: N/A
-    note: Staged rollout at 10% of devices
+    note: N/A
   - name: MSIT Fast Ring (Preview)
     short_version: 26.242.1210
     application_id: ONDR18

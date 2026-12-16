@@ -1,5 +1,5 @@
 latest:
-  last_updated: December 15, 2026 01:03 AM EST
+  last_updated: December 15, 2026 09:11 PM EST
   release_notes:
     source: https://support.microsoft.com/en-us/office/onedrive-release-notes-845dcf18-f921-435e-bf28-4e24b95e5fc0
     production:
@@ -49,7 +49,7 @@ latest:
     full_update_sha256: 34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461
     last_updated: December 15, 2026 01:03 AM EST
     build: 26.228.1122.0003
-    rollout_percent: '10'
+    rollout_percent: '25'
     min_applicable: 17.003.6389.0225
     max_applicable: 26.999.9999.9999
     intel_update_download: https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/OneDrive.pkg
@@ -66,7 +66,7 @@ latest:
     source: https://g.live.com/0USSDMC_W5T/StandaloneProductManifest
     sha256_source: microsoft_manifest
     sha256_verified: N/A
-    note: Staged rollout at 10% of devices (from StandaloneProductManifest)
+    note: Staged rollout at 25% of devices (from StandaloneProductManifest)
   - name: Production Ring (Official Download Link)
     short_version: 26.213.1101
     application_id: ONDR18

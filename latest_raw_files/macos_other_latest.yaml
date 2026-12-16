@@ -1,4 +1,4 @@
-last_updated: December 15, 2026 09:20 PM EST
+last_updated: December 16, 2026 08:59 AM EST
 packages:
 - name: PowerShell
   application_id: N/A
@@ -88,14 +88,14 @@ packages:
   application_id: N/A
   application_name: Azure Developer CLI (azd)
   CFBundleVersion: N/A
-  short_version: 1.3.1
-  full_version: 1.3.1
-  last_updated: December 10, 2026
+  short_version: 1.41.0
+  full_version: 1.41.0
+  last_updated: December 16, 2026
   min_os: N/A
-  update_download: https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-agents_1.3.1/azure-ai-agents-darwin-arm64.zip
-  latest_download: https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-agents_1.3.1/azure-ai-agents-darwin-arm64.zip
-  sha1: 65e84d744c452c53ceb856d110eb821ffcfc7de0
-  sha256: ce085e5526558095dd493c48d8abf2d80d365170084fdcd2523786adeb491487
+  update_download: https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-darwin-arm64.zip
+  latest_download: https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-darwin-arm64.zip
+  sha1: 9cc1cedc399f78f8b98b225fa0059b2a285f4a05
+  sha256: 183ff91592f3d3184f7b50766e15d7ca0d0c1d59e0d984bd58b2607d4db3e44d
 - name: AzCopy
   application_id: N/A
   application_name: AzCopy

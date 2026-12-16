@@ -1,5 +1,5 @@
 EdgeInsiderVersions:
-  last_updated: December 15, 2026 01:06 AM EST
+  last_updated: December 15, 2026 09:20 PM EST
   Version:
   - Name: current
     Version: 159.0.4402.55
@@ -11,14 +11,14 @@ EdgeInsiderVersions:
     Full_Update_Sha256: 69eacea288d49d56826a486b33dfeaed2619f194481440e1b44f4e2de59ac667
     Last_Update: December 10, 2026 05:00 PM EST
   - Name: canary
-    Version: 161.0.4465.0
+    Version: 161.0.4467.0
     Application_ID: EDGE01
     Application_Name: Microsoft Edge.app
     CFBundleVersion: com.microsoft.edgemac
-    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/acdb6801-99ab-4965-a513-5a46dc6da34c/MicrosoftEdgeCanary-161.0.4465.0.pkg
-    Full_Update_Sha1: b8d94dd8e9607850e0a30c8116301136dfea7c60
-    Full_Update_Sha256: 8f422c9e9067c2f100a956be3f4d4186144340fb83775381c71f5eac9a86d5bb
-    Last_Update: December 14, 2026 04:21 PM EST
+    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bae726e0-e377-4739-ac37-92a4837db481/MicrosoftEdgeCanary-161.0.4467.0.pkg
+    Full_Update_Sha1: 71064995e0204015ee3150d9299695ff087f4787
+    Full_Update_Sha256: 024591d2d4808299d3f419d2bfe218b162e237a10f26e58cea611d38c4043beb
+    Last_Update: December 15, 2026 07:54 PM EST
   - Name: dev
     Version: 161.0.4451.0
     Application_ID: EDGE01
@@ -29,11 +29,11 @@ EdgeInsiderVersions:
     Full_Update_Sha256: d732b039a8aa5253b25eed6888539387779409e13e9a0a3268d0bd85f0380eb8
     Last_Update: December 09, 2026 01:28 PM EST
   - Name: beta
-    Version: 159.0.4402.48
+    Version: 160.0.4443.21
     Application_ID: EDGE01
     Application_Name: Microsoft Edge.app
     CFBundleVersion: com.microsoft.edgemac
-    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/57593901-522f-4df7-b6a2-51a7d0cba96f/MicrosoftEdgeBeta-159.0.4402.48.pkg
-    Full_Update_Sha1: fb0a967be602fad10fa501e35712b0faf64e7e73
-    Full_Update_Sha256: ce12fc687cfa12013337c1759b0e51522837987d0a8cb4c3f7413b98ea76bb51
-    Last_Update: December 07, 2026 04:45 PM EST
+    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/e96fad8d-36bf-463c-8190-c58c5fad8856/MicrosoftEdgeBeta-160.0.4443.21.pkg
+    Full_Update_Sha1: 4bdc15981e2fb43021f9505471cada9ace2108b8
+    Full_Update_Sha256: d16165b50d5f19423f72eba3afae93a89bf3e3a77efc8fdf69387a0ba1da8b8b
+    Last_Update: December 15, 2026 06:53 PM EST

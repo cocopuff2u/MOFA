@@ -1,4 +1,4 @@
-last_updated: December 15, 2026 01:03 AM EST
+last_updated: December 15, 2026 09:17 PM EST
 packages:
 - name: Word
   application_id: MSWD2019
@@ -148,11 +148,11 @@ packages:
   application_id: N/A
   application_name: Visual Studio Code - Insiders.app
   CFBundleVersion: com.microsoft.VSCodeInsiders
-  short_version: 1.151.0-
-  full_version: 1.151.0-insider
-  last_updated: December 14, 2026
+  short_version: 1.152.0-
+  full_version: 1.152.0-insider
+  last_updated: December 15, 2026
   min_os: N/A
-  update_download: https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/VSCode-darwin-universal.zip
+  update_download: https://vscode.download.prss.microsoft.com/dbazure/download/insider/f264d4e47f8fb017364ec6a1d0ec07d2b72f60fd/VSCode-darwin-universal.zip
   latest_download: https://code.visualstudio.com/sha/download?build=insider&os=darwin-universal
   sha1: N/A
   sha256: N/A
@@ -172,14 +172,14 @@ packages:
   application_id: MSau04
   application_name: Microsoft AutoUpdate.app
   CFBundleVersion: com.microsoft.autoupdate
-  short_version: 4.87 (26120144)
-  full_version: 4.87.26120144
-  last_updated: December 01, 2026
+  short_version: 4.87 (26121439)
+  full_version: 4.87.26121439
+  last_updated: December 14, 2026
   min_os: '12.0'
-  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/Microsoft_AutoUpdate_4.87.26120144_Updater.pkg
-  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/Microsoft_AutoUpdate_4.87.26120144_Updater.pkg
-  sha1: 665a168192ca7f12090123cae6bd7b7e7ca6f60d
-  sha256: 78bf9d22d1930d5dbc130b900e4b92a77108ab0c30cd024d38ce6860388bf80d
+  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/Microsoft_AutoUpdate_4.87.26121439_Updater.pkg
+  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/Microsoft_AutoUpdate_4.87.26121439_Updater.pkg
+  sha1: a32a6e69fdfba516e9b01cec47b526ebfa3486e6
+  sha256: 1c46ce6153986c9edc72c247d49c46ead0aa7553680ac00611bd6ec7b93c6445
 - name: Windows App Beta
   application_id: N/A
   application_name: Windows App Beta.app

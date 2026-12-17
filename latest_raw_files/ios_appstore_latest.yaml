@@ -1,4 +1,4 @@
-last_updated: December 16, 2026 09:04 PM EST
+last_updated: December 17, 2026 04:13 AM EST
 packages:
   - name: iOS Microsoft Word
     application_name: Microsoft Word
@@ -263,13 +263,13 @@ packages:
   - name: iOS Microsoft Teams
     application_name: Microsoft Teams
     bundleId: com.microsoft.skype.teams
-    currentVersionReleaseDate: December 14, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/c8/01/5bc801a3-50f1-ab64-46ef-03926bb2ffa5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+    currentVersionReleaseDate: December 16, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/73/a4/4073a4e1-87c4-947a-b037-15d54dafea1a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
     minimumOsVersion: '18.0'
     releaseNotes: 'A refreshed Teams experience on iOS
 
       Bug fixes and performance improvements'
-    version: 8.22.0
+    version: 8.22.1
     app_store_url: https://apps.apple.com/us/app/microsoft-teams/id1113153706?uo=4
   - name: iOS Microsoft Sharepoint
     application_name: Microsoft SharePoint
@@ -370,12 +370,12 @@ packages:
   - name: iOS Microsoft Intune Company Portal
     application_name: Intune Company Portal
     bundleId: com.microsoft.CompanyPortal
-    currentVersionReleaseDate: October 30, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/84/a4/4a84a4cf-4794-a52b-39b5-79ca8248219a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+    currentVersionReleaseDate: December 16, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/88/fb/d288fb5a-1ffd-02ce-0020-c8260dc61c2b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
     minimumOsVersion: '17.0'
     releaseNotes: "We\u2019ve been improving the stability of the Company Portal.\
       \ This helps keep your information safe and makes the app work more efficiently."
-    version: 5.2610.0
+    version: 5.2611.0
     app_store_url: https://apps.apple.com/us/app/intune-company-portal/id719171358?uo=4
   - name: iOS Microsoft Azure Information Protection
     application_name: Microsoft Azure

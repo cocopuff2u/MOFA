@@ -1,7 +1,20 @@
 Releases:
-  last_scan_date: December 16, 2026 05:04 PM EST
-  total_builds: '165'
+  last_scan_date: December 16, 2026 09:05 PM EST
+  total_builds: '166'
   release:
+  - build: 26.245.1215.0001
+    version: 26.245.1215
+    release_date: N/A
+    deferred_release_date: N/A
+    cdn_published: December 16, 2026
+    first_seen: December 16, 2026
+    rings: MSIT Fast
+    universal_download: https://oneclient.sfx.ms/Mac/Installers/26.245.1215.0001/universal/OneDrive.pkg
+    universal_sha256: 20414875dc3eb79395b95a40df149f5b3f5a6449e714696649fe9de49197c761
+    intel_download: https://oneclient.sfx.ms/Mac/Installers/26.245.1215.0001/OneDrive.pkg
+    intel_sha256: 84f370ba2440b458eb2bf16c4145f554ad81737d4969eb8dbe0f3a2f5d780932
+    download_available: 'true'
+    sources: manifest:StandaloneMsitFastManifest
   - build: 26.242.1210.0001
     version: 26.242.1210
     release_date: N/A

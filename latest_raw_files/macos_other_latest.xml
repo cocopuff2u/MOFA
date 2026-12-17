@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-    <last_updated>December 16, 2026 09:05 PM EST</last_updated>
+    <last_updated>December 17, 2026 04:13 AM EST</last_updated>
     <package>
         <name>PowerShell</name>
         <application_id>N/A</application_id>
@@ -104,14 +104,14 @@
         <application_id>N/A</application_id>
         <application_name>Azure Developer CLI (azd)</application_name>
         <CFBundleVersion>N/A</CFBundleVersion>
-        <short_version>1.41.0</short_version>
-        <full_version>1.41.0</full_version>
-        <last_updated>December 16, 2026</last_updated>
+        <short_version>1.1.2</short_version>
+        <full_version>1.1.2</full_version>
+        <last_updated>December 17, 2026</last_updated>
         <min_os>N/A</min_os>
-        <update_download>https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-darwin-arm64.zip</update_download>
-        <latest_download>https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-darwin-arm64.zip</latest_download>
-        <sha1>9cc1cedc399f78f8b98b225fa0059b2a285f4a05</sha1>
-        <sha256>183ff91592f3d3184f7b50766e15d7ca0d0c1d59e0d984bd58b2607d4db3e44d</sha256>
+        <update_download>https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-toolboxes_1.1.2/azure-ai-toolboxes-darwin-arm64.zip</update_download>
+        <latest_download>https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-toolboxes_1.1.2/azure-ai-toolboxes-darwin-arm64.zip</latest_download>
+        <sha1>85f44bf1bc0f302f158498bcf15469800baea826</sha1>
+        <sha256>9e999faf40175cbd1cfaa14da5b64a3bb1b22db1cfedfe28b7883046f46d9839</sha256>
     </package>
     <package>
         <name>AzCopy</name>

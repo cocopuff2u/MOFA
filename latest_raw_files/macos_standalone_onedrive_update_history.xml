@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <Releases>
-    <last_scan_date>December 17, 2026 11:15 AM EST</last_scan_date>
+    <last_scan_date>December 17, 2026 03:55 PM EST</last_scan_date>
     <total_builds>166</total_builds>
     <release>
         <build>26.245.1215.0001</build>
@@ -155,7 +155,7 @@
     <release>
         <build>26.228.1122.0003</build>
         <version>26.228.1122</version>
-        <release_date>N/A</release_date>
+        <release_date>December 11, 2026</release_date>
         <deferred_release_date>N/A</deferred_release_date>
         <cdn_published>December 3, 2026</cdn_published>
         <first_seen>December 04, 2026</first_seen>
@@ -165,7 +165,7 @@
         <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.228.1122.0003/OneDrive.pkg</intel_download>
         <intel_sha256>3455241a08fd5e95363a5e717bb8a3b3cebd1863ce644554730da3465dc9235b</intel_sha256>
         <download_available>true</download_available>
-        <sources>manifest:StandaloneMsitSlowManifest, manifest:StandaloneInsidersManifest, manifest:MacODSUMsitSlow, manifest:StandaloneProductManifest, manifest:MacODSUInsiders</sources>
+        <sources>manifest:StandaloneMsitSlowManifest, manifest:StandaloneInsidersManifest, manifest:MacODSUMsitSlow, manifest:StandaloneProductManifest, manifest:MacODSUInsiders, release_notes</sources>
     </release>
     <release>
         <build>26.228.1122.0002</build>

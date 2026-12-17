@@ -1,5 +1,5 @@
 Releases:
-  last_scan_date: December 17, 2026 11:15 AM EST
+  last_scan_date: December 17, 2026 03:55 PM EST
   total_builds: '166'
   release:
   - build: 26.245.1215.0001
@@ -134,7 +134,7 @@ Releases:
     sources: manifest:StandaloneMsitFastManifest
   - build: 26.228.1122.0003
     version: 26.228.1122
-    release_date: N/A
+    release_date: December 11, 2026
     deferred_release_date: N/A
     cdn_published: December 3, 2026
     first_seen: December 04, 2026
@@ -145,7 +145,8 @@ Releases:
     intel_sha256: 3455241a08fd5e95363a5e717bb8a3b3cebd1863ce644554730da3465dc9235b
     download_available: 'true'
     sources: manifest:StandaloneMsitSlowManifest, manifest:StandaloneInsidersManifest,
-      manifest:MacODSUMsitSlow, manifest:StandaloneProductManifest, manifest:MacODSUInsiders
+      manifest:MacODSUMsitSlow, manifest:StandaloneProductManifest, manifest:MacODSUInsiders,
+      release_notes
   - build: 26.228.1122.0002
     version: 26.228.1122
     release_date: N/A

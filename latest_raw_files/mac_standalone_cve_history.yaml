@@ -1,5 +1,395 @@
-last_scan_date: December 16, 2026 09:04 PM EST
+last_scan_date: December 17, 2026 04:12 AM EST
 updates:
+- date_text: December 16, 2026
+  security_updates:
+    Excel:
+    - cve_name: CVE-2026-122599
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-122599
+    - cve_name: CVE-2026-122613
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-122613
+    - cve_name: CVE-2026-122618
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-122618
+    - cve_name: CVE-2026-122637
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-122637
+    - cve_name: CVE-2026-122753
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-122753
+    - cve_name: CVE-2026-122940
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-122940
+    - cve_name: CVE-2026-122960
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-122960
+    - cve_name: CVE-2026-124139
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-124139
+    - cve_name: CVE-2026-124208
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-124208
+    - cve_name: CVE-2026-125150
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-125150
+    - cve_name: CVE-2026-125153
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-125153
+    - cve_name: CVE-2026-125156
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-125156
+    - cve_name: CVE-2026-125555
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-125555
+    - cve_name: CVE-2026-126513
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-126513
+    - cve_name: CVE-2026-128158
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-128158
+    - cve_name: CVE-2026-129208
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129208
+    - cve_name: CVE-2026-129209
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129209
+    - cve_name: CVE-2026-129210
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129210
+    - cve_name: CVE-2026-129211
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129211
+    - cve_name: CVE-2026-129212
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129212
+    - cve_name: CVE-2026-129214
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129214
+    - cve_name: CVE-2026-129216
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129216
+    - cve_name: CVE-2026-130096
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130096
+    - cve_name: CVE-2026-130099
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130099
+    - cve_name: CVE-2026-130102
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130102
+    - cve_name: CVE-2026-130115
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130115
+    - cve_name: CVE-2026-130116
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130116
+    - cve_name: CVE-2026-130118
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130118
+    - cve_name: CVE-2026-130119
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130119
+    - cve_name: CVE-2026-130122
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130122
+    - cve_name: CVE-2026-130123
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130123
+    - cve_name: CVE-2026-130124
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130124
+    - cve_name: CVE-2026-130125
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130125
+    - cve_name: CVE-2026-130126
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130126
+    - cve_name: CVE-2026-130129
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130129
+    - cve_name: CVE-2026-130137
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130137
+    - cve_name: CVE-2026-130138
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130138
+    - cve_name: CVE-2026-130144
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130144
+    - cve_name: CVE-2026-130146
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130146
+    - cve_name: CVE-2026-130181
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130181
+    - cve_name: CVE-2026-130183
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130183
+    - cve_name: CVE-2026-130185
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130185
+    - cve_name: CVE-2026-130186
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130186
+    - cve_name: CVE-2026-130187
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130187
+    - cve_name: CVE-2026-130188
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130188
+    - cve_name: CVE-2026-130190
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130190
+    - cve_name: CVE-2026-130193
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130193
+    - cve_name: CVE-2026-130194
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130194
+    - cve_name: CVE-2026-130198
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130198
+    - cve_name: CVE-2026-130204
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130204
+    - cve_name: CVE-2026-130205
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130205
+    - cve_name: CVE-2026-130209
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130209
+    - cve_name: CVE-2026-130210
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130210
+    - cve_name: CVE-2026-130211
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130211
+    - cve_name: CVE-2026-130213
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130213
+    - cve_name: CVE-2026-130214
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130214
+    - cve_name: CVE-2026-130215
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130215
+    - cve_name: CVE-2026-130216
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130216
+    - cve_name: CVE-2026-130217
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130217
+    - cve_name: CVE-2026-130219
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130219
+    - cve_name: CVE-2026-130220
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130220
+    - cve_name: CVE-2026-130224
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130224
+    - cve_name: CVE-2026-130226
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130226
+    - cve_name: CVE-2026-130229
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130229
+    - cve_name: CVE-2026-130230
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130230
+    - cve_name: CVE-2026-130231
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130231
+    - cve_name: CVE-2026-130239
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130239
+    - cve_name: CVE-2026-130241
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130241
+    - cve_name: CVE-2026-130247
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130247
+    - cve_name: CVE-2026-130248
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130248
+    - cve_name: CVE-2026-130249
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130249
+    - cve_name: CVE-2026-130251
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130251
+    - cve_name: CVE-2026-130254
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130254
+    - cve_name: CVE-2026-130255
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130255
+    - cve_name: CVE-2026-130256
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130256
+    - cve_name: CVE-2026-130258
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130258
+    - cve_name: CVE-2026-130259
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130259
+    - cve_name: CVE-2026-130260
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130260
+    - cve_name: CVE-2026-130261
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130261
+    - cve_name: CVE-2026-130262
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130262
+    - cve_name: CVE-2026-130264
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130264
+    - cve_name: CVE-2026-130265
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130265
+    - cve_name: CVE-2026-130266
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130266
+    - cve_name: CVE-2026-130267
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130267
+    - cve_name: CVE-2026-130268
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130268
+    - cve_name: CVE-2026-130269
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130269
+    - cve_name: CVE-2026-130270
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130270
+    - cve_name: CVE-2026-130272
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130272
+    - cve_name: CVE-2026-130275
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130275
+    - cve_name: CVE-2026-130276
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130276
+    - cve_name: CVE-2026-130277
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130277
+    - cve_name: CVE-2026-130278
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130278
+    - cve_name: CVE-2026-130280
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130280
+    - cve_name: CVE-2026-130281
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130281
+    - cve_name: CVE-2026-130283
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130283
+    - cve_name: CVE-2026-130284
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130284
+    - cve_name: CVE-2026-130285
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130285
+    - cve_name: CVE-2026-130287
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130287
+    - cve_name: CVE-2026-130289
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130289
+    - cve_name: CVE-2026-130291
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130291
+    - cve_name: CVE-2026-130296
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130296
+    - cve_name: CVE-2026-131661
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-131661
+    - cve_name: CVE-2026-131662
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-131662
+    - cve_name: CVE-2026-133374
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-133374
+    - cve_name: CVE-2026-133375
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-133375
+    - cve_name: CVE-2026-135334
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135334
+    - cve_name: CVE-2026-135335
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135335
+    - cve_name: CVE-2026-135336
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135336
+    - cve_name: CVE-2026-135344
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135344
+    - cve_name: CVE-2026-141582
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141582
+    - cve_name: CVE-2026-141586
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141586
+    - cve_name: CVE-2026-141660
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141660
+    - cve_name: CVE-2026-97761
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-97761
+    Office Suite:
+    - cve_name: CVE-2026-141672
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141672
+    - cve_name: CVE-2026-141575
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141575
+    - cve_name: CVE-2026-141576
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141576
+    - cve_name: CVE-2026-141577
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141577
+    - cve_name: CVE-2026-141578
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141578
+    - cve_name: CVE-2026-141579
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141579
+    - cve_name: CVE-2026-141580
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141580
+    - cve_name: CVE-2026-141584
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141584
+    - cve_name: CVE-2026-141671
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141671
+    - cve_name: CVE-2026-130135
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130135
+    - cve_name: CVE-2026-116924
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-116924
+    - cve_name: CVE-2026-119994
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-119994
+    - cve_name: CVE-2026-124181
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-124181
+    - cve_name: CVE-2026-130313
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130313
+    - cve_name: CVE-2026-130314
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130314
+    - cve_name: CVE-2026-130316
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130316
+    - cve_name: CVE-2026-141663
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141663
+    OneNote:
+    - cve_name: CVE-2026-130104
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130104
+    Outlook:
+    - cve_name: CVE-2026-130100
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130100
+    - cve_name: CVE-2026-135342
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135342
+    PowerPoint:
+    - cve_name: CVE-2026-130109
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130109
+    - cve_name: CVE-2026-130133
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130133
+    - cve_name: CVE-2026-130143
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130143
+    - cve_name: CVE-2026-130293
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130293
+    - cve_name: CVE-2026-135338
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135338
+    - cve_name: CVE-2026-141659
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141659
+    - cve_name: CVE-2026-141662
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141662
+    - cve_name: CVE-2026-141665
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141665
+    Publisher:
+    - cve_name: CVE-2026-131660
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-131660
+    Word:
+    - cve_name: CVE-2026-129191
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129191
+    - cve_name: CVE-2026-129205
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129205
+    - cve_name: CVE-2026-129207
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129207
+    - cve_name: CVE-2026-129215
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-129215
+    - cve_name: CVE-2026-130097
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130097
+    - cve_name: CVE-2026-130101
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130101
+    - cve_name: CVE-2026-130103
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130103
+    - cve_name: CVE-2026-130105
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130105
+    - cve_name: CVE-2026-130107
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130107
+    - cve_name: CVE-2026-130108
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130108
+    - cve_name: CVE-2026-130110
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130110
+    - cve_name: CVE-2026-130111
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130111
+    - cve_name: CVE-2026-130113
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130113
+    - cve_name: CVE-2026-130114
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130114
+    - cve_name: CVE-2026-130127
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130127
+    - cve_name: CVE-2026-130131
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130131
+    - cve_name: CVE-2026-130136
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130136
+    - cve_name: CVE-2026-130142
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130142
+    - cve_name: CVE-2026-130145
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130145
+    - cve_name: CVE-2026-130182
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130182
+    - cve_name: CVE-2026-130189
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130189
+    - cve_name: CVE-2026-130202
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130202
+    - cve_name: CVE-2026-130207
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130207
+    - cve_name: CVE-2026-130222
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130222
+    - cve_name: CVE-2026-130225
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130225
+    - cve_name: CVE-2026-130227
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130227
+    - cve_name: CVE-2026-130232
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130232
+    - cve_name: CVE-2026-130238
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130238
+    - cve_name: CVE-2026-130240
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130240
+    - cve_name: CVE-2026-130244
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130244
+    - cve_name: CVE-2026-130245
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130245
+    - cve_name: CVE-2026-130246
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130246
+    - cve_name: CVE-2026-130252
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130252
+    - cve_name: CVE-2026-130253
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130253
+    - cve_name: CVE-2026-130257
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130257
+    - cve_name: CVE-2026-130271
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130271
+    - cve_name: CVE-2026-130274
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130274
+    - cve_name: CVE-2026-130279
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130279
+    - cve_name: CVE-2026-130282
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130282
+    - cve_name: CVE-2026-130286
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-130286
+    - cve_name: CVE-2026-131659
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-131659
+    - cve_name: CVE-2026-135339
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135339
+    - cve_name: CVE-2026-135340
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135340
+    - cve_name: CVE-2026-135341
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135341
+    - cve_name: CVE-2026-135343
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-135343
+    - cve_name: CVE-2026-141649
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141649
+    - cve_name: CVE-2026-141664
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-141664
+    - cve_name: CVE-2026-145706
+      url: https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-145706
+  version: Version 16.118 (Build 26121439)
 - date_text: December 01, 2026
   security_updates:
     N/A:

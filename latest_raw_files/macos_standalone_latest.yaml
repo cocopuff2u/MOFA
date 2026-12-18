@@ -1,4 +1,4 @@
-last_updated: December 17, 2026 03:54 PM EST
+last_updated: December 17, 2026 07:08 PM EST
 packages:
 - name: Microsoft Office Suite
   application_id: Data sourced from Outlook (CurrentThrottle)
@@ -250,8 +250,8 @@ packages:
   app_update_sha1: a32a6e69fdfba516e9b01cec47b526ebfa3486e6
   app_update_sha256: 1c46ce6153986c9edc72c247d49c46ead0aa7553680ac00611bd6ec7b93c6445
   full_update_download: https://go.microsoft.com/fwlink/?linkid=830196
-  full_update_sha1: N/A
-  full_update_sha256: N/A
+  full_update_sha1: a32a6e69fdfba516e9b01cec47b526ebfa3486e6
+  full_update_sha256: 1c46ce6153986c9edc72c247d49c46ead0aa7553680ac00611bd6ec7b93c6445
 - name: Licensing Helper Tool
   application_id: OLIC02
   application_name: N/A

@@ -1,5 +1,15 @@
-last_scan_date: December 17, 2026 03:54 PM EST
+last_scan_date: December 17, 2026 07:08 PM EST
 releases:
+- date: December 16, 2026
+  version: 16.118 (26121439)
+  businesspro_suite_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_365_and_Office_16.118.26121439_BusinessPro_Installer.pkg
+  suite_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_365_and_Office_16.118.26121439_Installer.pkg
+  word_update: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Word_16.118.26121439_Updater.pkg
+  excel_update: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Excel_16.118.26121439_Updater.pkg
+  powerpoint_update: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_PowerPoint_16.118.26121439_Updater.pkg
+  outlook_update: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Outlook_16.118.26121439_Updater.pkg
+  onenote_update: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_OneNote_16.118.26121439_Updater.pkg
+  archive: 'false'
 - date: December 01, 2026
   version: 16.115.3 (26112915)
   businesspro_suite_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_365_and_Office_16.115.26112915_BusinessPro_Installer.pkg

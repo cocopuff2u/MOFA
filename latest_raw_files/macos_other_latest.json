@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 18, 2026 08:38 AM EST",
+    "last_updated": "December 18, 2026 01:39 PM EST",
     "packages": [
         {
             "name": "PowerShell",
@@ -118,14 +118,14 @@
             "application_id": "N/A",
             "application_name": "AzCopy",
             "CFBundleVersion": "N/A",
-            "short_version": "10.34.3",
-            "full_version": "10.34.3",
-            "last_updated": "December 17, 2026",
+            "short_version": "10.34.4",
+            "full_version": "10.34.4",
+            "last_updated": "December 18, 2026",
             "min_os": "N/A",
-            "update_download": "https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.3/azcopy_darwin_arm64_10.34.3.zip",
-            "latest_download": "https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.3/azcopy_darwin_arm64_10.34.3.zip",
-            "sha1": "68cf97c23ae882db1d7b15f94bb4c1f287fd37d1",
-            "sha256": "076367772ea1f978b6b2d91ad97a06b89873321a3c296d7bad6ba2135c61c7fb"
+            "update_download": "https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_darwin_arm64_10.34.4.zip",
+            "latest_download": "https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_darwin_arm64_10.34.4.zip",
+            "sha1": "61b6ca060fde0c6baeefa8cafd1dafc248fe06a7",
+            "sha256": "92fca3fa95095cf49e4f5f13b0e0416d00f1a7c0e54b65f7e4fe6754072a67b1"
         },
         {
             "name": "Bicep CLI",

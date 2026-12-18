@@ -1,6 +1,6 @@
 {
     "EdgeInsiderVersions": {
-        "last_updated": "December 18, 2026 01:11 AM EST",
+        "last_updated": "December 18, 2026 08:38 AM EST",
         "Version": [
             {
                 "Name": "current",
@@ -15,14 +15,14 @@
             },
             {
                 "Name": "canary",
-                "Version": "161.0.4468.0",
+                "Version": "162.0.4472.0",
                 "Application_ID": "EDGE01",
                 "Application_Name": "Microsoft Edge.app",
                 "CFBundleVersion": "com.microsoft.edgemac",
-                "Full_Update_Download": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ebf09c9c-61a6-4328-a747-73adb358d031/MicrosoftEdgeCanary-161.0.4468.0.pkg",
-                "Full_Update_Sha1": "a26a76fbe3bfe2e874c94b152e2a5a6f2e8e9ac9",
-                "Full_Update_Sha256": "74decdafd420959ba34249101db8f3c92336fe59155e17dbe59a1909f7ba2844",
-                "Last_Update": "December 16, 2026 07:38 AM EST"
+                "Full_Update_Download": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/4335bf88-dc13-4197-a629-d4602344e2d2/MicrosoftEdgeCanary-162.0.4472.0.pkg",
+                "Full_Update_Sha1": "fb8d69bed471026ea6ecfeb855a1ee1ab53a310a",
+                "Full_Update_Sha256": "180e4277fa891c59cf0a88c57b2078103aecba9d0170b483d526358b9fa0cd14",
+                "Last_Update": "December 18, 2026 08:08 AM EST"
             },
             {
                 "Name": "dev",

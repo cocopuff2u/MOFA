@@ -1,4 +1,4 @@
-last_updated: December 17, 2026 07:08 PM EST
+last_updated: December 18, 2026 01:10 AM EST
 packages:
   - name: MacOS Microsoft Word
     application_name: Microsoft Word
@@ -12,11 +12,11 @@ packages:
   - name: MacOS Microsoft Excel
     application_name: Microsoft Excel
     bundleId: com.microsoft.Excel
-    currentVersionReleaseDate: November 24, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/68/ea/8b68ea0a-4b53-21b2-e808-1911ff351a92/Excel_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png
+    currentVersionReleaseDate: December 17, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/0f/f9/340ff9cd-8135-2a38-795f-ab645509e6b9/Excel_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png
     minimumOsVersion: '15.0'
     releaseNotes: "\u2022 General quality and performance enhancements."
-    version: 16.115.2
+    version: '16.118'
     app_store_url: https://apps.apple.com/us/app/microsoft-excel/id462058435?mt=12&uo=4
   - name: MacOS Microsoft PowerPoint
     application_name: Microsoft PowerPoint
@@ -66,14 +66,16 @@ packages:
     version: 26.213.1101
     app_store_url: https://apps.apple.com/us/app/onedrive/id823766827?mt=12&uo=4
   - name: MacOS RMS Sharing
-    application_name: SHAREit - Connect & Transfer
-    bundleId: com.ushareit.SHAREit
-    currentVersionReleaseDate: July 17, 2025
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/b5/c6/11b5c6a8-7f8a-e147-e09c-c982ada2ac69/AppIcon-0-0-85-220-0-0-5-0-2x.png/512x512bb.png
-    minimumOsVersion: '11.5'
-    releaseNotes: Performance optimization
-    version: 1.0.0
-    app_store_url: https://apps.apple.com/us/app/shareit-connect-transfer/id1040029915?mt=12&uo=4
+    application_name: 'PocketServer: Folder Sharing'
+    bundleId: com.baonguyen.PocketServer
+    currentVersionReleaseDate: October 05, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/07/b9/ac07b961-4e94-30d8-f09d-06286f2598e4/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+    minimumOsVersion: '15.6'
+    releaseNotes: 'HTTPS support: Encrypt File Sharing and Folder Sharing connections
+      with an optional HTTPS toggle in each server''s settings. Browsers will show
+      a warning the first time, which is expected for local servers.'
+    version: 2.0.0
+    app_store_url: https://apps.apple.com/us/app/pocketserver-folder-sharing/id6743850070?uo=4
   - name: MacOS Microsoft Windows App
     application_name: Windows App
     bundleId: com.microsoft.rdc.macos

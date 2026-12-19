@@ -1,4 +1,4 @@
-last_updated: December 18, 2026 08:51 PM EST
+last_updated: December 19, 2026 02:23 AM EST
 packages:
 - name: Microsoft Office Suite
   application_id: Data sourced from Outlook (CurrentThrottle)
@@ -200,16 +200,16 @@ packages:
   application_id: N/A
   application_name: Visual Studio Code.app
   CFBundleVersion: com.microsoft.VSCode
-  short_version: 1.151.0
-  full_version: 1.151.0
-  last_updated: December 15, 2026
+  short_version: 1.151.1
+  full_version: 1.151.1
+  last_updated: December 19, 2026
   min_os: N/A
-  app_only_update_download: https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/VSCode-darwin-universal.zip
-  app_update_sha1: 04a74ab9083cc714b084e0498c4083f26707011b
-  app_update_sha256: 51405fef3bb9514d6bac12d37e15a68052dbace290635beae7a800d06326605b
+  app_only_update_download: https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/VSCode-darwin-universal.zip
+  app_update_sha1: d3daa2cd49eb8d8f6a6c9b0abf6b77b5c377d309
+  app_update_sha256: c8e6fdcaa93db25b2259119b5ef99729a701285671d6b848c7ab34745aa21bf1
   full_update_download: https://code.visualstudio.com/sha/download?build=stable&os=darwin-universal-dmg
-  full_update_sha1: ad19ec8d7c7111b3b4b67e8baf25e0abb73b13db
-  full_update_sha256: 9980ff6b4313191088191d948b37f7ebb8fcf5125a80da0d5310f52db541424b
+  full_update_sha1: f6ef9536432d09dc44899909a3d3d019d6f889d2
+  full_update_sha256: 2a230f42c12e2bf852364da6e60144ae1d13330ed19e2aa99f3992eae8f95fbc
 - name: Copilot
   application_id: MSCP10
   application_name: Microsoft 365 Copilot.app

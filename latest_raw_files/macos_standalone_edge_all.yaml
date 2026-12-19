@@ -1,5 +1,5 @@
 EdgeInsiderVersions:
-  last_updated: December 18, 2026 05:37 PM EST
+  last_updated: December 18, 2026 08:53 PM EST
   Version:
   - Name: current
     Version: 159.0.4402.72
@@ -11,14 +11,14 @@ EdgeInsiderVersions:
     Full_Update_Sha256: 3ff8715bf4d0b7ea3960369573da5990eae0b04023d90ec92b1db8de4f42fdd3
     Last_Update: December 18, 2026 01:12 PM EST
   - Name: canary
-    Version: 162.0.4472.0
+    Version: 162.0.4473.0
     Application_ID: EDGE01
     Application_Name: Microsoft Edge.app
     CFBundleVersion: com.microsoft.edgemac
-    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/4335bf88-dc13-4197-a629-d4602344e2d2/MicrosoftEdgeCanary-162.0.4472.0.pkg
-    Full_Update_Sha1: fb8d69bed471026ea6ecfeb855a1ee1ab53a310a
-    Full_Update_Sha256: 180e4277fa891c59cf0a88c57b2078103aecba9d0170b483d526358b9fa0cd14
-    Last_Update: December 18, 2026 08:08 AM EST
+    Full_Update_Download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/a21b66e5-7f4d-40a0-ad70-33300fd17b10/MicrosoftEdgeCanary-162.0.4473.0.pkg
+    Full_Update_Sha1: ba3e0a0d3f6584718e122be6ed5e4ba857733d83
+    Full_Update_Sha256: 9ce1c101bbd2998341892a865bee9d0b7b65bf6a2e95429b09ef118a69938c25
+    Last_Update: December 18, 2026 06:42 PM EST
   - Name: dev
     Version: 161.0.4465.0
     Application_ID: EDGE01

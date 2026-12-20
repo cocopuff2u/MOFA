@@ -1,4 +1,4 @@
-last_updated: December 19, 2026 04:06 PM EST
+last_updated: December 19, 2026 07:24 PM EST
 packages:
   - name: iOS Microsoft Word
     application_name: Microsoft Word
@@ -263,13 +263,13 @@ packages:
   - name: iOS Microsoft Teams
     application_name: Microsoft Teams
     bundleId: com.microsoft.skype.teams
-    currentVersionReleaseDate: December 16, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/73/a4/4073a4e1-87c4-947a-b037-15d54dafea1a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+    currentVersionReleaseDate: December 19, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/ad/6c/1fad6cb4-37fa-9b81-c91b-da26e5274183/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
     minimumOsVersion: '18.0'
     releaseNotes: 'A refreshed Teams experience on iOS
 
       Bug fixes and performance improvements'
-    version: 8.22.1
+    version: 8.22.2
     app_store_url: https://apps.apple.com/us/app/microsoft-teams/id1113153706?uo=4
   - name: iOS Microsoft Sharepoint
     application_name: Microsoft SharePoint

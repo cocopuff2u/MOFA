@@ -1,4 +1,4 @@
-last_updated: December 20, 2026 12:51 AM EST
+last_updated: December 20, 2026 06:33 AM EST
 packages:
 - name: Microsoft Office Suite
   application_id: Data sourced from Outlook (CurrentThrottle)
@@ -228,16 +228,16 @@ packages:
   application_id: mscopilot-stable
   application_name: Copilot.app
   CFBundleVersion: com.microsoft.m365copilot
-  short_version: 159.0.4402.55
-  full_version: 159.0.4402.55
-  last_updated: December 12, 2026
+  short_version: 159.0.4402.72
+  full_version: 159.0.4402.72
+  last_updated: December 20, 2026
   min_os: '13.0'
-  app_only_update_download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/a2ed5996-22a2-4652-9598-5fa86c4dd25c/Copilot-159.0.4402.55.pkg
-  app_update_sha1: e7dda4f00cdbb2cff7206268a5979a2bcd698de8
-  app_update_sha256: b5e5bdbaf199771633b338c68f57bce25ccbed532f67dffbcdbf7ee38ec2aa08
+  app_only_update_download: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d8854026-873c-47bf-82bd-966a20710c9e/Copilot-159.0.4402.72.pkg
+  app_update_sha1: 9b6e16e7a3772cb7d137c6058b451381fcd68819
+  app_update_sha256: 60152f5287fc97955fe77d769dee611417b75fe74cb88861b1a3f30a7603b973
   full_update_download: https://go.microsoft.com/fwlink/?linkid=2325114
-  full_update_sha1: e7dda4f00cdbb2cff7206268a5979a2bcd698de8
-  full_update_sha256: b5e5bdbaf199771633b338c68f57bce25ccbed532f67dffbcdbf7ee38ec2aa08
+  full_update_sha1: 9b6e16e7a3772cb7d137c6058b451381fcd68819
+  full_update_sha256: 60152f5287fc97955fe77d769dee611417b75fe74cb88861b1a3f30a7603b973
 - name: MAU
   application_id: MSau04
   application_name: Microsoft AutoUpdate.app

@@ -1,65 +1,65 @@
-last_updated: December 21, 2026 11:34 AM EST
+last_updated: December 21, 2026 06:26 PM EST
 packages:
 - name: Word
   application_id: MSWD2019
   application_name: Microsoft Word.app
   CFBundleVersion: com.microsoft.word
-  short_version: 16.118.0 (26121439)
-  full_version: 16.118.26121439
-  last_updated: December 14, 2026
+  short_version: 16.118.1 (26121929)
+  full_version: 16.118.26121929
+  last_updated: December 19, 2026
   min_os: '15.0'
-  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Word_16.118.26121439_Updater.pkg
-  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Word_16.118.26121439_Updater.pkg
-  sha1: 0846d8f30edbe909f740ea0abd1477ca5e93b5cc
-  sha256: 2ed1da9df78bead835071a53242d81d96a754225ea2a098f4162e525eff2082a
+  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Word_16.118.26121929_Updater.pkg
+  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Word_16.118.26121929_Updater.pkg
+  sha1: fdc802e10c3709cc98c2b96328627b79a47dc1cd
+  sha256: 7df1c8bb4c86bb3c7f6990e2ead63b8f2557e4378e4be4f954c843d5d519a6e1
 - name: Excel
   application_id: XCEL2019
   application_name: Microsoft Excel.app
   CFBundleVersion: com.microsoft.excel
-  short_version: 16.118.0 (26121439)
-  full_version: 16.118.26121439
-  last_updated: December 14, 2026
+  short_version: 16.118.1 (26121929)
+  full_version: 16.118.26121929
+  last_updated: December 19, 2026
   min_os: '15.0'
-  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Excel_16.118.26121439_Updater.pkg
-  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Excel_16.118.26121439_Updater.pkg
-  sha1: 8a3dc429263f1396b1fc3dbda33f81912004ad63
-  sha256: c9f25b074dcc7af480f92eec3fc51d4dfd49f8d21a8209635df79e660f5953ee
+  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Excel_16.118.26121929_Updater.pkg
+  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Excel_16.118.26121929_Updater.pkg
+  sha1: 2a7facd6488f4bd51f9f935d3ea39347c8fd181b
+  sha256: 76459bf9664ce2b2926fd903f1145e78db782ec02a640da11ffaf8f4a2773ac3
 - name: PowerPoint
   application_id: PPT32019
   application_name: Microsoft PowerPoint.app
   CFBundleVersion: com.microsoft.powerpoint
-  short_version: 16.118.0 (26121439)
-  full_version: 16.118.26121439
-  last_updated: December 14, 2026
+  short_version: 16.118.1 (26121929)
+  full_version: 16.118.26121929
+  last_updated: December 19, 2026
   min_os: '15.0'
-  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_PowerPoint_16.118.26121439_Updater.pkg
-  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_PowerPoint_16.118.26121439_Updater.pkg
-  sha1: f62f3238b3a17e40408e3e4debeacf7a6ac828a1
-  sha256: 18a09fb1f14f1cfa07785e47e1a09880240d2fff5df4c189ac055a2e0d70c3b0
+  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_PowerPoint_16.118.26121929_Updater.pkg
+  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_PowerPoint_16.118.26121929_Updater.pkg
+  sha1: c9b2831ab3fde0a15b989b83e538f409ffe31fc0
+  sha256: eaa41a1555b4f43d13caa9e99a183a16996e176cbdd3f8b86ecf08b85efadd83
 - name: Outlook
   application_id: OPIM2019
   application_name: Microsoft Outlook.app
   CFBundleVersion: com.microsoft.outlook
-  short_version: 16.118.0 (26121439)
-  full_version: 16.118.26121439
-  last_updated: December 14, 2026
+  short_version: 16.118.1 (26121929)
+  full_version: 16.118.26121929
+  last_updated: December 19, 2026
   min_os: '15.0'
-  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Outlook_16.118.26121439_Updater.pkg
-  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Outlook_16.118.26121439_Updater.pkg
-  sha1: 3da6e2ad248a4d0afbffbf05296a56988f7e7eb0
-  sha256: 331909afb39f285afaebf9059cae8408d314bcef92d2c2c3ae55f92ce882400c
+  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Outlook_16.118.26121929_Updater.pkg
+  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_Outlook_16.118.26121929_Updater.pkg
+  sha1: 9da0abb50ed493a709e174e6534449b718bd58f8
+  sha256: 90590b1c80a75c9cfc23eef3ff205748a5dee9556f44807a6d55b243fbc25d0b
 - name: OneNote
   application_id: ONMC2019
   application_name: Microsoft OneNote.app
   CFBundleVersion: com.microsoft.onenote.mac
-  short_version: 16.118.0 (26121439)
-  full_version: 16.118.26121439
-  last_updated: December 14, 2026
+  short_version: 16.118.1 (26121929)
+  full_version: 16.118.26121929
+  last_updated: December 19, 2026
   min_os: '15.0'
-  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_OneNote_16.118.26121439_Updater.pkg
-  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_OneNote_16.118.26121439_Updater.pkg
-  sha1: aa3c408cd9b0879d55f12a4c4b3996d5fd0e3707
-  sha256: 4915d176b5e0a2fcfc1163b509f09f05916ab899ce3105c4ba783bb3fa5c8087
+  update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_OneNote_16.118.26121929_Updater.pkg
+  latest_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/1ac37578-5a24-40fb-892e-b89d85b6dfaa/MacAutoupdate/Microsoft_OneNote_16.118.26121929_Updater.pkg
+  sha1: b70f4c898fd0ca089cf8cef192f7588e9c3cd5bf
+  sha256: bf8dc0533b4428df995bc133bc6f04af77d01737094dadd31e75f4d39bbc5ea7
 - name: Skype
   application_id: MSFB16
   application_name: Skype for Business.app

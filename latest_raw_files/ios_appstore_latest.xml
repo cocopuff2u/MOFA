@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>December 20, 2026 03:25 PM EST</last_updated>
+	<last_updated>December 20, 2026 07:07 PM EST</last_updated>
 	<package>
 		<name>iOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -406,12 +406,11 @@ Bug fixes and performance improvements</releaseNotes>
 		<name>iOS Microsoft Power BI</name>
 		<application_name>Microsoft Power BI</application_name>
 		<bundleId>com.microsoft.powerbimobile</bundleId>
-		<currentVersionReleaseDate>December 10, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/9d/61/ff9d6178-6bb0-1315-3128-8aed5d2ea0bf/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg</icon_image>
+		<currentVersionReleaseDate>December 20, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/cd/4f/18cd4ffe-a816-5efd-9214-7860c730ea41/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg</icon_image>
 		<minimumOsVersion>26.0</minimumOsVersion>
-		<releaseNotes>- Fabric apps are now available in the Power BI mobile app. Review data, track insights, and take action from your phone or tablet.
-- Same features, with a cleaner, more modern design. Your data takes center stage, so you can easily find what you need on the go.</releaseNotes>
-		<version>38.9</version>
+		<releaseNotes>- Improved stability and fixed various bugs.​</releaseNotes>
+		<version>39.0</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-power-bi/id929738808?uo=4</app_store_url>
 	</package>
 	<package>

@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-  <last_updated>December 22, 2026 08:24 AM EST</last_updated>
+  <last_updated>December 22, 2026 03:10 PM EST</last_updated>
   <release_notes>
     <source>https://support.microsoft.com/en-us/office/onedrive-release-notes-845dcf18-f921-435e-bf28-4e24b95e5fc0</source>
     <production>
@@ -224,27 +224,27 @@
   </package>
   <package>
     <name>MSIT Fast Ring (Preview)</name>
-    <short_version>26.248.1220</short_version>
+    <short_version>26.249.1221</short_version>
     <application_id>ONDR18</application_id>
     <application_name>OneDrive.app</application_name>
     <CFBundleVersion>com.microsoft.onedrive</CFBundleVersion>
-    <full_update_download>https://oneclient.sfx.ms/Mac/Installers/26.248.1220.0001/universal/OneDrive.pkg</full_update_download>
+    <full_update_download>https://oneclient.sfx.ms/Mac/Installers/26.249.1221.0001/universal/OneDrive.pkg</full_update_download>
     <full_update_sha1>N/A</full_update_sha1>
-    <full_update_sha256>99637bc7d7f9a58ffe08bf5d5f8b5ebfd28f55a0e8ead14c304ddb872ef87fbb</full_update_sha256>
-    <last_updated>December 21, 2026 06:26 PM EST</last_updated>
-    <build>26.248.1220.0001</build>
+    <full_update_sha256>4c8939763614d08c0d173aac9eba522e173f883e74e386ac6df9c65b2fa9d8f6</full_update_sha256>
+    <last_updated>December 22, 2026 03:10 PM EST</last_updated>
+    <build>26.249.1221.0001</build>
     <rollout_percent>100</rollout_percent>
     <min_applicable>17.003.6389.0225</min_applicable>
     <max_applicable>26.999.9999.9999</max_applicable>
-    <intel_update_download>https://oneclient.sfx.ms/Mac/Installers/26.248.1220.0001/OneDrive.pkg</intel_update_download>
-    <intel_update_sha256>9df133ccf4260b52332627e1521d865982b6b85b0d49633df90751c615af3682</intel_update_sha256>
-    <universal_zip_download>https://oneclient.sfx.ms/Mac/Apps/26.248.1220.0001/universal/OneDrive.zip</universal_zip_download>
-    <universal_zip_sha1>f24c84a249867fd554e5cb59c1972a95fe98742f</universal_zip_sha1>
+    <intel_update_download>https://oneclient.sfx.ms/Mac/Installers/26.249.1221.0001/OneDrive.pkg</intel_update_download>
+    <intel_update_sha256>2c086a8bba72f359c851233aba1afd7f4eff80ef2a4fa2ec7c9276d13c0c1b1a</intel_update_sha256>
+    <universal_zip_download>https://oneclient.sfx.ms/Mac/Apps/26.249.1221.0001/universal/OneDrive.zip</universal_zip_download>
+    <universal_zip_sha1>f2f2894b5407d7f75f624ce0fa1d50fb3303ac38</universal_zip_sha1>
     <release_date>N/A</release_date>
     <release_ring>N/A</release_ring>
-    <first_seen>December 21, 2026</first_seen>
+    <first_seen>December 22, 2026</first_seen>
     <min_macos>N/A</min_macos>
-    <cdn_published>December 21, 2026</cdn_published>
+    <cdn_published>December 22, 2026</cdn_published>
     <fwlink>N/A</fwlink>
     <updater>OneDrive.app in-app updater</updater>
     <source>https://g.live.com/0USSDMC_W5T/StandaloneMsitFastManifest</source>

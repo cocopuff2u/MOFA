@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-    <last_updated>December 22, 2026 08:25 AM EST</last_updated>
+    <last_updated>December 22, 2026 03:10 PM EST</last_updated>
     <package>
         <name>Word</name>
         <application_id>MSWD2019</application_id>
@@ -90,14 +90,14 @@
         <application_id>TEAMS21</application_id>
         <application_name>Microsoft Teams.app</application_name>
         <CFBundleVersion>com.microsoft.teams2</CFBundleVersion>
-        <short_version>26345.201.5498.5871</short_version>
-        <full_version>26345.201.5498.5871</full_version>
-        <last_updated>December 14, 2026</last_updated>
+        <short_version>26351.2201.5534.3711</short_version>
+        <full_version>26351.2201.5534.3711</full_version>
+        <last_updated>December 18, 2026</last_updated>
         <min_os>14.0</min_os>
-        <update_download>https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26345.201.5498.5871/MicrosoftTeams_arm64_26289.204.5281.6363_to_26345.201.5498.5871_BinaryDelta.pkg</update_download>
-        <latest_download>https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26345.201.5498.5871/MicrosoftTeams_arm64_26289.204.5281.6363_to_26345.201.5498.5871_BinaryDelta.pkg</latest_download>
-        <sha1>1a760ce2e90d8b13dbdbdbf84bc1f4d1014fdb75</sha1>
-        <sha256>52a2abc310afaaf89b21c8fc88f8ba729856f2ac490df5173bf0f402a34d1f22</sha256>
+        <update_download>https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26351.2201.5534.3711/MicrosoftTeams_arm64_26289.204.5281.6363_to_26351.2201.5534.3711_BinaryDelta.pkg</update_download>
+        <latest_download>https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26351.2201.5534.3711/MicrosoftTeams_arm64_26289.204.5281.6363_to_26351.2201.5534.3711_BinaryDelta.pkg</latest_download>
+        <sha1>5164e9cda231ca29e0e4a8ab29f545d1a1a0ef5a</sha1>
+        <sha256>a56b4a698cb44c9c058e24d60e3cd7a270b4f622e4d207b8166cffcf534da9db</sha256>
     </package>
     <package>
         <name>Intune</name>

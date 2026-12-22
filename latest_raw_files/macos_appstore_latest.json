@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 22, 2026 08:24 AM EST",
+    "last_updated": "December 22, 2026 03:09 PM EST",
     "packages": [
         {
             "name": "MacOS Microsoft Word",
@@ -38,11 +38,11 @@
             "name": "MacOS Microsoft Outlook",
             "application_name": "Microsoft Outlook",
             "bundleId": "com.microsoft.Outlook",
-            "currentVersionReleaseDate": "December 02, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/e7/f9/58e7f901-1547-8843-2e99-6e622bd29dd9/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png",
+            "currentVersionReleaseDate": "December 21, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/79/cd/7779cdc4-607b-6eca-84d6-ddce95226920/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png",
             "minimumOsVersion": "15.0",
-            "releaseNotes": "Feature Updates:\n\u2022 General: OLM Import is now supported for Mail and Contacts\n\u2022 Mail: Filter your message list by event related messages\n\u2022 Mail: OFT templates for draft creation are now supported\n\u2022 Calendar: See and update your work location and working hours from list view and agenda view\n\u2022 Calendar: Print event descriptions in plain text when printing in list view",
-            "version": "16.115.3",
+            "releaseNotes": "Resolved Issues\n\u2022 Mail: Fixed an issue where filtered message lists did not follow the selected sort order.\n\u2022 Calendar: Fixed an issue where the British Columbia time zone showed an incorrect UTC offset.\n\u2022 Security: Fixed issues where data loss prevention policy dialogs displayed label identifiers instead of display names or omitted some recipient and attachment names.\n \nFeature Updates\n\u2022 Mail: Outlook allows users to select a font style for their default compose font.\n\u2022 Mail: Outlook provides advanced message formatting options in Settings.\n\u2022 Calendar: Outlook displays a warning when users switch online meeting providers.\n\u2022 Calendar: Meeting Recap has a refreshed design, and upcoming recurring meetings now show the recap from the last meeting in the series.\n\u2022 Calendar: Print event descriptions in plain text when printing in list view",
+            "version": "16.118",
             "app_store_url": "https://apps.apple.com/us/app/microsoft-outlook/id985367838?mt=12&uo=4"
         },
         {
@@ -82,11 +82,11 @@
             "name": "MacOS Microsoft Windows App",
             "application_name": "Windows App",
             "bundleId": "com.microsoft.rdc.macos",
-            "currentVersionReleaseDate": "November 11, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/51/6b/31516b5c-e34f-9fdd-aa4a-a7597a2e66b3/AppIcon-0-0-85-220-0-0-6-0-2x.png/512x512bb.png",
+            "currentVersionReleaseDate": "December 22, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/82/a2/dc82a2aa-d1ed-df67-789e-263200114084/AppIcon-0-0-85-220-0-0-6-0-2x.png/512x512bb.png",
             "minimumOsVersion": "15.0",
-            "releaseNotes": "In this release we made the following updates:\n \n\u2022 Added support for launching Cloud PC and Azure Virtual Desktop resources from the Windows App web portal.\n\u2022 Resolved an issue that caused the \"Refresh All Resources\" shortcut (Command + R) to sometimes fail after switching tabs.\n\u2022 Added mitigations to prevent stuck Windows keys in the remote session.\n\u2022 Resolved an issue where workspace refresh would get stuck when authentication or token acquisition fails.\n\u2022 Fixed multi-monitor layout and scaling when Retina support is enabled (including mixed-resolution displays).\n\u2022 Resolved issues with selection highlighting and keyboard focus in the account switcher.\n\u2022 Improved WebAuthn redirection by resolving passkey registration issues with external security keys.\n\u2022 Improved reconnection reliability and connection monitoring to help prevent premature session disconnections during network interruptions.\n \nIn addition, we've also made updates to strengthen security, performance and reliability, and to lay the groundwork for upcoming features.\n \nThis update requires macOS 15 and later. macOS 14 is no longer supported.\n \nIf you encounter any errors, you can contact us via Help > Submit Feedback.",
-            "version": "11.4.5",
+            "releaseNotes": "In this release we made the following updates:\n\n\u2022 Resolved an issue that caused RemoteApp windows to shrink when moved with Retina support enabled.\n\u2022 Corrected time zone redirection for Canadian regions to ensure remote sessions display the correct time zone name.\n\u2022 Updated the media components used for Teams optimization.\n\nIn addition, we've also made updates to strengthen security and reliability, including improved protection of sign-in information during workspace refresh and cloud connections.\n\nIf you encounter any errors, you can contact us via Help > Submit Feedback.",
+            "version": "11.4.6",
             "app_store_url": "https://apps.apple.com/us/app/windows-app/id1295203466?mt=12&uo=4"
         },
         {

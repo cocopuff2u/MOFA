@@ -1,11 +1,11 @@
 <?xml version="1.0" ?>
 <latest>
-  <last_updated>December 21, 2026 06:26 PM EST</last_updated>
+  <last_updated>December 22, 2026 12:23 AM EST</last_updated>
   <release_notes>
     <source>https://support.microsoft.com/en-us/office/onedrive-release-notes-845dcf18-f921-435e-bf28-4e24b95e5fc0</source>
     <production>
-      <released>26.218.1108.0006</released>
-      <rolling_out>26.228.1122.0003 ( universal )</rolling_out>
+      <released>26.228.1122.0003</released>
+      <rolling_out>[blank]</rolling_out>
     </production>
     <deferred>
       <released>26.189.0928.0011</released>
@@ -40,7 +40,7 @@
     <source>https://g.live.com/0USSDMC_W5T/MacODSUProduction</source>
     <sha256_source>microsoft_manifest</sha256_source>
     <sha256_verified>N/A</sha256_verified>
-    <note>From MacODSUProduction; release notes did not match any manifest, so this is the standalone updater's build</note>
+    <note>From MacODSUProduction; matches the release notes' Production version</note>
   </package>
   <package>
     <name>Production Ring (Official Download Link)</name>

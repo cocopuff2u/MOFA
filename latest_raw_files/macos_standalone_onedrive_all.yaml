@@ -1,10 +1,10 @@
 latest:
-  last_updated: December 21, 2026 06:26 PM EST
+  last_updated: December 22, 2026 12:23 AM EST
   release_notes:
     source: https://support.microsoft.com/en-us/office/onedrive-release-notes-845dcf18-f921-435e-bf28-4e24b95e5fc0
     production:
-      released: 26.218.1108.0006
-      rolling_out: 26.228.1122.0003 ( universal )
+      released: 26.228.1122.0003
+      rolling_out: '[blank]'
     deferred:
       released: 26.189.0928.0011
       rolling_out: '26.204.1019.0009 ( universal ) Target Date: Jan 18, 2027 (candidate,
@@ -37,8 +37,7 @@ latest:
     source: https://g.live.com/0USSDMC_W5T/MacODSUProduction
     sha256_source: microsoft_manifest
     sha256_verified: N/A
-    note: From MacODSUProduction; release notes did not match any manifest, so this
-      is the standalone updater's build
+    note: From MacODSUProduction; matches the release notes' Production version
   - name: Production Ring (Official Download Link)
     short_version: 26.213.1101
     application_id: ONDR18

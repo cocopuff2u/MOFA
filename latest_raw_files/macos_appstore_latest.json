@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 21, 2026 06:25 PM EST",
+    "last_updated": "December 22, 2026 12:23 AM EST",
     "packages": [
         {
             "name": "MacOS Microsoft Word",
@@ -38,11 +38,11 @@
             "name": "MacOS Microsoft Outlook",
             "application_name": "Microsoft Outlook",
             "bundleId": "com.microsoft.Outlook",
-            "currentVersionReleaseDate": "December 02, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/e7/f9/58e7f901-1547-8843-2e99-6e622bd29dd9/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png",
+            "currentVersionReleaseDate": "December 21, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/79/cd/7779cdc4-607b-6eca-84d6-ddce95226920/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png",
             "minimumOsVersion": "15.0",
-            "releaseNotes": "Feature Updates:\n\u2022 General: OLM Import is now supported for Mail and Contacts\n\u2022 Mail: Filter your message list by event related messages\n\u2022 Mail: OFT templates for draft creation are now supported\n\u2022 Calendar: See and update your work location and working hours from list view and agenda view\n\u2022 Calendar: Print event descriptions in plain text when printing in list view",
-            "version": "16.115.3",
+            "releaseNotes": "Resolved Issues\n\u2022 Mail: Fixed an issue where filtered message lists did not follow the selected sort order.\n\u2022 Calendar: Fixed an issue where the British Columbia time zone showed an incorrect UTC offset.\n\u2022 Security: Fixed issues where data loss prevention policy dialogs displayed label identifiers instead of display names or omitted some recipient and attachment names.\n \nFeature Updates\n\u2022 Mail: Outlook allows users to select a font style for their default compose font.\n\u2022 Mail: Outlook provides advanced message formatting options in Settings.\n\u2022 Calendar: Outlook displays a warning when users switch online meeting providers.\n\u2022 Calendar: Meeting Recap has a refreshed design, and upcoming recurring meetings now show the recap from the last meeting in the series.\n\u2022 Calendar: Print event descriptions in plain text when printing in list view",
+            "version": "16.118",
             "app_store_url": "https://apps.apple.com/us/app/microsoft-outlook/id985367838?mt=12&uo=4"
         },
         {

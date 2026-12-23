@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 23, 2026 01:52 AM EST",
+    "last_updated": "December 23, 2026 09:37 AM EST",
     "packages": [
         {
             "name": "iOS Microsoft Word",
@@ -71,11 +71,11 @@
             "name": "iOS Microsoft Windows App Mobile",
             "application_name": "Windows App Mobile",
             "bundleId": "com.microsoft.rdc.ios",
-            "currentVersionReleaseDate": "December 09, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/4c/b8/f74cb8c3-e1a4-970e-a565-fa55d3fdf3be/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+            "currentVersionReleaseDate": "December 22, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/80/92/178092fb-2e95-9565-a45e-f0040fe68cb3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
             "minimumOsVersion": "26.0",
-            "releaseNotes": "In this release we made the following updates:\n \n\u2022 Added certificate warnings to help you make informed security decisions when connecting.\n\u2022 Added a \"Forget Trusted Certificates\" action in Settings > Troubleshooting to clear saved certificate approvals.\n\u2022 Fixed an issue that could cause the app to stop responding during workspace branding updates.\n\u2022 Improved passkey registration when using WebAuthn redirection.\n\u2022 Corrected time zone redirection for Canadian regions to ensure remote sessions display the correct time zone name.\n \nIn addition, we've also made updates to strengthen security and reliability, including improved protection of sign-in information during workspace refresh and cloud connections.\n \nIf you encounter any errors, you can contact us via Settings > Submit Feedback.",
-            "version": "11.4.2",
+            "releaseNotes": "In this release we made the following updates:\n \n\u2022 Improved external keyboard reliability when connected to a remote session.\n\u2022 Fixed an issue that was causing display resolution settings not being preserved after restarting the app or resizing windows.\n\u2022 Added certificate warnings to help you make informed security decisions when discovering or downloading workspaces.\n \nIf you encounter any errors, you can contact us via Settings > Submit Feedback.",
+            "version": "11.4.3",
             "app_store_url": "https://apps.apple.com/us/app/windows-app-mobile/id714464092?uo=4"
         },
         {
@@ -170,11 +170,11 @@
             "name": "iOS Microsoft Viva Engage",
             "application_name": "Viva Engage",
             "bundleId": "wefwef",
-            "currentVersionReleaseDate": "December 22, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ec/81/adec81f7-0070-435f-597e-f836796f016e/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+            "currentVersionReleaseDate": "December 14, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/93/c0/fb93c08c-32c3-00fd-2bfb-0451610f60a2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
             "minimumOsVersion": "17.6",
             "releaseNotes": "This update includes stability enhancements and bug fixes to improve your overall experience.",
-            "version": "11.70.0",
+            "version": "11.68.0",
             "app_store_url": "https://apps.apple.com/us/app/viva-engage/id289559439?uo=4"
         },
         {
@@ -236,11 +236,11 @@
             "name": "iOS Microsoft To-Do",
             "application_name": "Microsoft To Do",
             "bundleId": "com.microsoft.to-do",
-            "currentVersionReleaseDate": "December 07, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/ad/c9/cfadc937-8c14-8c9e-e7e9-9f4f5a2a8167/To-Do-AppStore-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/512x512bb.jpg",
+            "currentVersionReleaseDate": "December 23, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/8e/7a/af8e7a75-660d-f594-fae6-79c2cc5616d5/To-Do-AppStore-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/512x512bb.jpg",
             "minimumOsVersion": "17.6",
             "releaseNotes": "We fixed some bugs to improve the app experience.",
-            "version": "2.184",
+            "version": "2.185",
             "app_store_url": "https://apps.apple.com/us/app/microsoft-to-do/id1212616790?uo=4"
         },
         {

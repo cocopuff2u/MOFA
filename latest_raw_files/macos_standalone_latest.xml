@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-    <last_updated>December 22, 2026 07:58 PM EST</last_updated>
+    <last_updated>December 23, 2026 01:52 AM EST</last_updated>
     <package>
         <name>Microsoft Office Suite</name>
         <application_id>Data sourced from Outlook (CurrentThrottle)</application_id>
@@ -215,12 +215,12 @@
         <application_name>Windows App.app</application_name>
         <CFBundleVersion>com.microsoft.rdc.macos</CFBundleVersion>
         <short_version>11.4.6</short_version>
-        <full_version>3163</full_version>
-        <last_updated>December 03, 2026</last_updated>
+        <full_version>3170</full_version>
+        <last_updated>December 22, 2026</last_updated>
         <min_os>15.0</min_os>
         <app_only_update_download>https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Windows_App_11.4.6_updater.pkg</app_only_update_download>
-        <app_update_sha1>63a32c04149a3012121c29978cd2056df845607f</app_update_sha1>
-        <app_update_sha256>991d3739379b585aae09542523ebc1f3b1f274e5645d14ddc6cf8d50e964dc6d</app_update_sha256>
+        <app_update_sha1>f97de8b534f2c658b5aa99b537bbcd2eb4a2af99</app_update_sha1>
+        <app_update_sha256>a919784b71ecf9a1396bc6939fc454ce82de14ca934a56eff72df5c539a00505</app_update_sha256>
         <full_update_download>https://go.microsoft.com/fwlink/?linkid=868963</full_update_download>
         <full_update_sha1>fa72ebd57bbc3bc5514c5059bbba3001b9b259f8</full_update_sha1>
         <full_update_sha256>bc7ed3e01cc207c095fdaac8adf328d4d92f47c43ba980a9d5850ddab44688ba</full_update_sha256>

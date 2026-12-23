@@ -1,4 +1,4 @@
-last_updated: December 22, 2026 07:58 PM EST
+last_updated: December 23, 2026 01:52 AM EST
 packages:
 - name: Microsoft Office Suite
   application_id: Data sourced from Outlook (CurrentThrottle)
@@ -187,12 +187,12 @@ packages:
   application_name: Windows App.app
   CFBundleVersion: com.microsoft.rdc.macos
   short_version: 11.4.6
-  full_version: '3163'
-  last_updated: December 03, 2026
+  full_version: '3170'
+  last_updated: December 22, 2026
   min_os: '15.0'
   app_only_update_download: https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Windows_App_11.4.6_updater.pkg
-  app_update_sha1: 63a32c04149a3012121c29978cd2056df845607f
-  app_update_sha256: 991d3739379b585aae09542523ebc1f3b1f274e5645d14ddc6cf8d50e964dc6d
+  app_update_sha1: f97de8b534f2c658b5aa99b537bbcd2eb4a2af99
+  app_update_sha256: a919784b71ecf9a1396bc6939fc454ce82de14ca934a56eff72df5c539a00505
   full_update_download: https://go.microsoft.com/fwlink/?linkid=868963
   full_update_sha1: fa72ebd57bbc3bc5514c5059bbba3001b9b259f8
   full_update_sha256: bc7ed3e01cc207c095fdaac8adf328d4d92f47c43ba980a9d5850ddab44688ba

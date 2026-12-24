@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-    <last_updated>December 23, 2026 08:09 PM EST</last_updated>
+    <last_updated>December 24, 2026 03:15 AM EST</last_updated>
     <package>
         <name>PowerShell</name>
         <application_id>N/A</application_id>
@@ -104,14 +104,14 @@
         <application_id>N/A</application_id>
         <application_name>Azure Developer CLI (azd)</application_name>
         <CFBundleVersion>N/A</CFBundleVersion>
-        <short_version>1.1.2</short_version>
-        <full_version>1.1.2</full_version>
-        <last_updated>December 17, 2026</last_updated>
+        <short_version>1.5.0</short_version>
+        <full_version>1.5.0</full_version>
+        <last_updated>December 24, 2026</last_updated>
         <min_os>N/A</min_os>
-        <update_download>https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-toolboxes_1.1.2/azure-ai-toolboxes-darwin-arm64.zip</update_download>
-        <latest_download>https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-toolboxes_1.1.2/azure-ai-toolboxes-darwin-arm64.zip</latest_download>
-        <sha1>85f44bf1bc0f302f158498bcf15469800baea826</sha1>
-        <sha256>9e999faf40175cbd1cfaa14da5b64a3bb1b22db1cfedfe28b7883046f46d9839</sha256>
+        <update_download>https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-agents_1.5.0/azure-ai-agents-darwin-arm64.zip</update_download>
+        <latest_download>https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-agents_1.5.0/azure-ai-agents-darwin-arm64.zip</latest_download>
+        <sha1>0bd6327b4c6f76d21c0ef0ef30b0e397a5e24197</sha1>
+        <sha256>148bb152070a145037f650562c67df9a82b369a1de4842c17bf256a35ced95eb</sha256>
     </package>
     <package>
         <name>AzCopy</name>

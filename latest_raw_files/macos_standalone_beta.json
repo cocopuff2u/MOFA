@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 23, 2026 03:26 PM EST",
+    "last_updated": "December 23, 2026 08:09 PM EST",
     "packages": [
         {
             "name": "Word",
@@ -104,14 +104,14 @@
             "application_id": "IMCP01",
             "application_name": "Company Portal.app",
             "CFBundleVersion": "com.microsoft.CompanyPortalMac",
-            "short_version": "5.2611.30",
-            "full_version": "53.2612036.000",
-            "last_updated": "December 08, 2026",
+            "short_version": "5.2611.40",
+            "full_version": "53.2612014.000",
+            "last_updated": "December 23, 2026",
             "min_os": "11.0",
-            "update_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/CompanyPortal_5.2611.30-Upgrade.pkg",
-            "latest_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/CompanyPortal_5.2611.30-Upgrade.pkg",
-            "sha1": "d7fb1aaf9e773235918ae2214ad74bc5a8928fa5",
-            "sha256": "2f0d4902f19f677422be075e1f3ac07d311e4536c3b624bc86386de27d1c9222"
+            "update_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/CompanyPortal_5.2611.40-Upgrade.pkg",
+            "latest_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/CompanyPortal_5.2611.40-Upgrade.pkg",
+            "sha1": "ada199bfc6c6188440757deded6cc6346799ee87",
+            "sha256": "b18a855b51a5e16ace2abb9c94fcfd17c31c1f2838cceb18716abbf3fff122db"
         },
         {
             "name": "Edge",

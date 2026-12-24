@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>December 23, 2026 03:25 PM EST</last_updated>
+	<last_updated>December 23, 2026 08:08 PM EST</last_updated>
 	<package>
 		<name>MacOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -16,30 +16,30 @@
 		<name>MacOS Microsoft Excel</name>
 		<application_name>Microsoft Excel</application_name>
 		<bundleId>com.microsoft.Excel</bundleId>
-		<currentVersionReleaseDate>December 17, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/0f/f9/340ff9cd-8135-2a38-795f-ab645509e6b9/Excel_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
+		<currentVersionReleaseDate>December 23, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/ba/2a/2cba2ae8-fb43-d7e5-e0f7-e1d9edfb57e1/Excel_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
 		<minimumOsVersion>15.0</minimumOsVersion>
 		<releaseNotes>• General quality and performance enhancements.</releaseNotes>
-		<version>16.118</version>
+		<version>16.118.1</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-excel/id462058435?mt=12&amp;uo=4</app_store_url>
 	</package>
 	<package>
 		<name>MacOS Microsoft PowerPoint</name>
 		<application_name>Microsoft PowerPoint</application_name>
 		<bundleId>com.microsoft.Powerpoint</bundleId>
-		<currentVersionReleaseDate>December 17, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/97/0d/59970d79-a40f-fce2-e9aa-9abf3dc4b251/Powerpoint_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
+		<currentVersionReleaseDate>December 23, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/c9/e3/f0c9e301-ec2c-2320-eb12-18b549e383a8/Powerpoint_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
 		<minimumOsVersion>15.0</minimumOsVersion>
 		<releaseNotes>• General quality and performance enhancements.</releaseNotes>
-		<version>16.118</version>
+		<version>16.118.1</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-powerpoint/id462062816?mt=12&amp;uo=4</app_store_url>
 	</package>
 	<package>
 		<name>MacOS Microsoft Outlook</name>
 		<application_name>Microsoft Outlook</application_name>
 		<bundleId>com.microsoft.Outlook</bundleId>
-		<currentVersionReleaseDate>December 21, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/79/cd/7779cdc4-607b-6eca-84d6-ddce95226920/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
+		<currentVersionReleaseDate>December 23, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/27/ad/2927ad7e-464e-6e1a-38e0-ca9b4f459f9a/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
 		<minimumOsVersion>15.0</minimumOsVersion>
 		<releaseNotes>Resolved Issues
 • Mail: Fixed an issue where filtered message lists did not follow the selected sort order.
@@ -52,15 +52,15 @@ Feature Updates
 • Calendar: Outlook displays a warning when users switch online meeting providers.
 • Calendar: Meeting Recap has a refreshed design, and upcoming recurring meetings now show the recap from the last meeting in the series.
 • Calendar: Print event descriptions in plain text when printing in list view</releaseNotes>
-		<version>16.118</version>
+		<version>16.118.1</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-outlook/id985367838?mt=12&amp;uo=4</app_store_url>
 	</package>
 	<package>
 		<name>MacOS Microsoft OneNote</name>
 		<application_name>Microsoft OneNote</application_name>
 		<bundleId>com.microsoft.onenote.mac</bundleId>
-		<currentVersionReleaseDate>December 17, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/db/c5/dadbc53a-95aa-06de-5014-bf918574550f/OneNote_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
+		<currentVersionReleaseDate>December 23, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/8c/0c/a38c0c54-4b63-97e7-9ddd-ea5d7839c98e/OneNote_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png</icon_image>
 		<minimumOsVersion>15.0</minimumOsVersion>
 		<releaseNotes>This month’s update is bug fixes only.
 
@@ -68,7 +68,7 @@ Thanks for using OneNote! We listened to your feedback and updated the applicati
  
 Having trouble? Send feedback in the app by clicking on the smiley face in the top-right of the app.
 Have an idea? Add to our feature suggestion box at https://aka.ms/onenotefeedback</releaseNotes>
-		<version>16.118</version>
+		<version>16.118.1</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-onenote/id784801555?mt=12&amp;uo=4</app_store_url>
 	</package>
 	<package>
@@ -127,14 +127,29 @@ If you encounter any errors, you can contact us via Help &gt; Submit Feedback.</
 		<name>MacOS Microsoft CoPilot</name>
 		<application_name>Copilot: Track &amp; Budget Money</application_name>
 		<bundleId>com.copilot.production</bundleId>
-		<currentVersionReleaseDate>December 10, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/f5/e7/89f5e73a-f95f-2e88-66ce-9070e35eaa8f/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg</icon_image>
+		<currentVersionReleaseDate>December 23, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/1f/6b/e61f6bc3-7dba-f6cd-2cec-f3ffc00843f7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg</icon_image>
 		<minimumOsVersion>17.0</minimumOsVersion>
 		<releaseNotes>In this release:
 
+New
+• Your 2026 Rewind arrives on December 28. A new Year in Review that plays back your year in money from your own data, with highlights you can share. Find it in your To Review cards or at the top of Transactions.
+• Hide amounts. Turn on 'Hide amounts' in Settings to cover the amounts across the app, handy when someone else can see your screen or you want to show off your personal set-up without revealing your personal amounts. Tap the eye next to the Settings gear to show them again, or long-press the gear to switch.
+• See what's new in Copilot. A new 'What's new' row in Settings opens our latest product updates.
+
+Improved
+• A refined dark mode, with calmer colors throughout the app
+• More precise Transactions search, without accidental matches across two words
+• In Investments, holdings you've sold completely now read 'Sold' and are listed last
+
 Fixed
+• In a category, the amount spent and the chart stay in view while you scroll through past months
+• Tags you add or remove on older transactions show up right away
+• In Categories, editing your monthly total keeps each category's share of the budget
+• Household members now see portfolio performance in Investments
+• On iPad, new transactions no longer default to an account you've hidden or closed
 • Other bug fixes and performance improvements</releaseNotes>
-		<version>9.0.2</version>
+		<version>9.1.0</version>
 		<app_store_url>https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651?uo=4</app_store_url>
 	</package>
 	<package>

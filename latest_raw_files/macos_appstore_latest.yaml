@@ -1,13 +1,13 @@
-last_updated: December 23, 2026 08:08 PM EST
+last_updated: December 24, 2026 03:14 AM EST
 packages:
   - name: MacOS Microsoft Word
     application_name: Microsoft Word
     bundleId: com.microsoft.Word
-    currentVersionReleaseDate: December 17, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/ab/7a/5aab7a3c-27db-3a86-de7e-e0c81f2e4a93/Word_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png
+    currentVersionReleaseDate: December 23, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/72/32/dc7232a9-d0c2-d7c1-f690-fc07ba07220e/Word_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png
     minimumOsVersion: '15.0'
     releaseNotes: "\u2022 General quality and performance enhancements."
-    version: '16.118'
+    version: 16.118.1
     app_store_url: https://apps.apple.com/us/app/microsoft-word/id462054704?mt=12&uo=4
   - name: MacOS Microsoft Excel
     application_name: Microsoft Excel
@@ -30,8 +30,8 @@ packages:
   - name: MacOS Microsoft Outlook
     application_name: Microsoft Outlook
     bundleId: com.microsoft.Outlook
-    currentVersionReleaseDate: December 23, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/27/ad/2927ad7e-464e-6e1a-38e0-ca9b4f459f9a/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png
+    currentVersionReleaseDate: December 21, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/79/cd/7779cdc4-607b-6eca-84d6-ddce95226920/Outlook_macOS-0-0-85-220-0-0-0-6-0-2x.png/512x512bb.png
     minimumOsVersion: '15.0'
     releaseNotes: "Resolved Issues\n\u2022 Mail: Fixed an issue where filtered message\
       \ lists did not follow the selected sort order.\n\u2022 Calendar: Fixed an issue\
@@ -45,7 +45,7 @@ packages:
       \ Meeting Recap has a refreshed design, and upcoming recurring meetings now\
       \ show the recap from the last meeting in the series.\n\u2022 Calendar: Print\
       \ event descriptions in plain text when printing in list view"
-    version: 16.118.1
+    version: '16.118'
     app_store_url: https://apps.apple.com/us/app/microsoft-outlook/id985367838?mt=12&uo=4
   - name: MacOS Microsoft OneNote
     application_name: Microsoft OneNote
@@ -72,16 +72,15 @@ packages:
     version: 26.213.1101
     app_store_url: https://apps.apple.com/us/app/onedrive/id823766827?mt=12&uo=4
   - name: MacOS RMS Sharing
-    application_name: 'PocketServer: Folder Sharing'
-    bundleId: com.baonguyen.PocketServer
-    currentVersionReleaseDate: October 05, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/07/b9/ac07b961-4e94-30d8-f09d-06286f2598e4/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
-    minimumOsVersion: '15.6'
-    releaseNotes: 'HTTPS support: Encrypt File Sharing and Folder Sharing connections
-      with an optional HTTPS toggle in each server''s settings. Browsers will show
-      a warning the first time, which is expected for local servers.'
-    version: 2.0.0
-    app_store_url: https://apps.apple.com/us/app/pocketserver-folder-sharing/id6743850070?uo=4
+    application_name: Xiaomi Interconnectivity
+    bundleId: com.xiaomi.hyperConnect
+    currentVersionReleaseDate: December 09, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/c0/34/ecc034c3-8a22-1f78-e278-27ce3e0cba3b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+    minimumOsVersion: '14.0'
+    releaseNotes: We've improved the user experience and  fixed some known issues
+      in this version.
+    version: 3.3.1
+    app_store_url: https://apps.apple.com/us/app/xiaomi-interconnectivity/id6673908449?uo=4
   - name: MacOS Microsoft Windows App
     application_name: Windows App
     bundleId: com.microsoft.rdc.macos
@@ -101,11 +100,11 @@ packages:
   - name: MacOS Microsoft To-Do
     application_name: Microsoft To Do
     bundleId: com.microsoft.to-do-mac
-    currentVersionReleaseDate: November 21, 2026
-    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/0e/df/7d0edfca-b317-1362-c739-898f5b8a10d0/AppIcon-Release-0-85-220-0-5-0-0-2x-sRGB-0-0.png/512x512bb.png
+    currentVersionReleaseDate: December 24, 2026
+    icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/de/29/22de29af-8bbb-ba70-5033-c62ef9abc675/AppIcon-Release-0-85-220-0-5-0-0-2x-sRGB-0-0.png/512x512bb.png
     minimumOsVersion: '13.0'
     releaseNotes: We fixed some bugs to improve the app experience.
-    version: '2.183'
+    version: '2.185'
     app_store_url: https://apps.apple.com/us/app/microsoft-to-do/id1274495053?mt=12&uo=4
   - name: MacOS Microsoft CoPilot
     application_name: 'Copilot: Track & Budget Money'

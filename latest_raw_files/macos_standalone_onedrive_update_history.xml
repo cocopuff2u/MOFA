@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <Releases>
-    <last_scan_date>December 24, 2026 04:48 PM EST</last_scan_date>
+    <last_scan_date>December 24, 2026 09:07 PM EST</last_scan_date>
     <total_builds>171</total_builds>
     <release>
         <build>26.251.1223.0001</build>
@@ -75,7 +75,7 @@
         <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.247.1217.0001/OneDrive.pkg</intel_download>
         <intel_sha256>2093f125027cf9d5433ed9e76f5c1208cada7d9059592ad98daad4e1475fac88</intel_sha256>
         <download_available>true</download_available>
-        <sources>manifest:StandaloneMsitFastManifest</sources>
+        <sources>manifest:StandaloneMsitFastManifest, manifest:MacODSUMsitFast</sources>
     </release>
     <release>
         <build>26.245.1215.0001</build>

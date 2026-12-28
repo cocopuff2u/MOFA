@@ -1,7 +1,22 @@
 <?xml version="1.0" ?>
 <Releases>
-    <last_scan_date>December 28, 2026 04:17 AM EST</last_scan_date>
-    <total_builds>172</total_builds>
+    <last_scan_date>December 28, 2026 03:36 PM EST</last_scan_date>
+    <total_builds>173</total_builds>
+    <release>
+        <build>26.253.1227.0001</build>
+        <version>26.253.1227</version>
+        <release_date>N/A</release_date>
+        <deferred_release_date>N/A</deferred_release_date>
+        <cdn_published>December 28, 2026</cdn_published>
+        <first_seen>December 28, 2026</first_seen>
+        <rings>MSIT Fast</rings>
+        <universal_download>https://oneclient.sfx.ms/Mac/Installers/26.253.1227.0001/universal/OneDrive.pkg</universal_download>
+        <universal_sha256>bf1b5a38f3f2340e6df8924e5a4cb6460ec0484fb8765b555e4f47edb64bc046</universal_sha256>
+        <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.253.1227.0001/OneDrive.pkg</intel_download>
+        <intel_sha256>1b80297259feb1010704880ba9a12215eaa8a91e2be6ea9adcd389e05bd8bfb9</intel_sha256>
+        <download_available>true</download_available>
+        <sources>manifest:StandaloneMsitFastManifest</sources>
+    </release>
     <release>
         <build>26.252.1224.0001</build>
         <version>26.252.1224</version>
@@ -69,13 +84,13 @@
         <deferred_release_date>N/A</deferred_release_date>
         <cdn_published>December 21, 2026</cdn_published>
         <first_seen>December 21, 2026</first_seen>
-        <rings>MSIT Fast</rings>
+        <rings>MSIT Fast, MSIT Slow</rings>
         <universal_download>https://oneclient.sfx.ms/Mac/Installers/26.248.1220.0001/universal/OneDrive.pkg</universal_download>
         <universal_sha256>99637bc7d7f9a58ffe08bf5d5f8b5ebfd28f55a0e8ead14c304ddb872ef87fbb</universal_sha256>
         <intel_download>https://oneclient.sfx.ms/Mac/Installers/26.248.1220.0001/OneDrive.pkg</intel_download>
         <intel_sha256>9df133ccf4260b52332627e1521d865982b6b85b0d49633df90751c615af3682</intel_sha256>
         <download_available>true</download_available>
-        <sources>manifest:StandaloneMsitFastManifest</sources>
+        <sources>manifest:StandaloneMsitFastManifest, manifest:StandaloneMsitSlowManifest, manifest:MacODSUMsitFast</sources>
     </release>
     <release>
         <build>26.247.1217.0001</build>

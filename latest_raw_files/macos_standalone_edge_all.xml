@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <EdgeInsiderVersions>
-  <last_updated>December 29, 2026 06:59 AM EST</last_updated>
+  <last_updated>December 29, 2026 02:35 PM EST</last_updated>
   <Version>
     <Name>current</Name>
     <Version>159.0.4402.72</Version>
@@ -14,14 +14,14 @@
   </Version>
   <Version>
     <Name>canary</Name>
-    <Version>162.0.4493.0</Version>
+    <Version>162.0.4494.0</Version>
     <Application_ID>EDGE01</Application_ID>
     <Application_Name>Microsoft Edge.app</Application_Name>
     <CFBundleVersion>com.microsoft.edgemac</CFBundleVersion>
-    <Full_Update_Download>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ea5fa72b-f509-4720-a335-3c0c584a8102/MicrosoftEdgeCanary-162.0.4493.0.pkg</Full_Update_Download>
-    <Full_Update_Sha1>656d24de9d155e1b9b9a60113b6ad3d36856733f</Full_Update_Sha1>
-    <Full_Update_Sha256>822491b563956c082079877baa368976299b9a222e0604ab3649acb1e395d96f</Full_Update_Sha256>
-    <Last_Update>December 28, 2026 05:21 PM EST</Last_Update>
+    <Full_Update_Download>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d08c4b50-eed2-4d5e-8466-c0591eceeba3/MicrosoftEdgeCanary-162.0.4494.0.pkg</Full_Update_Download>
+    <Full_Update_Sha1>b2485ecb3b5a1724a5e668f40bf3cb9beec4702b</Full_Update_Sha1>
+    <Full_Update_Sha256>ca241cb12822e2db11dcdfbcac3dd2d76e44daedeb99b5c07bbacae3f3c075a8</Full_Update_Sha256>
+    <Last_Update>December 29, 2026 07:43 AM EST</Last_Update>
   </Version>
   <Version>
     <Name>dev</Name>

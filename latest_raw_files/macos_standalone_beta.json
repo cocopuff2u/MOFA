@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 30, 2026 03:57 AM EST",
+    "last_updated": "December 30, 2026 11:47 AM EST",
     "packages": [
         {
             "name": "Word",
@@ -90,14 +90,14 @@
             "application_id": "TEAMS21",
             "application_name": "Microsoft Teams.app",
             "CFBundleVersion": "com.microsoft.teams2",
-            "short_version": "26362.202.5564.5410",
-            "full_version": "26362.202.5564.5410",
-            "last_updated": "December 29, 2026",
+            "short_version": "26362.203.5567.4402",
+            "full_version": "26362.203.5567.4402",
+            "last_updated": "December 30, 2026",
             "min_os": "14.0",
-            "update_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26362.202.5564.5410/MicrosoftTeams_arm64_26289.204.5281.6363_to_26362.202.5564.5410_BinaryDelta.pkg",
-            "latest_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26362.202.5564.5410/MicrosoftTeams_arm64_26289.204.5281.6363_to_26362.202.5564.5410_BinaryDelta.pkg",
-            "sha1": "75ee902d82ae09f2516c738a55f72782425d22a3",
-            "sha256": "b961836d1764081101d405fdc50e280cbffade9e59d1edf8d13adeb801b230c3"
+            "update_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26362.203.5567.4402/MicrosoftTeams_arm64_26289.204.5281.6363_to_26362.203.5567.4402_BinaryDelta.pkg",
+            "latest_download": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26362.203.5567.4402/MicrosoftTeams_arm64_26289.204.5281.6363_to_26362.203.5567.4402_BinaryDelta.pkg",
+            "sha1": "214274567af0abb315bfde7892295bfa83870431",
+            "sha256": "34a50c1e8f378c1a307d369fc14b93e48d6e020cd88e5a6a080cfdd9cb8221f5"
         },
         {
             "name": "Intune",

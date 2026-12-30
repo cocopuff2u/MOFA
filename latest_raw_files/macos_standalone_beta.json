@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 30, 2026 11:47 AM EST",
+    "last_updated": "December 30, 2026 05:40 PM EST",
     "packages": [
         {
             "name": "Word",
@@ -105,13 +105,13 @@
             "application_name": "Company Portal.app",
             "CFBundleVersion": "com.microsoft.CompanyPortalMac",
             "short_version": "5.2611.40",
-            "full_version": "53.2612014.000",
-            "last_updated": "December 23, 2026",
+            "full_version": "53.2612016.000",
+            "last_updated": "December 30, 2026",
             "min_os": "11.0",
             "update_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/CompanyPortal_5.2611.40-Upgrade.pkg",
             "latest_download": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/4B2D7701-0A4F-49C8-B4CB-0C2D4043F51F/MacAutoupdate/CompanyPortal_5.2611.40-Upgrade.pkg",
-            "sha1": "ada199bfc6c6188440757deded6cc6346799ee87",
-            "sha256": "b18a855b51a5e16ace2abb9c94fcfd17c31c1f2838cceb18716abbf3fff122db"
+            "sha1": "78e735d392a81115b23976b8f0bb1763a5b4d47c",
+            "sha256": "367636c965b46a5b374a66c86e54710b7d0a4c00c5ef95e753475a1867564a1d"
         },
         {
             "name": "Edge",

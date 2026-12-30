@@ -1,8 +1,23 @@
 {
   "Releases": {
-    "last_scan_date": "December 30, 2026 11:47 AM EST",
-    "total_builds": "173",
+    "last_scan_date": "December 30, 2026 05:39 PM EST",
+    "total_builds": "174",
     "release": [
+      {
+        "build": "26.255.1229.0001",
+        "version": "26.255.1229",
+        "release_date": "N/A",
+        "deferred_release_date": "N/A",
+        "cdn_published": "December 30, 2026",
+        "first_seen": "December 30, 2026",
+        "rings": "MSIT Fast",
+        "universal_download": "https://oneclient.sfx.ms/Mac/Installers/26.255.1229.0001/universal/OneDrive.pkg",
+        "universal_sha256": "bdd7c259c2f05425a9d998db86bae92b63006a35f40d48495c25dd17bb5944aa",
+        "intel_download": "https://oneclient.sfx.ms/Mac/Installers/26.255.1229.0001/OneDrive.pkg",
+        "intel_sha256": "f62a428959de95351434cb630125165af2b200f41cf8cd32aa39783d33265197",
+        "download_available": "true",
+        "sources": "manifest:StandaloneMsitFastManifest"
+      },
       {
         "build": "26.253.1227.0001",
         "version": "26.253.1227",

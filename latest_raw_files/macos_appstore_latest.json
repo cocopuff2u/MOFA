@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 31, 2026 10:10 AM EST",
+    "last_updated": "December 31, 2026 02:27 PM EST",
     "packages": [
         {
             "name": "MacOS Microsoft Word",
@@ -165,6 +165,17 @@
             "releaseNotes": "NA",
             "version": "1.2",
             "app_store_url": "https://apps.apple.com/us/app/microsoft-accessory-updater/id1599783787?mt=12&uo=4"
+        },
+        {
+            "name": "MacOS Microsoft Cloud Switcher",
+            "application_name": "Microsoft Cloud Switcher",
+            "bundleId": "com.microsoft.cloudswitcher",
+            "currentVersionReleaseDate": "November 24, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/97/ff/e297ff41-35a9-68d8-c76a-70601fadde1e/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+            "minimumOsVersion": "18.0",
+            "releaseNotes": "Performance & .net 10 patches",
+            "version": "1.7",
+            "app_store_url": "https://apps.apple.com/us/app/microsoft-cloud-switcher/id6752790990?uo=4"
         }
     ]
 }

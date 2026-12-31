@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>December 31, 2026 10:10 AM EST</last_updated>
+	<last_updated>December 31, 2026 02:27 PM EST</last_updated>
 	<package>
 		<name>MacOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -208,5 +208,16 @@ Client stability and reliability improvements</releaseNotes>
 		<releaseNotes>NA</releaseNotes>
 		<version>1.2</version>
 		<app_store_url>https://apps.apple.com/us/app/microsoft-accessory-updater/id1599783787?mt=12&amp;uo=4</app_store_url>
+	</package>
+	<package>
+		<name>MacOS Microsoft Cloud Switcher</name>
+		<application_name>Microsoft Cloud Switcher</application_name>
+		<bundleId>com.microsoft.cloudswitcher</bundleId>
+		<currentVersionReleaseDate>November 24, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/97/ff/e297ff41-35a9-68d8-c76a-70601fadde1e/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>18.0</minimumOsVersion>
+		<releaseNotes>Performance &amp; .net 10 patches</releaseNotes>
+		<version>1.7</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-cloud-switcher/id6752790990?uo=4</app_store_url>
 	</package>
 </latest>

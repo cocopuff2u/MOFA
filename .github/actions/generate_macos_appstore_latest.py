@@ -105,6 +105,10 @@ apps = {
     "MacOS Microsoft Accessory Updater": {
         "url": "https://itunes.apple.com/search?term=microsoft-accessory-updater&country=us&entity=macSoftware",
         "keys": common_keys
+    },
+    "MacOS Microsoft Cloud Switcher": {
+        "url": "https://itunes.apple.com/search?term=microsoft-cloud-switcher&country=us&entity=macSoftware",
+        "keys": common_keys
     }
 }
 

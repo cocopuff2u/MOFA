@@ -41,7 +41,7 @@ logging.info(f"Current date and time: {last_update_date_time}")
 # Define app-specific configurations
 apps = {
     "Microsoft Office Suite": {
-        "url": "https://officecdnmac.microsoft.com/pr/A1E15C18-4D18-40B0-8577-616A9470BB10/MacAutoUpdate/0409OPIM2019.xml",
+        "url": "https://officecdnmac.microsoft.com/pr/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/0409OPIM2019.xml",
         "manual_entries": {
             "CFBundleVersion": "com.microsoft.office",
             "full_update_download": "https://go.microsoft.com/fwlink/?linkid=525133",
@@ -57,7 +57,7 @@ apps = {
         }
     },
     "Microsoft BusinessPro Suite": {
-        "url": "https://officecdnmac.microsoft.com/pr/A1E15C18-4D18-40B0-8577-616A9470BB10/MacAutoUpdate/0409OPIM2019.xml",
+        "url": "https://officecdnmac.microsoft.com/pr/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/0409OPIM2019.xml",
         "manual_entries": {
             "CFBundleVersion": "com.microsoft.office",
             "full_update_download": "https://go.microsoft.com/fwlink/?linkid=2009112",

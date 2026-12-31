@@ -1,37 +1,37 @@
 <?xml version="1.0" ?>
 <latest>
-    <last_updated>December 31, 2026 06:53 AM EST</last_updated>
+    <last_updated>December 31, 2026 09:14 AM EST</last_updated>
     <package>
         <name>Microsoft Office Suite</name>
         <application_id>Data sourced from Outlook (CurrentThrottle)</application_id>
         <application_name>Data sourced from Outlook (CurrentThrottle)</application_name>
         <CFBundleVersion>com.microsoft.office</CFBundleVersion>
-        <short_version>16.115.0 (26110837)</short_version>
-        <full_version>16.115.26110837</full_version>
-        <last_updated>November 08, 2026</last_updated>
+        <short_version>16.118.1 (26121929)</short_version>
+        <full_version>16.118.26121929</full_version>
+        <last_updated>December 19, 2026</last_updated>
         <min_os>15.0</min_os>
         <app_only_update_download>N/A</app_only_update_download>
         <app_update_sha1>N/A</app_update_sha1>
         <app_update_sha256>N/A</app_update_sha256>
         <full_update_download>https://go.microsoft.com/fwlink/?linkid=525133</full_update_download>
-        <full_update_sha1>0ea242c9cd9db7a498eebf9c9dfbc84e1db2395e</full_update_sha1>
-        <full_update_sha256>a369175b71789692d864034e746cbaa79fb3b7c05549a9904111a8302ffd54b7</full_update_sha256>
+        <full_update_sha1>4e41704a22a77e50b2e616707d1e67af89511dcb</full_update_sha1>
+        <full_update_sha256>ce51ea8748611f1f1f1578bee9d05d66f0d01c08108e74b64843ec8c76bff6b0</full_update_sha256>
     </package>
     <package>
         <name>Microsoft BusinessPro Suite</name>
         <application_id>Data sourced from Outlook (CurrentThrottle)</application_id>
         <application_name>Data sourced from Outlook (CurrentThrottle)</application_name>
         <CFBundleVersion>com.microsoft.office</CFBundleVersion>
-        <short_version>16.115.0 (26110837)</short_version>
-        <full_version>16.115.26110837</full_version>
-        <last_updated>November 08, 2026</last_updated>
+        <short_version>16.118.1 (26121929)</short_version>
+        <full_version>16.118.26121929</full_version>
+        <last_updated>December 19, 2026</last_updated>
         <min_os>15.0</min_os>
         <app_only_update_download>N/A</app_only_update_download>
         <app_update_sha1>N/A</app_update_sha1>
         <app_update_sha256>N/A</app_update_sha256>
         <full_update_download>https://go.microsoft.com/fwlink/?linkid=2009112</full_update_download>
-        <full_update_sha1>e3d055b98c233bcb29c5c2112cf4e4abb5cf82f8</full_update_sha1>
-        <full_update_sha256>1547112b2d8d59297a56fedf5616f4a92dfbe9a928b13f4aa0628532a63a95c4</full_update_sha256>
+        <full_update_sha1>d47e9b576231ab92a5954ccd25fa108d5ec458ec</full_update_sha1>
+        <full_update_sha256>c54740dbd624661c843812523db23ca2a8891cce26f0d44d5da6248342d00222</full_update_sha256>
     </package>
     <package>
         <name>Word</name>

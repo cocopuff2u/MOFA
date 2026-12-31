@@ -11,12 +11,32 @@ import re
 import yaml
 import logging
 
-# Configure logging with a cleaner and more human-readable format
+# Detect GitHub Actions for native log formatting
+IS_GITHUB_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
+
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s',
     datefmt='%B %d, %Y %I:%M %p'
 )
+
+def gh_group(title):
+    if IS_GITHUB_ACTIONS:
+        print(f"::group::{title}", flush=True)
+
+def gh_endgroup():
+    if IS_GITHUB_ACTIONS:
+        print("::endgroup::", flush=True)
+
+def gh_warning(msg):
+    if IS_GITHUB_ACTIONS:
+        print(f"::warning::{msg}", flush=True)
+    logging.warning(msg)
+
+def gh_error(msg):
+    if IS_GITHUB_ACTIONS:
+        print(f"::error::{msg}", flush=True)
+    logging.error(msg)
 
 def get_current_date_time():
     """
@@ -152,22 +172,6 @@ apps = {
             "min_os": "Minimum OS"
         }
     },
-    # "OneDrive": { ######## MOVED OVER TO ITS OWN FILE MACOS_STANDALONE_ONEDRIVE_LATEST.* ########
-    #     "url": "https://g.live.com/0USSDMC_W5T/MacODSUProduction",
-    #     "manual_entries": {
-    #         "CFBundleVersion": "com.microsoft.onedrive",
-    #         "application_name": "OneDrive.app",
-    #         "min_os": "N/A",
-    #         "last_updated": "N/A",
-    #         "application_id": "OneDrive.app"
-    #     },
-    #     "keys": {
-    #         "full_update_download": "PkgBinaryURL",
-    #         "short_version": "CFBundleShortVersionString",
-    #         "full_version": "CFBundleVersion",
-    #         "app_only_update_download": "PkgBinaryURL"
-    #     }
-    # },
     "Skype": {
         "url": "https://officecdnmac.microsoft.com/pr/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/0409MSFB16.xml",
         "manual_entries": {
@@ -222,22 +226,6 @@ apps = {
             "min_os": "Minimum OS Version"
         }
     },
-    # "Edge": { ######## MOVED OVER TO ITS OWN FILE MACOS_STANDALONE_EDGE_LATEST.* ########
-    #     "url": "https://officecdnmac.microsoft.com/pr/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/0409EDGE01.xml",
-    #     "manual_entries": {
-    #         "CFBundleVersion": "com.microsoft.edgemac",
-    #         "full_update_download": "https://go.microsoft.com/fwlink/?linkid=2093504",
-    #         "application_name": "Microsoft Edge.app",
-    #     },
-    #     "keys": {
-    #         "application_id": "Application ID",
-    #         "short_version": "Title",
-    #         "full_version": "Update Version",
-    #         "app_only_update_download": "Location",
-    #         "last_updated": "Date",
-    #         "min_os": "Minimum OS"
-    #     }
-    # },
     "Defender For Endpoint": {
         "url": "https://officecdnmac.microsoft.com/pr/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/0409WDAV00.xml",
         "manual_entries": {
@@ -450,12 +438,6 @@ def to_onecdn(url):
     """Rewrite a legacy officecdnmac collateral URL to the live OneCDN host."""
     return url.replace(LEGACY_CDN, ONECDN)
 
-def chk_url(url):
-    """Derive the lightweight -chk.xml pointer URL from a base 0409<App>.xml URL."""
-    if url.endswith(".xml") and "-chk.xml" not in url:
-        return url[:-4] + "-chk.xml"
-    return None
-
 def version_tuple(v):
     """Parse a version string into a comparable tuple of ints.
 
@@ -471,11 +453,17 @@ def version_tuple(v):
     t = tuple(int(p) for p in parts)
     return () if t == (99999,) else t
 
-def fetch_xml(url):
+_fetch_cache = {}
+
+def fetch_xml(url, use_cache=True):
     """GET a collateral file from OneCDN first, then the legacy host.
 
     Returns the requests.Response or None if every host failed.
+    Caches responses per URL so identical manifests are only downloaded once.
     """
+    if use_cache and url in _fetch_cache:
+        logging.info(f"Using cached response for {url}")
+        return _fetch_cache[url]
     candidates = [to_onecdn(url)]
     if candidates[0] != url:
         candidates.append(url)  # legacy fallback
@@ -483,9 +471,11 @@ def fetch_xml(url):
         try:
             r = requests.get(u, allow_redirects=True, timeout=REQUEST_TIMEOUT)
             r.raise_for_status()
+            if use_cache:
+                _fetch_cache[url] = r
             return r
         except Exception as e:
-            logging.warning(f"Fetch failed ({u}): {e}")
+            logging.debug(f"Fetch failed ({u}): {e}")
     return None
 
 # Function to read existing XML data from macos_standalone_latest.xml
@@ -495,7 +485,6 @@ def read_existing_xml(filename):
         return {}
 
     try:
-        logging.info(f"Reading existing XML data from {filename}...")
         tree = ET.parse(filename)
         root = tree.getroot()
         existing_data = {}
@@ -506,7 +495,7 @@ def read_existing_xml(filename):
                 "last_updated": last_updated,
                 "data": {child.tag: child.text for child in package}
             }
-        logging.info(f"Successfully read existing XML data from {filename}.")
+        logging.info(f"Loaded {len(existing_data)} existing packages from {filename}")
         return existing_data
     except ET.ParseError as e:
         logging.error(f"XML parsing error in {filename}: {e}")
@@ -521,22 +510,18 @@ existing_data = read_existing_xml("latest_raw_files/macos_standalone_latest.xml"
 # Function to fetch and process an app's data (either XML or JSON)
 def fetch_and_process(app_name, config):
     try:
-        logging.info("-" * 50)
-        logging.info(f"Fetching data for {app_name} from {config['url']}...")
+        gh_group(f"Processing {app_name}")
+        logging.info(f"Fetching {app_name}...")
         response = fetch_xml(config["url"])
         if response is None:
             raise RuntimeError(f"all CDN hosts failed for {config['url']}")
-
-        logging.info(f"Response status code: {response.status_code}")
 
         # edgeupdates.microsoft.com release feed (Copilot app)
         if "edgeupdates" in config:
             extracted_data = process_edgeupdates_data(response.json(), config)
         # Check if the response is in JSON format
         elif response.headers.get('Content-Type', '').startswith('application/json'):
-            app_data = response.json()
-            logging.info(f"JSON data: {app_data}")
-            extracted_data = process_json_data(app_data, config)
+            extracted_data = process_json_data(response.json(), config)
         else:
             # Poll the base manifest a few times and keep the parse with the HIGHEST
             # Update Version. OneCDN edges briefly serve a stale version during a wave;
@@ -545,13 +530,13 @@ def fetch_and_process(app_name, config):
             # internally consistent for the same build.
             best, best_v = None, ()
             for attempt in range(3):
-                resp = response if attempt == 0 else fetch_xml(config["url"])
+                resp = response if attempt == 0 else fetch_xml(config["url"], use_cache=False)
                 if resp is None:
                     continue
                 try:
                     app_data = ET.fromstring(resp.content).find(".//dict")
                 except Exception as e:
-                    logging.warning(f"{app_name}: manifest parse failed: {e}")
+                    logging.debug(f"{app_name}: manifest parse attempt {attempt+1} failed: {e}")
                     continue
                 cand = process_xml_data(app_data, config)
                 cv = version_tuple(cand.get("full_version", ""))
@@ -570,11 +555,7 @@ def fetch_and_process(app_name, config):
             if isinstance(sv, str):
                 extracted_data["short_version"] = re.sub(r'^\s*365[\s\-–—]*', '', sv).strip()
 
-        logging.info(f"Extracted data: {extracted_data}")
-
-        # Special handling for OneDrive
-        if app_name == "OneDrive":
-            extracted_data["last_updated"] = last_update_date_time  # Use current date and time as last_updated
+        logging.info(f"{app_name}: v{extracted_data.get('short_version', 'N/A')} ({extracted_data.get('full_version', 'N/A')}) — {extracted_data.get('last_updated', 'N/A')}")
 
         # Publish download links on the live OneCDN host. The legacy officecdnmac
         # host intermittently fails DNS/connections (seen with Licensing Helper).
@@ -592,7 +573,7 @@ def fetch_and_process(app_name, config):
             # 16.31.0.31 must win over an older-looking published 16.31.31.
             if "full_version" not in config.get("manual_entries", {}) and \
                     version_tuple(existing_app_data.get("full_version", "")) > version_tuple(extracted_data.get("full_version", "")):
-                logging.warning(
+                gh_warning(
                     f"{app_name}: fetched {extracted_data.get('full_version')} < published "
                     f"{existing_app_data.get('full_version')}; keeping published (likely CDN flux)")
                 add_to_combined_xml(app_name, existing_app_data)
@@ -603,29 +584,29 @@ def fetch_and_process(app_name, config):
             )
             if not changes_detected:
                 if has_missing_hashes(existing_app_data, extracted_data):
-                    logging.info(f"{app_name}: version unchanged but hash(es) N/A; retrying those downloads.")
+                    logging.info(f"{app_name}: retrying missing hash(es)")
                     add_to_combined_xml(app_name, refill_missing_hashes(existing_app_data, extracted_data))
                 else:
-                    logging.info(f"No update for {app_name}. Skipping SHA checks.")
+                    logging.info(f"{app_name}: no changes")
                     add_to_combined_xml(app_name, existing_app_data)
                 return
-            logging.info(f"Update detected for {app_name}.")
+            logging.info(f"{app_name}: update detected — computing hashes")
         else:
-            logging.info(f"New app {app_name} detected.")
+            logging.info(f"{app_name}: new app detected")
 
         assign_hashes(extracted_data)
         add_to_combined_xml(app_name, extracted_data)
 
     except Exception as e:
-        logging.error(f"Error processing {app_name}: {e}")
-        # Use existing data if processing fails
+        gh_error(f"Error processing {app_name}: {e}")
         if app_name in existing_data:
-            logging.info(f"Reverting to existing data for {app_name}.")
+            logging.info(f"{app_name}: reverting to existing data")
             add_to_combined_xml(app_name, existing_data[app_name]["data"])
+    finally:
+        gh_endgroup()
 
 # Function to process XML data
 def process_xml_data(app_data, config):
-    logging.info("Processing XML data...")
     extracted_data = {}
     for field, key in config["keys"].items():
         extracted_data[field] = find_key_value(app_data, key)
@@ -636,7 +617,6 @@ def process_xml_data(app_data, config):
     if 'short_version' in extracted_data:
         extracted_data["short_version"] = re.sub(r'[a-zA-Z]', '', extracted_data["short_version"]).lstrip()
 
-    logging.info("Successfully processed XML data.")
     return extracted_data
 
 # Helper function to find a key's value in the XML
@@ -645,7 +625,7 @@ def find_key_value(element, key_name):
         found = False
         for child in element:
             if found:
-                logging.info(f"Found value for key {key_name}: {child.text}")
+                logging.debug(f"Found value for key {key_name}: {child.text}")
                 return child.text if child.text else "N/A"
             if child.tag == "key" and child.text == key_name:
                 found = True
@@ -795,35 +775,21 @@ def refill_missing_hashes(existing, data):
     return out
 
 def add_to_combined_xml(app_name, data):
-    logging.info(f"Adding {app_name} to combined XML...")
     package = ET.SubElement(root, "package")
 
-    # Add the elements in the specified order
     order = [
-        "name",
-        "application_id",
-        "application_name",
-        "CFBundleVersion",
-        "short_version",
-        "full_version",
-        "last_updated",
-        "min_os",
-        "app_only_update_download",
-        "app_update_sha1",
-        "app_update_sha256",
-        "full_update_download",
-        "full_update_sha1",
-        "full_update_sha256"
+        "name", "application_id", "application_name", "CFBundleVersion",
+        "short_version", "full_version", "last_updated", "min_os",
+        "app_only_update_download", "app_update_sha1", "app_update_sha256",
+        "full_update_download", "full_update_sha1", "full_update_sha256"
     ]
 
     for key in order:
-        if key == "name":  # Ensure the name element is added only once
+        if key == "name":
             name_element = ET.SubElement(package, key)
             name_element.text = app_name
         elif key in data:
             ET.SubElement(package, key).text = data[key]
-
-    logging.info(f"Successfully added {app_name} to combined XML.")
 
 # Function to convert last_updated to human-readable date
 def convert_last_updated(last_updated):
@@ -847,12 +813,12 @@ def pretty_print_xml(element):
     reparsed = minidom.parseString(rough_string)
     return reparsed.toprettyxml(indent="    ")
 
+# Ensure the output directory exists once
+os.makedirs("latest_raw_files", exist_ok=True)
+
 # Save the updated XML
 output_file = "latest_raw_files/macos_standalone_latest.xml"
 pretty_xml = pretty_print_xml(root)
-
-# Ensure the directory exists
-os.makedirs(os.path.dirname(output_file), exist_ok=True)
 
 with open(output_file, "w", encoding="utf-8") as f:
     f.write(pretty_xml)
@@ -860,72 +826,36 @@ with open(output_file, "w", encoding="utf-8") as f:
 logging.info("-" * 50)
 logging.info(f"XML output generated at: {output_file}")
 
-# Generate and save YAML output in the same order as XML
+# Build YAML/JSON data directly from the in-memory XML tree
 yaml_data = {
     "last_updated": last_update_date_time,
     "packages": []
 }
 
-# Define the order of fields to match the XML
 field_order = [
-    "name",
-    "application_id",
-    "application_name",
-    "CFBundleVersion",
-    "short_version",
-    "full_version",
-    "last_updated",
-    "min_os",
-    "app_only_update_download",
-    "app_update_sha1",
-    "app_update_sha256",
-    "full_update_download",
-    "full_update_sha1",
-    "full_update_sha256"
+    "name", "application_id", "application_name", "CFBundleVersion",
+    "short_version", "full_version", "last_updated", "min_os",
+    "app_only_update_download", "app_update_sha1", "app_update_sha256",
+    "full_update_download", "full_update_sha1", "full_update_sha256"
 ]
 
-# Read the XML file
-xml_file = "latest_raw_files/macos_standalone_latest.xml"
-if os.path.exists(xml_file):
-    tree = ET.parse(xml_file)
-    xml_root = tree.getroot()
-
-    # Extract packages from XML
-    for package in xml_root.findall("package"):
-        package_data = {"name": package.find("name").text}
-        for field in field_order:
-            if field != "name":
-                element = package.find(field)
-                package_data[field] = element.text if element is not None else "N/A"
-        yaml_data["packages"].append(package_data)
+for package in root.findall("package"):
+    package_data = {"name": package.find("name").text}
+    for field in field_order:
+        if field != "name":
+            element = package.find(field)
+            package_data[field] = element.text if element is not None else "N/A"
+    yaml_data["packages"].append(package_data)
 
 # Save the YAML file
 yaml_output_file = "latest_raw_files/macos_standalone_latest.yaml"
-
-# Ensure the directory exists
-os.makedirs(os.path.dirname(yaml_output_file), exist_ok=True)
-
-# Delete existing YAML file if it exists
-if os.path.exists(yaml_output_file):
-    os.remove(yaml_output_file)
-
-# Write the YAML data to the file
 with open(yaml_output_file, "w", encoding="utf-8") as yaml_file:
     yaml.dump(yaml_data, yaml_file, default_flow_style=False, sort_keys=False)
 
 logging.info(f"YAML output generated at: {yaml_output_file}")
 
-# Generate and save JSON output in the same order as XML
+# Save the JSON file
 json_output_file = "latest_raw_files/macos_standalone_latest.json"
-
-# Ensure the directory exists
-os.makedirs(os.path.dirname(json_output_file), exist_ok=True)
-
-# Delete existing JSON file if it exists
-if os.path.exists(json_output_file):
-    os.remove(json_output_file)
-
-# Write the JSON data to the file
 with open(json_output_file, "w", encoding="utf-8") as json_file:
     json.dump(yaml_data, json_file, indent=4)
 

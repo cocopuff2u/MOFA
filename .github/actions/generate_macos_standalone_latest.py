@@ -45,8 +45,8 @@ apps = {
         "manual_entries": {
             "CFBundleVersion": "com.microsoft.office",
             "full_update_download": "https://go.microsoft.com/fwlink/?linkid=525133",
-            "application_id": "Data sourced from Outlook (CurrentThrottle)",
-            "application_name": "Data sourced from Outlook (CurrentThrottle)",
+            "application_id": "Data sourced from Outlook (Current Channel)",
+            "application_name": "Data sourced from Outlook (Current Channel)",
         },
         "keys": {
             "short_version": "Title",
@@ -61,8 +61,8 @@ apps = {
         "manual_entries": {
             "CFBundleVersion": "com.microsoft.office",
             "full_update_download": "https://go.microsoft.com/fwlink/?linkid=2009112",
-            "application_id": "Data sourced from Outlook (CurrentThrottle)",
-            "application_name": "Data sourced from Outlook (CurrentThrottle)",
+            "application_id": "Data sourced from Outlook (Current Channel)",
+            "application_name": "Data sourced from Outlook (Current Channel)",
         },
         "keys": {
            "short_version": "Title",

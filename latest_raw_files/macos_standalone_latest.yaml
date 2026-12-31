@@ -1,8 +1,8 @@
-last_updated: December 31, 2026 09:14 AM EST
+last_updated: December 31, 2026 09:18 AM EST
 packages:
 - name: Microsoft Office Suite
-  application_id: Data sourced from Outlook (CurrentThrottle)
-  application_name: Data sourced from Outlook (CurrentThrottle)
+  application_id: Data sourced from Outlook (Current Channel)
+  application_name: Data sourced from Outlook (Current Channel)
   CFBundleVersion: com.microsoft.office
   short_version: 16.118.1 (26121929)
   full_version: 16.118.26121929
@@ -15,8 +15,8 @@ packages:
   full_update_sha1: 4e41704a22a77e50b2e616707d1e67af89511dcb
   full_update_sha256: ce51ea8748611f1f1f1578bee9d05d66f0d01c08108e74b64843ec8c76bff6b0
 - name: Microsoft BusinessPro Suite
-  application_id: Data sourced from Outlook (CurrentThrottle)
-  application_name: Data sourced from Outlook (CurrentThrottle)
+  application_id: Data sourced from Outlook (Current Channel)
+  application_name: Data sourced from Outlook (Current Channel)
   CFBundleVersion: com.microsoft.office
   short_version: 16.118.1 (26121929)
   full_version: 16.118.26121929

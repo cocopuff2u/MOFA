@@ -1,10 +1,10 @@
 <?xml version="1.0" ?>
 <latest>
-    <last_updated>December 31, 2026 09:14 AM EST</last_updated>
+    <last_updated>December 31, 2026 09:18 AM EST</last_updated>
     <package>
         <name>Microsoft Office Suite</name>
-        <application_id>Data sourced from Outlook (CurrentThrottle)</application_id>
-        <application_name>Data sourced from Outlook (CurrentThrottle)</application_name>
+        <application_id>Data sourced from Outlook (Current Channel)</application_id>
+        <application_name>Data sourced from Outlook (Current Channel)</application_name>
         <CFBundleVersion>com.microsoft.office</CFBundleVersion>
         <short_version>16.118.1 (26121929)</short_version>
         <full_version>16.118.26121929</full_version>
@@ -19,8 +19,8 @@
     </package>
     <package>
         <name>Microsoft BusinessPro Suite</name>
-        <application_id>Data sourced from Outlook (CurrentThrottle)</application_id>
-        <application_name>Data sourced from Outlook (CurrentThrottle)</application_name>
+        <application_id>Data sourced from Outlook (Current Channel)</application_id>
+        <application_name>Data sourced from Outlook (Current Channel)</application_name>
         <CFBundleVersion>com.microsoft.office</CFBundleVersion>
         <short_version>16.118.1 (26121929)</short_version>
         <full_version>16.118.26121929</full_version>

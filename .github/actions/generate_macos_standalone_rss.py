@@ -2,6 +2,10 @@ import xml.etree.ElementTree as ET
 from datetime import datetime
 import os
 import re
+import logging
+
+from log_utils import setup_logging, gh_group, gh_endgroup, gh_error
+setup_logging()
 
 # Get the root directory of the project (assuming the script is inside a subfolder like '/update_readme_scripts/')
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

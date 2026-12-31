@@ -9,12 +9,8 @@ import yaml
 from collections import defaultdict, OrderedDict
 import os
 
-# Configure logging with a cleaner and more human-readable format
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(levelname)s - %(message)s',
-    datefmt='%B %d, %Y %I:%M %p'
-)
+from log_utils import setup_logging, gh_group, gh_endgroup, gh_error
+setup_logging()
 
 def get_current_date_time():
     """
@@ -209,114 +205,85 @@ apps = {
 output_dir = "latest_raw_files"
 os.makedirs(output_dir, exist_ok=True)
 
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+FIELD_ORDER = ["application_name", "bundleId", "currentVersionReleaseDate", "icon_image",
+               "minimumOsVersion", "releaseNotes", "version", "app_store_url"]
+
 def fetch_app_data(url):
-    logging.info(f"Fetching data from {url}")
-    response = requests.get(url)
+    response = requests.get(url, timeout=30)
     data = response.json()
-    # logging.info(f"Pulled data: {json.dumps(data, indent=4)}") # Uncomment to see the full JSON response
     return data['results'][0] if 'results' in data and len(data['results']) > 0 else {}
 
 def format_date(date_str):
     try:
-        date_obj = datetime.strptime(date_str, '%Y-%m-%dT%H:%M:%SZ')
-        return date_obj.strftime('%B %d, %Y')
+        return datetime.strptime(date_str, '%Y-%m-%dT%H:%M:%SZ').strftime('%B %d, %Y')
     except ValueError:
         return date_str
 
-def create_xml(apps):
-    root = ET.Element("latest")
-    last_updated = ET.SubElement(root, "last_updated")
-    last_updated.text = get_current_date_time()
+def fetch_one(app_name, app_info):
+    app_data = fetch_app_data(app_info["url"])
+    record = {}
+    for key in FIELD_ORDER:
+        json_key = app_info["keys"][key]
+        value = app_data.get(json_key, "NA")
+        if key == "currentVersionReleaseDate" and value != "NA":
+            value = format_date(value)
+        record[key] = value
+    return app_name, record
 
-    for app_name, app_info in apps.items():
-        logging.info("-" * 50)  # Add dashes between each app
-        logging.info(f"Processing {app_name}")
-        app_data = fetch_app_data(app_info["url"])
-        package = ET.SubElement(root, "package")
-        ET.SubElement(package, "name").text = app_name
-        for key in ["application_name", "bundleId", "currentVersionReleaseDate", "icon_image", "minimumOsVersion", "releaseNotes", "version", "app_store_url"]:
-            json_key = app_info["keys"][key]
-            value = app_data.get(json_key, "NA")
-            if key == "currentVersionReleaseDate" and value != "NA":
-                value = format_date(value)
-            logging.info(f"{key}: {value}")
-            ET.SubElement(package, key).text = value
+# Fetch all apps in parallel
+logging.info(f"Fetching {len(apps)} iOS apps in parallel...")
+results = {}
+with ThreadPoolExecutor(max_workers=8) as pool:
+    futures = {pool.submit(fetch_one, name, info): name for name, info in apps.items()}
+    for future in as_completed(futures):
+        name = futures[future]
+        try:
+            app_name, record = future.result()
+            results[app_name] = record
+            logging.info(f"{app_name}: v{record.get('version', 'NA')}")
+        except Exception as e:
+            gh_error(f"Failed to fetch {name}: {e}")
+            results[name] = {k: "NA" for k in FIELD_ORDER}
 
-    # Convert to string and pretty print
-    xml_str = ET.tostring(root, encoding='utf-8')
-    dom = parseString(xml_str)
-    pretty_xml_as_string = dom.toprettyxml()
+# Build XML in original app order
+root = ET.Element("latest")
+ET.SubElement(root, "last_updated").text = get_current_date_time()
+for app_name in apps:
+    record = results[app_name]
+    package = ET.SubElement(root, "package")
+    ET.SubElement(package, "name").text = app_name
+    for key in FIELD_ORDER:
+        ET.SubElement(package, key).text = record[key]
 
-    with open(os.path.join(output_dir, "ios_appstore_latest.xml"), "w", encoding="utf-8") as f:
-        f.write(pretty_xml_as_string)
+# Write XML
+xml_str = ET.tostring(root, encoding='utf-8')
+pretty_xml = parseString(xml_str).toprettyxml()
+with open(os.path.join(output_dir, "ios_appstore_latest.xml"), "w", encoding="utf-8") as f:
+    f.write(pretty_xml)
+logging.info(f"XML output generated at: {os.path.join(output_dir, 'ios_appstore_latest.xml')}")
 
-    logging.info("-" * 50)
-    logging.info(f"XML output generated at: {os.path.join(output_dir, 'ios_appstore_latest.xml')}")
+# Build YAML/JSON from in-memory tree
+packages = []
+for package in root.findall("package"):
+    pkg = OrderedDict()
+    pkg['name'] = package.find("name").text
+    for field in FIELD_ORDER:
+        el = package.find(field)
+        pkg[field] = el.text if el is not None else "NA"
+    packages.append(pkg)
 
-def xml_to_json_and_yaml(xml_file):
-    tree = ET.parse(xml_file)
-    root = tree.getroot()
+output_data = OrderedDict([("last_updated", get_current_date_time()), ("packages", packages)])
 
-    def etree_to_dict(t):
-        d = {t.tag: {} if t.attrib else None}
-        children = list(t)
-        if children:
-            dd = defaultdict(list)
-            for dc in map(etree_to_dict, children):
-                for k, v in dc.items():
-                    dd[k].append(v)
-            d = {t.tag: {k: v[0] if len(v) == 1 else v for k, v in dd.items()}}
-        if t.attrib:
-            d[t.tag].update((k, v) for k, v in t.attrib.items())
-        if t.text:
-            text = t.text.strip()
-            if children or t.attrib:
-                if text:
-                    d[t.tag]['#text'] = text
-            else:
-                d[t.tag] = text
-        return d
+with open(os.path.join(output_dir, "ios_appstore_latest.json"), "w", encoding="utf-8") as f:
+    json.dump(output_data, f, indent=4)
+logging.info(f"JSON output generated at: {os.path.join(output_dir, 'ios_appstore_latest.json')}")
 
-    data_dict = etree_to_dict(root)
+class _OrderedDumper(yaml.Dumper):
+    pass
+_OrderedDumper.add_representer(OrderedDict, lambda d, data: d.represent_dict(data.items()))
 
-    # Reformat the data to match the desired structure
-    last_updated = data_dict['latest']['last_updated']
-    packages = []
-    for package in data_dict['latest']['package']:
-        package_data = OrderedDict()
-        package_data['name'] = package['name']
-        package_data['application_name'] = package['application_name']
-        package_data['bundleId'] = package['bundleId']
-        package_data['currentVersionReleaseDate'] = package['currentVersionReleaseDate']
-        package_data['icon_image'] = package['icon_image']
-        package_data['minimumOsVersion'] = package['minimumOsVersion']
-        package_data['releaseNotes'] = package['releaseNotes']
-        package_data['version'] = package['version']
-        package_data['app_store_url'] = package.get('app_store_url', 'NA')
-        packages.append(package_data)
-
-    output_data = OrderedDict()
-    output_data['last_updated'] = last_updated
-    output_data['packages'] = packages
-
-    # Convert to JSON
-    with open(os.path.join(output_dir, "ios_appstore_latest.json"), "w", encoding="utf-8") as json_file:
-        json.dump(output_data, json_file, indent=4)
-    logging.info(f"JSON output generated at: {os.path.join(output_dir, 'ios_appstore_latest.json')}")
-
-    # Convert to YAML using PyYAML with OrderedDict
-    class OrderedDumper(yaml.Dumper):
-        def increase_indent(self, flow=False, indentless=False):
-            return super(OrderedDumper, self).increase_indent(flow, False)
-
-    def dict_representer(dumper, data):
-        return dumper.represent_dict(data.items())
-
-    yaml.add_representer(OrderedDict, dict_representer, Dumper=OrderedDumper)
-
-    with open(os.path.join(output_dir, "ios_appstore_latest.yaml"), "w", encoding="utf-8") as yaml_file:
-        yaml.dump(output_data, yaml_file, Dumper=OrderedDumper, default_flow_style=False, sort_keys=False)
-    logging.info(f"YAML output generated at: {os.path.join(output_dir, 'ios_appstore_latest.yaml')}")
-
-create_xml(apps)
-xml_to_json_and_yaml(os.path.join(output_dir, "ios_appstore_latest.xml"))
+with open(os.path.join(output_dir, "ios_appstore_latest.yaml"), "w", encoding="utf-8") as f:
+    yaml.dump(output_data, f, Dumper=_OrderedDumper, default_flow_style=False, sort_keys=False)
+logging.info(f"YAML output generated at: {os.path.join(output_dir, 'ios_appstore_latest.yaml')}")

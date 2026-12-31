@@ -8,21 +8,13 @@ import logging
 import json
 import yaml
 
-# Configure logging with a cleaner and more human-readable format
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(levelname)s - %(message)s',
-    datefmt='%B %d, %Y %I:%M %p'
-)
+from log_utils import setup_logging, gh_group, gh_endgroup, gh_error
+setup_logging()
 
 def scrape_office_mac_updates(url):
     try:
-        logging.info("Starting the scraping process.")
-
-        # Send a GET request to the URL
-        response = requests.get(url)
-        response.raise_for_status()  # Raise an exception for HTTP errors
-        logging.info("Successfully fetched the URL.")
+        response = requests.get(url, timeout=30)
+        response.raise_for_status()
 
         # Parse the HTML content with BeautifulSoup
         soup = BeautifulSoup(response.text, 'html.parser')
@@ -41,8 +33,6 @@ def scrape_office_mac_updates(url):
         if not target_table:
             logging.error("Target table not found on the page.")
             return
-
-        logging.info("Target table found.")
 
         # Extract rows from the target table
         rows = []

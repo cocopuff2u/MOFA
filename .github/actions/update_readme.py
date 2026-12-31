@@ -3,8 +3,8 @@ from datetime import datetime
 import pytz
 import logging
 
-# Configure logging
-logging.basicConfig(level=logging.DEBUG, format='%(asctime)s - %(levelname)s - %(message)s')
+from log_utils import setup_logging
+setup_logging()
 
 def parse_latest_xml(file_path):
     logging.info(f"Parsing XML file: {file_path}")

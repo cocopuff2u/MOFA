@@ -16,7 +16,8 @@ import requests
 import yaml
 from bs4 import BeautifulSoup
 
-logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s", datefmt="%B %d, %Y %I:%M %p")
+from log_utils import setup_logging, gh_group, gh_endgroup, gh_error
+setup_logging()
 
 URL = "https://learn.microsoft.com/en-us/officeupdates/teams-app-versioning"
 OUT = "latest_raw_files/teams_update_history"

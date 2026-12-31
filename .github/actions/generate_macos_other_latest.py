@@ -38,11 +38,8 @@ import requests
 import yaml
 import pytz
 
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(levelname)s - %(message)s',
-    datefmt='%B %d, %Y %I:%M %p',
-)
+from log_utils import setup_logging, gh_group, gh_endgroup, gh_error
+setup_logging()
 
 REQUEST_TIMEOUT = (10, 120)  # (connect, read) seconds
 SKIP_SHA = os.environ.get("MOFA_SKIP_SHA", "false").lower() in ("1", "true", "yes")
@@ -291,7 +288,7 @@ def main():
 
     records = []
     for name, cfg in APPS.items():
-        logging.info("-" * 50)
+        gh_group(f"{name}")
         logging.info(f"Checking {name} via {cfg['source']}...")
         try:
             # Cheap step first: resolve version + URLs (no package download yet).
@@ -320,6 +317,7 @@ def main():
             if name in existing:
                 logging.info(f"Reusing last-known data for {name}.")
                 records.append({k: existing[name].get(k, "N/A") for k in FIELD_ORDER})
+        gh_endgroup()
 
     os.makedirs(os.path.dirname(OUTPUT_BASE), exist_ok=True)
 

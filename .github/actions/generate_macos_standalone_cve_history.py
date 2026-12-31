@@ -9,12 +9,8 @@ import json
 import yaml
 import os
 
-# Configure logging with a cleaner and more human-readable format
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(levelname)s - %(message)s',
-    datefmt='%B %d, %Y %I:%M %p'
-)
+from log_utils import setup_logging, gh_group, gh_endgroup, gh_error
+setup_logging()
 
 url = 'https://learn.microsoft.com/en-us/officeupdates/release-notes-office-for-mac'  # URL to fetch HTML data
 
@@ -157,18 +153,12 @@ with open(output_file, 'w') as f:
     f.write(pretty_xml_str)
 logging.info('XML data written to file: %s', output_file)
 
-# Ensure the JSON file is deleted before writing new data
 json_output_file = 'latest_raw_files/mac_standalone_cve_history.json'
-if os.path.exists(json_output_file):
-    os.remove(json_output_file)
 with open(json_output_file, 'w') as f:
     json.dump(parsed_data_with_date, f, indent=4)
 logging.info('JSON data written to file: %s', json_output_file)
 
-# Ensure the YAML file is deleted before writing new data
 yaml_output_file = 'latest_raw_files/mac_standalone_cve_history.yaml'
-if os.path.exists(yaml_output_file):
-    os.remove(yaml_output_file)
 with open(yaml_output_file, 'w') as f:
     yaml.dump(parsed_data_with_date, f, default_flow_style=False)
 logging.info('YAML data written to file: %s', yaml_output_file)

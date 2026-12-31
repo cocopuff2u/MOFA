@@ -58,7 +58,8 @@ import pytz
 import requests
 import yaml
 
-logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
+from log_utils import setup_logging, gh_group, gh_endgroup, gh_error
+setup_logging()
 
 MANIFEST_BASE = "https://g.live.com/0USSDMC_W5T/"
 RELEASE_NOTES_URL = ("https://support.microsoft.com/en-us/office/"

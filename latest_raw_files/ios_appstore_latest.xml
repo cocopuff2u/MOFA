@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>December 31, 2026 09:36 AM EST</last_updated>
+	<last_updated>December 31, 2026 09:48 AM EST</last_updated>
 	<package>
 		<name>iOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -238,14 +238,16 @@ Like Whiteboard?
 	</package>
 	<package>
 		<name>iOS Microsoft Edge AI Browser</name>
-		<application_name>Yandex Browser with Alice AI</application_name>
-		<bundleId>ru.yandex.mobile.search</bundleId>
-		<currentVersionReleaseDate>December 18, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/6a/96/876a96de-abd2-bbf5-9f2a-96478c8d0891/Icon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg</icon_image>
-		<minimumOsVersion>15.0</minimumOsVersion>
-		<releaseNotes>We fixed a few bugs, polished the code, and smoothed out some rough patches.</releaseNotes>
-		<version>26.12.2.1600</version>
-		<app_store_url>https://apps.apple.com/us/app/yandex-browser-with-alice-ai/id483693909?uo=4</app_store_url>
+		<application_name>Microsoft Edge</application_name>
+		<bundleId>com.microsoft.msedge</bundleId>
+		<currentVersionReleaseDate>December 21, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/f2/8b/52f28b24-6512-d71f-d1f2-28791b4d0cd6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>18.0</minimumOsVersion>
+		<releaseNotes>Welcome to Microsoft Edge! Check out what's new in this release.
+• Bug fixes, stability and performance improvements.
+Upgrade to the latest version and enjoy a smarter and more efficient Microsoft Edge!</releaseNotes>
+		<version>159.4402.70</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-edge/id1288723196?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft Seeing AI</name>

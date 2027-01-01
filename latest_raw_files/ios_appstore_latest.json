@@ -1,5 +1,5 @@
 {
-    "last_updated": "January 01, 2027 12:55 PM EST",
+    "last_updated": "January 01, 2027 06:13 PM EST",
     "packages": [
         {
             "name": "iOS Microsoft Word",
@@ -190,14 +190,14 @@
         },
         {
             "name": "iOS Microsoft Edge AI Browser",
-            "application_name": "Yandex Browser with Alice AI",
-            "bundleId": "ru.yandex.mobile.search",
-            "currentVersionReleaseDate": "December 18, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/6a/96/876a96de-abd2-bbf5-9f2a-96478c8d0891/Icon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-            "minimumOsVersion": "15.0",
-            "releaseNotes": "We fixed a few bugs, polished the code, and smoothed out some rough patches.",
-            "version": "26.12.2.1600",
-            "app_store_url": "https://apps.apple.com/us/app/yandex-browser-with-alice-ai/id483693909?uo=4"
+            "application_name": "Microsoft Edge",
+            "bundleId": "com.microsoft.msedge",
+            "currentVersionReleaseDate": "December 21, 2026",
+            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/f2/8b/52f28b24-6512-d71f-d1f2-28791b4d0cd6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+            "minimumOsVersion": "18.0",
+            "releaseNotes": "Welcome to Microsoft Edge! Check out what's new in this release.\n\u2022 Bug fixes, stability and performance improvements.\nUpgrade to the latest version and enjoy a smarter and more efficient Microsoft Edge!",
+            "version": "159.4402.70",
+            "app_store_url": "https://apps.apple.com/us/app/microsoft-edge/id1288723196?uo=4"
         },
         {
             "name": "iOS Microsoft Seeing AI",
@@ -366,25 +366,25 @@
         },
         {
             "name": "iOS Microsoft Azure Information Protection",
-            "application_name": "Microsoft Azure",
-            "bundleId": "com.microsoft.azure",
-            "currentVersionReleaseDate": "December 09, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/82/ba/9782bab0-c0fb-5752-da45-78092938eb56/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-            "minimumOsVersion": "16.0",
-            "releaseNotes": "Thank you for using the Azure app. Our regular updates include performance improvements and bug fixes to make the app faster and more reliable.\n\nPlease reach out to us for any questions, concerns, or feature requests.",
-            "version": "8.1.15",
-            "app_store_url": "https://apps.apple.com/us/app/microsoft-azure/id1219013620?uo=4"
+            "application_name": "NA",
+            "bundleId": "NA",
+            "currentVersionReleaseDate": "NA",
+            "icon_image": "NA",
+            "minimumOsVersion": "NA",
+            "releaseNotes": "NA",
+            "version": "NA",
+            "app_store_url": "NA"
         },
         {
             "name": "iOS Microsoft 365 Office",
-            "application_name": "Microsoft 365 Admin",
-            "bundleId": "com.microsoft.o365shdmobileapp",
-            "currentVersionReleaseDate": "December 02, 2026",
-            "icon_image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/d3/55/90d355cb-0068-9758-afdd-29c4641203fc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-            "minimumOsVersion": "16.0",
-            "releaseNotes": "Bug fixes for a more reliable experience.",
-            "version": "6.1.2",
-            "app_store_url": "https://apps.apple.com/us/app/microsoft-365-admin/id761397963?uo=4"
+            "application_name": "NA",
+            "bundleId": "NA",
+            "currentVersionReleaseDate": "NA",
+            "icon_image": "NA",
+            "minimumOsVersion": "NA",
+            "releaseNotes": "NA",
+            "version": "NA",
+            "app_store_url": "NA"
         },
         {
             "name": "iOS Microsoft Skype for Business",

@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>December 31, 2026 08:09 PM EST</last_updated>
+	<last_updated>January 01, 2027 04:14 AM EST</last_updated>
 	<package>
 		<name>iOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -161,21 +161,14 @@ Fixed an issue where the guest users cannot authenticate.</releaseNotes>
 	</package>
 	<package>
 		<name>iOS Microsoft Lists</name>
-		<application_name>Microsoft SharePoint</application_name>
-		<bundleId>com.microsoft.sharepoint</bundleId>
-		<currentVersionReleaseDate>December 10, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/dd/ee/7fddee8f-9fde-eff8-7dde-bd2cea5c5be2/SharePointAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg</icon_image>
-		<minimumOsVersion>18.6</minimumOsVersion>
-		<releaseNotes>• Updated the app’s interface and navigation to align with SharePoint Discover on the web.
-• Added Overview, Sites, People, News, Recent, and Favorites tabs.
-• Overview brings together relevant content, recent items, favorite items, site activity, and updates from coworkers.
-• Added in-app previews for Word, Excel, PowerPoint, PDFs, images, and videos.
-• Updated the search interface for finding content across SharePoint and within sites.
-• Updated the News view with unread and source filters.
-• Replaced Save for Later with Favorites for saving news and pages.
-• Added dark mode support.</releaseNotes>
-		<version>6.5.0</version>
-		<app_store_url>https://apps.apple.com/us/app/microsoft-sharepoint/id1091505266?uo=4</app_store_url>
+		<application_name>Microsoft To Do</application_name>
+		<bundleId>com.microsoft.to-do</bundleId>
+		<currentVersionReleaseDate>December 23, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/8e/7a/af8e7a75-660d-f594-fae6-79c2cc5616d5/To-Do-AppStore-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>17.6</minimumOsVersion>
+		<releaseNotes>We fixed some bugs to improve the app experience.</releaseNotes>
+		<version>2.185</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-to-do/id1212616790?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft Dynamics 365 Field Service</name>
@@ -245,14 +238,16 @@ Like Whiteboard?
 	</package>
 	<package>
 		<name>iOS Microsoft Edge AI Browser</name>
-		<application_name>Yandex Browser with Alice AI</application_name>
-		<bundleId>ru.yandex.mobile.search</bundleId>
-		<currentVersionReleaseDate>December 18, 2026</currentVersionReleaseDate>
-		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/6a/96/876a96de-abd2-bbf5-9f2a-96478c8d0891/Icon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg</icon_image>
-		<minimumOsVersion>15.0</minimumOsVersion>
-		<releaseNotes>We fixed a few bugs, polished the code, and smoothed out some rough patches.</releaseNotes>
-		<version>26.12.2.1600</version>
-		<app_store_url>https://apps.apple.com/us/app/yandex-browser-with-alice-ai/id483693909?uo=4</app_store_url>
+		<application_name>Microsoft Edge</application_name>
+		<bundleId>com.microsoft.msedge</bundleId>
+		<currentVersionReleaseDate>December 21, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/f2/8b/52f28b24-6512-d71f-d1f2-28791b4d0cd6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>18.0</minimumOsVersion>
+		<releaseNotes>Welcome to Microsoft Edge! Check out what's new in this release.
+• Bug fixes, stability and performance improvements.
+Upgrade to the latest version and enjoy a smarter and more efficient Microsoft Edge!</releaseNotes>
+		<version>159.4402.70</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-edge/id1288723196?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft Seeing AI</name>
@@ -398,14 +393,14 @@ Bug fixes and performance improvements</releaseNotes>
 	</package>
 	<package>
 		<name>iOS Microsoft Power BI</name>
-		<application_name>NA</application_name>
-		<bundleId>NA</bundleId>
-		<currentVersionReleaseDate>NA</currentVersionReleaseDate>
-		<icon_image>NA</icon_image>
-		<minimumOsVersion>NA</minimumOsVersion>
-		<releaseNotes>NA</releaseNotes>
-		<version>NA</version>
-		<app_store_url>NA</app_store_url>
+		<application_name>Microsoft Power BI</application_name>
+		<bundleId>com.microsoft.powerbimobile</bundleId>
+		<currentVersionReleaseDate>December 20, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/cd/4f/18cd4ffe-a816-5efd-9214-7860c730ea41/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>26.0</minimumOsVersion>
+		<releaseNotes>- Improved stability and fixed various bugs.​</releaseNotes>
+		<version>39.0</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-power-bi/id929738808?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft 365 Admin</name>

@@ -1,4 +1,4 @@
-last_updated: January 01, 2027 06:13 PM EST
+last_updated: January 01, 2027 11:42 PM EST
 packages:
 - name: iOS Microsoft Word
   application_name: Microsoft Word
@@ -362,23 +362,27 @@ packages:
   version: 5.2611.0
   app_store_url: https://apps.apple.com/us/app/intune-company-portal/id719171358?uo=4
 - name: iOS Microsoft Azure Information Protection
-  application_name: NA
-  bundleId: NA
-  currentVersionReleaseDate: NA
-  icon_image: NA
-  minimumOsVersion: NA
-  releaseNotes: NA
-  version: NA
-  app_store_url: NA
+  application_name: Microsoft Azure
+  bundleId: com.microsoft.azure
+  currentVersionReleaseDate: December 09, 2026
+  icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/82/ba/9782bab0-c0fb-5752-da45-78092938eb56/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+  minimumOsVersion: '16.0'
+  releaseNotes: 'Thank you for using the Azure app. Our regular updates include performance
+    improvements and bug fixes to make the app faster and more reliable.
+
+
+    Please reach out to us for any questions, concerns, or feature requests.'
+  version: 8.1.15
+  app_store_url: https://apps.apple.com/us/app/microsoft-azure/id1219013620?uo=4
 - name: iOS Microsoft 365 Office
-  application_name: NA
-  bundleId: NA
-  currentVersionReleaseDate: NA
-  icon_image: NA
-  minimumOsVersion: NA
-  releaseNotes: NA
-  version: NA
-  app_store_url: NA
+  application_name: Microsoft 365 Admin
+  bundleId: com.microsoft.o365shdmobileapp
+  currentVersionReleaseDate: December 02, 2026
+  icon_image: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/d3/55/90d355cb-0068-9758-afdd-29c4641203fc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+  minimumOsVersion: '16.0'
+  releaseNotes: Bug fixes for a more reliable experience.
+  version: 6.1.2
+  app_store_url: https://apps.apple.com/us/app/microsoft-365-admin/id761397963?uo=4
 - name: iOS Microsoft Skype for Business
   application_name: Skype for Business
   bundleId: com.microsoft.lync2013.iphone

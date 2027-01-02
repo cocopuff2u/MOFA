@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <latest>
-	<last_updated>January 01, 2027 06:13 PM EST</last_updated>
+	<last_updated>January 01, 2027 11:42 PM EST</last_updated>
 	<package>
 		<name>iOS Microsoft Word</name>
 		<application_name>Microsoft Word</application_name>
@@ -433,25 +433,27 @@ Bug fixes and performance improvements</releaseNotes>
 	</package>
 	<package>
 		<name>iOS Microsoft Azure Information Protection</name>
-		<application_name>NA</application_name>
-		<bundleId>NA</bundleId>
-		<currentVersionReleaseDate>NA</currentVersionReleaseDate>
-		<icon_image>NA</icon_image>
-		<minimumOsVersion>NA</minimumOsVersion>
-		<releaseNotes>NA</releaseNotes>
-		<version>NA</version>
-		<app_store_url>NA</app_store_url>
+		<application_name>Microsoft Azure</application_name>
+		<bundleId>com.microsoft.azure</bundleId>
+		<currentVersionReleaseDate>December 09, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/82/ba/9782bab0-c0fb-5752-da45-78092938eb56/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>16.0</minimumOsVersion>
+		<releaseNotes>Thank you for using the Azure app. Our regular updates include performance improvements and bug fixes to make the app faster and more reliable.
+
+Please reach out to us for any questions, concerns, or feature requests.</releaseNotes>
+		<version>8.1.15</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-azure/id1219013620?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft 365 Office</name>
-		<application_name>NA</application_name>
-		<bundleId>NA</bundleId>
-		<currentVersionReleaseDate>NA</currentVersionReleaseDate>
-		<icon_image>NA</icon_image>
-		<minimumOsVersion>NA</minimumOsVersion>
-		<releaseNotes>NA</releaseNotes>
-		<version>NA</version>
-		<app_store_url>NA</app_store_url>
+		<application_name>Microsoft 365 Admin</application_name>
+		<bundleId>com.microsoft.o365shdmobileapp</bundleId>
+		<currentVersionReleaseDate>December 02, 2026</currentVersionReleaseDate>
+		<icon_image>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/d3/55/90d355cb-0068-9758-afdd-29c4641203fc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg</icon_image>
+		<minimumOsVersion>16.0</minimumOsVersion>
+		<releaseNotes>Bug fixes for a more reliable experience.</releaseNotes>
+		<version>6.1.2</version>
+		<app_store_url>https://apps.apple.com/us/app/microsoft-365-admin/id761397963?uo=4</app_store_url>
 	</package>
 	<package>
 		<name>iOS Microsoft Skype for Business</name>
